@@ -5,11 +5,29 @@ site_author: Beejones
 theme:
   name: material
   language: en
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: cyan
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: cyan
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
   features:
     - navigation.instant
+    - navigation.tabs
+    - navigation.path
     - navigation.sections
     - navigation.expand
     - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - toc.follow
     - content.code.copy
     - content.tabs.link
     - search.highlight
@@ -27,7 +45,9 @@ plugins:
 
 markdown_extensions:
   - admonition
+  - attr_list
   - codehilite
+  - md_in_html
   - toc:
       permalink: true
   - pymdownx.superfences
@@ -39,3 +59,5 @@ markdown_extensions:
   - pymdownx.inlinehilite
 
 docs_dir: docs
+extra_css:
+  - stylesheets/extra.css
