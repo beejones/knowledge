@@ -105,7 +105,7 @@ This creates a `site/` directory containing the full static website.
 MkDocs includes a built‑in deployment command:
 
 ```bash
-mkdocs gh-deploy
+.venv/bin/mkdocs gh-deploy
 ```
 
 This will:

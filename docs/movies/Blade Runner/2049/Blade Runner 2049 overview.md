@@ -4,8 +4,8 @@
 
 **Director:** Denis Villeneuve  
 **Starring:** Ryan Gosling, Harrison Ford, Ana de Armas, Jared Leto  
-**Setting:** 2049, thirty years after the original Blade Runner.
-
+**Setting:** 2049, thirty years after the original Blade Runner  
+**IMDb:** [View on IMDb](https://www.imdb.com/title/tt1856101/)
 ## 1. The setting
 
 Thirty years have passed since the events of the original film.
