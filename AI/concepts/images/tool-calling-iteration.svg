@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" role="img" aria-labelledby="title desc">
+<title id="title">Iterative tool calling</title><desc id="desc">The model asks the application to search. After receiving results, it either answers or requests another tool, such as reading a document.</desc>
+<defs><marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0 L10 4 L0 8 Z" fill="#526579"/></marker><style>text{font-family:Arial,Helvetica,sans-serif;fill:#172b3a}.node{stroke-width:2;rx:12}.label{font-size:16px;font-weight:bold}.small{font-size:14px}.edge{fill:none;stroke:#526579;stroke-width:2.2;marker-end:url(#arr)}.edgeLabel{font-size:14px;fill:#34495e}</style></defs>
+<rect width="1000" height="470" fill="#fff"/>
+<rect class="node" x="35" y="50" width="210" height="72" fill="#f2edff" stroke="#8062b5"/><text class="label" x="140" y="80" text-anchor="middle">Model requests</text><text class="label" x="140" y="102" text-anchor="middle">search_documents</text>
+<rect class="node" x="365" y="50" width="230" height="72" fill="#e9f6ef" stroke="#39845a"/><text class="label" x="480" y="80" text-anchor="middle">Application executes</text><text class="label" x="480" y="102" text-anchor="middle">the search</text>
+<rect class="node" x="755" y="50" width="210" height="72" fill="#eaf2ff" stroke="#4779bd"/><text class="label" x="860" y="80" text-anchor="middle">Search results</text><text class="label" x="860" y="102" text-anchor="middle">returned to model</text>
+<path class="edge" d="M245 86 H365"/><path class="edge" d="M595 86 H755"/>
+<path d="M860 122 V180" class="edge"/><polygon points="860,180 950,235 860,290 770,235" fill="#fff8e8" stroke="#c58b32" stroke-width="2"/><text class="label" x="860" y="230" text-anchor="middle">Enough</text><text class="label" x="860" y="251" text-anchor="middle">information?</text>
+<rect class="node" x="35" y="345" width="270" height="75" fill="#e9f6ef" stroke="#39845a"/><text class="label" x="170" y="375" text-anchor="middle">Model requests read_document</text><text class="small" x="170" y="398" text-anchor="middle">with the document ID</text>
+<rect class="node" x="365" y="345" width="230" height="75" fill="#e9f6ef" stroke="#39845a"/><text class="label" x="480" y="375" text-anchor="middle">Application executes</text><text class="label" x="480" y="398" text-anchor="middle">the read</text>
+<rect class="node" x="755" y="345" width="210" height="75" fill="#f2edff" stroke="#8062b5"/><text class="label" x="860" y="375" text-anchor="middle">Model produces</text><text class="label" x="860" y="398" text-anchor="middle">final answer</text>
+<path class="edge" d="M770 235 H170 V345"/><text class="edgeLabel" x="455" y="222" text-anchor="middle">No — another tool is needed</text>
+<path class="edge" d="M305 382 H365"/><path class="edge" d="M595 382 H755"/>
+<path class="edge" d="M950 235 H985 V382 H965"/><text class="edgeLabel" x="970" y="210" text-anchor="end">Yes</text>
+</svg>
