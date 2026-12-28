@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="690" viewBox="0 0 1100 690" role="img" aria-labelledby="title desc">
+<title id="title">Tool-calling sequence</title><desc id="desc">Sequence from user question through application, model tool call, validation, tool execution, tool result, and final answer.</desc>
+<defs><marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0 L10 4 L0 8 Z" fill="#526579"/></marker><style>text{font-family:Arial,Helvetica,sans-serif;fill:#172b3a}.head{stroke-width:2;rx:10}.name{font-size:17px;font-weight:bold}.msg{font-size:14px}.life{stroke:#9aa8b5;stroke-width:2;stroke-dasharray:6 6}.call{stroke:#526579;stroke-width:2;fill:none;marker-end:url(#arr)}.reply{stroke:#526579;stroke-width:2;stroke-dasharray:6 4;fill:none;marker-end:url(#arr)}</style></defs>
+<rect width="1100" height="690" fill="#fff"/>
+<rect class="head" x="35" y="25" width="170" height="62" fill="#eaf2ff" stroke="#4779bd"/><text class="name" x="120" y="62" text-anchor="middle">User</text>
+<rect class="head" x="300" y="25" width="250" height="62" fill="#e9f6ef" stroke="#39845a"/><text class="name" x="425" y="51" text-anchor="middle">Application /</text><text class="name" x="425" y="72" text-anchor="middle">orchestrator</text>
+<rect class="head" x="660" y="25" width="170" height="62" fill="#f2edff" stroke="#8062b5"/><text class="name" x="745" y="62" text-anchor="middle">AI model</text>
+<rect class="head" x="920" y="25" width="150" height="62" fill="#fff3df" stroke="#c58b32"/><text class="name" x="995" y="62" text-anchor="middle">Tool</text>
+<path class="life" d="M120 87 V650 M425 87 V650 M745 87 V650 M995 87 V650"/>
+<path class="call" d="M120 130 H425"/><text class="msg" x="272" y="119" text-anchor="middle">1. Ask a question</text>
+<path class="call" d="M425 190 H745"/><text class="msg" x="585" y="179" text-anchor="middle">2. Prompt + tool definitions</text>
+<path class="reply" d="M745 250 H425"/><text class="msg" x="585" y="239" text-anchor="middle">3. Tool name + structured arguments</text>
+<rect x="330" y="275" width="190" height="55" rx="9" fill="#fff8e8" stroke="#c58b32" stroke-width="2"/><text class="msg" x="425" y="298" text-anchor="middle">4. Validate arguments</text><text class="msg" x="425" y="316" text-anchor="middle">and permissions</text>
+<path class="call" d="M425 370 H995"/><text class="msg" x="710" y="359" text-anchor="middle">5. Execute tool</text>
+<path class="reply" d="M995 430 H425"/><text class="msg" x="710" y="419" text-anchor="middle">6. Result or error</text>
+<path class="call" d="M425 500 H745"/><text class="msg" x="585" y="489" text-anchor="middle">7. Conversation + tool result</text>
+<path class="reply" d="M745 560 H425"/><text class="msg" x="585" y="549" text-anchor="middle">8. Final answer (or another tool call)</text>
+<path class="call" d="M425 625 H120"/><text class="msg" x="272" y="614" text-anchor="middle">9. Deliver answer</text>
+</svg>

@@ -1,0 +1,71 @@
+diff a/docs/AI/concepts/tool-calling.md b/docs/AI/concepts/tool-calling.md	(rejected hunks)
+@@ -31,42 +31,17 @@ capabilities.
+ The model does not directly connect to a tool. The application sits between
+ the model and the tool implementation and controls the complete interaction.
+ 
+-```mermaid
+-flowchart LR
+-    U[User] --> H[Host application / orchestrator]
+-    H -->|Prompt + tool definitions| M[AI model]
+-    M -->|Structured tool call| H
+-    H --> V{Validate and authorize}
+-    V -->|Allowed| T[Tool implementation]
+-    V -->|Rejected| E[Error result]
+-    T -->|Result| H
+-    E --> H
+-    H -->|Tool result + context| M
+-    M -->|Final answer| H
+-    H --> U
+-```
++![Tool-calling architecture: the host application connects the user, AI model, and tool implementation, and validates and authorizes every tool request.](images/tool-calling-architecture.svg)
++
++*The host application (orchestrator) sits between the model and the tool. It controls execution, validation, and authorization.*
+ 
+ ## The tool-calling lifecycle
+ 
+ The typical flow looks like this:
+ 
+-```mermaid
+-sequenceDiagram
+-    participant U as User
+-    participant A as Application / orchestrator
+-    participant M as AI model
+-    participant T as Tool
+-
+-    U->>A: Ask a question
+-    A->>M: Conversation + available tool definitions
+-    M-->>A: Tool call (name + structured arguments)
+-    Note over A: Validate arguments and check permissions
+-    A->>T: Execute tool
+-    T-->>A: Tool result (or error)
+-    A->>M: Original context + tool result
+-    M-->>A: Final answer (or another tool call)
+-    A-->>U: Answer
+-```
++![Tool-calling sequence diagram showing the request, model-generated tool call, application validation, tool execution, returned result, and final answer.](images/tool-calling-sequence.svg)
++
++*The model requests an operation; the application validates and executes it, then returns the result to the model.*
+ 
+ In more detail:
+ 
+@@ -99,17 +74,9 @@ A conversation can repeat the model/tool part of the flow. For example, a
+ first tool may retrieve a document ID and a second tool may use that ID to
+ read the document:
+ 
+-```mermaid
+-flowchart TD
+-    A[Model requests search_documents] --> B[Application executes search]
+-    B --> C[Search results returned to model]
+-    C --> D{Enough information?}
+-    D -->|No| E[Model requests read_document]
+-    E --> F[Application executes read]
+-    F --> G[Document content returned to model]
+-    G --> H[Model produces final answer]
+-    D -->|Yes| H
+-```
++![Iterative tool-calling flow: the model can request a second tool after inspecting the first tool's results, or answer immediately if it has enough information.](images/tool-calling-iteration.svg)
++
++*Tool calling can repeat: a result from one tool may inform the model's next tool request.*
+ 
+ ## A simple example
+ 
