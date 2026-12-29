@@ -6,6 +6,8 @@ It is also a concept that fits very well with the themes explored in Dan Brown's
 
 Let's break it down.
 
+![Comparison of the mainstream brain-based view and the speculative nonlocal-consciousness hypothesis.](images/local-vs-nonlocal-consciousness.svg)
+
 ## 1. The conventional scientific view: consciousness is local
 
 The mainstream scientific position is that consciousness arises from activity in the brain.

@@ -4,6 +4,8 @@ It is created by repeatedly removing smaller cubes from a larger cube, following
 
 The result is a structure with an extraordinary property: **it has zero volume but an infinitely large surface area**.
 
+![Conceptual construction of a Menger sponge by repeated removal of central subcubes.](images/menger-sponge-construction.svg)
+
 Let's build it step by step.
 
 ## 1. Start with an ordinary cube

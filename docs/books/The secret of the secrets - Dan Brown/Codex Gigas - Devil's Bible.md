@@ -17,6 +17,8 @@ Some remarkable facts:
 
 It is considered the largest surviving medieval illuminated manuscript.
 
+![Stylised illustration of an open medieval illuminated manuscript inspired by the Codex Gigas.](images/codex-gigas-manuscript.svg)
+
 It is so large that one person cannot comfortably hold it.
 
 ## 2. Why is it called the Devil's Bible?

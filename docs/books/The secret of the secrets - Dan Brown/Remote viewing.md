@@ -2,6 +2,8 @@
 
 There is an interesting distinction between them.
 
+![Simplified remote-viewing research protocol, from random target selection to blinded scoring.](images/remote-viewing-protocol.svg)
+
 ## 1. Remote viewing
 
 Remote viewing is a technique in which someone attempts to obtain information about a distant or hidden location without physically seeing it.

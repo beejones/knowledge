@@ -12,6 +12,8 @@ The research was conducted by **Yukiyasu Kamitani and colleagues** at ATR Comput
 
 They investigated whether they could identify what people were seeing in their dreams by examining patterns of brain activity.
 
+![Workflow showing how fMRI and machine learning can estimate broad visual categories from dream-related brain activity.](images/dream-decoding-workflow.svg)
+
 The experiment involved three volunteers.
 
 The researchers used functional magnetic resonance imaging (fMRI) to monitor their brains as they fell asleep.

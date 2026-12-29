@@ -4,6 +4,8 @@ There are actually several theories that resemble this idea. The most relevant i
 
 Let's look at how it works.
 
+![Conceptual illustration of distributed neural representations and the holographic analogy.](images/holographic-brain.svg)
+
 # 1. The Holographic Brain Theory – Karl Pribram
 
 

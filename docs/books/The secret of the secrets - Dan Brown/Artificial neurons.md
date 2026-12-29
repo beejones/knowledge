@@ -1,5 +1,7 @@
 **Artificial neurons are electronic or bioelectronic devices designed to imitate the behaviour of biological neurons.** They can receive signals, process information, generate electrical impulses and communicate with other artificial or biological neurons.
 
+![Simplified feed-forward artificial neural network with input, hidden and output layers.](images/artificial-neural-network.svg)
+
 They are particularly interesting because they could eventually connect conventional computers directly with the human nervous system.
 
 There are several different types, so let's distinguish them.

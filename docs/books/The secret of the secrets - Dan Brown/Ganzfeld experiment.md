@@ -4,6 +4,8 @@ It is particularly interesting in the context of our discussions about nonlocal 
 
 The experiments began in the 1970s and have continued for more than four decades.
 
+![Illustration of the Ganzfeld sensory-reduction setup, showing diffuse red light and headphones.](images/ganzfeld-setup.svg)
+
 Let's examine how they work, what researchers discovered and whether the results are convincing.
 
 # 1. What does Ganzfeld mean?

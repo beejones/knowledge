@@ -4,6 +4,8 @@ It sounds like science fiction, but the programme genuinely existed. The movie *
 
 Let's look at what actually happened.
 
+![Historical timeline of the US government remote-viewing programme.](images/stargate-timeline.svg)
+
 # 1. Why did the Americans investigate psychic powers?
 
 

@@ -6,6 +6,8 @@ What makes it remarkable is that it has a **finite area but an infinite perimete
 
 Let's build it step by step.
 
+![Four stages of the Koch snowflake construction.](images/koch-snowflake-iterations.svg)
+
 ## 1. Start with an equilateral triangle
 
 
