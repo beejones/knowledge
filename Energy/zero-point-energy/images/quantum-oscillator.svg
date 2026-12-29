@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="540" viewBox="0 0 1000 540" role="img" aria-labelledby="title desc">
+<title id="title">Quantum harmonic oscillator ground-state energy</title><desc id="desc">A parabolic potential well with a classical minimum at zero and a horizontal quantum ground-state level above it.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="none" stroke="#334155" stroke-width="1.4"/></marker></defs>
+<rect width="1000" height="540" rx="18" fill="#f8fafc"/><text x="500" y="48" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="bold" fill="#0f172a">The quantum harmonic oscillator</text>
+<path d="M120 435 H900 M510 470 V100" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/><text x="900" y="465" font-family="Arial" font-size="18" fill="#334155">Position x</text><text x="525" y="105" font-family="Arial" font-size="18" fill="#334155">Potential energy</text>
+<path d="M210 420 Q510 85 810 420" fill="none" stroke="#2563eb" stroke-width="5"/><text x="765" y="260" font-family="Arial" font-size="19" fill="#1d4ed8">V(x) = ½mω²x²</text>
+<path d="M300 325 H720" stroke="#dc2626" stroke-width="4" stroke-dasharray="10 7"/><text x="735" y="331" font-family="Arial" font-size="18" fill="#b91c1c">E₀ = ½ℏω</text>
+<path d="M300 420 H720" stroke="#64748b" stroke-width="3" stroke-dasharray="5 6"/><text x="735" y="426" font-family="Arial" font-size="18" fill="#475569">Classical minimum</text>
+<path d="M390 325 C420 260 460 245 510 245 C560 245 600 260 630 325" fill="none" stroke="#16a34a" stroke-width="3" opacity=".8"/><text x="500" y="205" text-anchor="middle" font-family="Arial" font-size="17" fill="#166534">Ground-state probability is spread out</text>
+<text x="500" y="510" text-anchor="middle" font-family="Arial" font-size="16" fill="#475569">Illustrative energy diagram — not to scale</text>
+</svg>

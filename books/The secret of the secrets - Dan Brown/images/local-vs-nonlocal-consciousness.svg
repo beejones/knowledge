@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+<title id="title">Two views of consciousness</title><desc id="desc">Mainstream neuroscience compared with a speculative nonlocal hypothesis</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101c35"/><stop offset="1" stop-color="#1b3150"/></linearGradient>
+ <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#263e5c"/><stop offset="1" stop-color="#1b2e49"/></linearGradient>
+ <linearGradient id="teal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#48d6c5"/><stop offset="1" stop-color="#7be4d0"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#07101e" flood-opacity=".35"/></filter>
+ <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#f2bd6b"/></marker>
+</defs>
+<rect width="1200" height="680" rx="28" fill="url(#bg)"/>
+<text x="64" y="76" fill="#f4f0e7" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="700">Two views of consciousness</text>
+<text x="64" y="116" fill="#b9c9dc" font-family="Inter,Arial,sans-serif" font-size="18">Mainstream neuroscience compared with a speculative nonlocal hypothesis</text>
+<g filter="url(#shadow)"><rect x="85" y="205" width="470" height="250" rx="20" fill="url(#panel)" stroke="#46617e" stroke-width="2"/><rect x="85" y="205" width="8" height="250" rx="4" fill="#48d6c5"/></g><text x="111" y="247" fill="#f4f0e7" font-family="Inter,Arial,sans-serif" font-size="23" font-weight="700">Neuroscience view</text><text x="111" y="283" fill="#c3d1df" font-family="Inter,Arial,sans-serif" font-size="17">Conscious experience is closely
+associated with brain activity.</text><g stroke="#68d8c8" stroke-width="5" fill="none"><path d="M320 310 C340 260 400 260 420 310 C440 360 380 385 360 350"/><path d="M360 350 C340 315 390 290 420 310"/></g><g filter="url(#shadow)"><rect x="645" y="205" width="470" height="250" rx="20" fill="url(#panel)" stroke="#46617e" stroke-width="2"/><rect x="645" y="205" width="8" height="250" rx="4" fill="#f2bd6b"/></g><text x="671" y="247" fill="#f4f0e7" font-family="Inter,Arial,sans-serif" font-size="23" font-weight="700">Nonlocal hypothesis</text><text x="671" y="283" fill="#c3d1df" font-family="Inter,Arial,sans-serif" font-size="17">Proposes consciousness may not be
+confined to an individual brain.</text><g fill="none" stroke="#f2bd6b" stroke-width="4" stroke-dasharray="9 9"><circle cx="790" cy="330" r="38"/><circle cx="950" cy="330" r="38"/><path d="M828 330 L912 330"/></g><path d="M565 330 L635 330" stroke="#f2bd6b" stroke-width="4" stroke-dasharray="7 7" marker-end="url(#arrow)"/><text x="600" y="515" text-anchor="middle" fill="#f4f0e7" font-family="Arial" font-size="22" font-weight="700">Different explanatory claims — not equivalent evidence</text><text x="600" y="555" text-anchor="middle" fill="#b9c9dc" font-family="Arial" font-size="18">Nonlocal consciousness remains speculative and is not established neuroscience.</text>
+<text x="64" y="642" fill="#91a8c0" font-family="Inter,Arial,sans-serif" font-size="14">CONCEPTUAL ILLUSTRATION · NOT TO SCALE</text>
+</svg>
