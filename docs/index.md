@@ -27,6 +27,14 @@ Browse by subject, or use search to find a specific idea.
 
 <div class="grid cards topic-grid" markdown>
 
+-   <span class="topic-icon" aria-hidden="true">✦</span>
+
+    **Astronomy**
+
+    Stars, planets, the universe, and the possibility of life beyond Earth.
+
+    [Explore astronomy](Astronomy/index.md)
+
 -   <span class="topic-icon" aria-hidden="true">✳</span>
 
     **AI & machine learning**
