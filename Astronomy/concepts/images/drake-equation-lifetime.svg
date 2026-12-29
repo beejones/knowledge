@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="370" viewBox="0 0 1100 370" role="img" aria-labelledby="title desc">
+<title id="title">Why detectable lifetime matters</title>
+<desc id="desc">A short detectable period is shown as several brief timeline segments, while a long detectable period is shown as one extended segment.</desc>
+<defs><style>
+.h{font:bold 24px sans-serif;fill:white}.b{font:18px sans-serif;fill:#dce8f5}.axis{stroke:#b7c8dc;stroke-width:3}.short{stroke:#ffb36b;stroke-width:13;stroke-linecap:round}.long{stroke:#75d6bd;stroke-width:13;stroke-linecap:round}
+</style></defs>
+<rect width="1100" height="370" rx="22" fill="#14233d"/>
+<text x="550" y="48" text-anchor="middle" class="h">The detectable lifetime changes temporal overlap</text>
+<text x="65" y="120" class="h">Short lifetime</text><text x="65" y="149" class="b">Brief detectable signals</text>
+<line x1="360" y1="130" x2="1020" y2="130" class="axis"/>
+<path d="M420 130h45 M600 130h45 M840 130h45" class="short" fill="none"/>
+<text x="65" y="235" class="h">Long lifetime</text><text x="65" y="264" class="b">Signals remain observable much longer</text>
+<line x1="360" y1="245" x2="1020" y2="245" class="axis"/>
+<path d="M420 245h500" class="long" fill="none"/>
+<text x="550" y="325" text-anchor="middle" class="b">Conceptual illustration — not measured durations or a statistical model</text>
+</svg>
