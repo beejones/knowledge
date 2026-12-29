@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="title desc">
+<title id="title">Conceptual illustration of the Casimir effect</title><desc id="desc">Two conducting plates separated by a narrow gap. Fewer field modes fit in the gap in this simplified picture, and arrows indicate attraction.</desc>
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0 0 L7 3 L0 6" fill="none" stroke="#b91c1c" stroke-width="1.8"/></marker></defs>
+<rect width="1000" height="560" rx="18" fill="#f8fafc"/><text x="500" y="48" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="bold" fill="#0f172a">The Casimir effect</text>
+<rect x="285" y="125" width="38" height="310" rx="4" fill="#64748b"/><rect x="677" y="125" width="38" height="310" rx="4" fill="#64748b"/><text x="304" y="105" text-anchor="middle" font-family="Arial" font-size="19" fill="#334155">Plate 1</text><text x="696" y="105" text-anchor="middle" font-family="Arial" font-size="19" fill="#334155">Plate 2</text>
+<g stroke="#0ea5e9" stroke-width="3" fill="none"><path d="M130 180 q35 -35 70 0 t70 0"/><path d="M130 260 q35 -35 70 0 t70 0"/><path d="M130 340 q35 -35 70 0 t70 0"/><path d="M750 180 q35 -35 70 0 t70 0"/><path d="M750 260 q35 -35 70 0 t70 0"/><path d="M750 340 q35 -35 70 0 t70 0"/></g>
+<g stroke="#0ea5e9" stroke-width="2.5" fill="none" opacity=".9"><path d="M340 205 q28 -28 56 0 t56 0"/><path d="M508 300 q28 -28 56 0 t56 0"/></g>
+<path d="M265 280 H205 M735 280 H795" stroke="#b91c1c" stroke-width="5" marker-end="url(#arr)"/><path d="M360 465 H640" stroke="#334155" stroke-width="2"/><path d="M360 455 V475 M640 455 V475" stroke="#334155" stroke-width="2"/><text x="500" y="500" text-anchor="middle" font-family="Arial" font-size="20" fill="#334155">Very small separation</text>
+<text x="500" y="535" text-anchor="middle" font-family="Arial" font-size="15" fill="#475569">Simplified mode picture; real calculations include material response and geometry.</text>
+</svg>
