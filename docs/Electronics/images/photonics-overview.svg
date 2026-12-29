@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+<title id="title">Photonics overview</title><desc id="desc">Four stages: generating light, guiding it, manipulating it, and detecting it.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101a35"/><stop offset="1" stop-color="#263d63"/></linearGradient><style>.h{font:bold 27px sans-serif;fill:#fff;text-anchor:middle}.l{font:bold 20px sans-serif;fill:#fff;text-anchor:middle}.d{font:16px sans-serif;fill:#d7e5f5;text-anchor:middle}.a{stroke:#8bdcff;stroke-width:7;fill:none;stroke-linecap:round}</style></defs>
+<rect width="1200" height="430" rx="24" fill="url(#bg)"/><text x="600" y="52" class="h">Photonics: controlling light to do useful work</text>
+<g transform="translate(40 115)">
+<g><rect width="235" height="210" rx="18" fill="#294a70" stroke="#83c7f5" stroke-width="2"/><circle cx="117" cy="68" r="32" fill="#f7d879"/><path d="M117 22v-12 M117 114v-12 M71 68H59 M175 68h-12 M84 35l-9-9 M159 110l-9-9 M150 35l9-9 M75 110l9-9" stroke="#f7d879" stroke-width="5"/><text x="117" y="145" class="l">Generate</text><text x="117" y="174" class="d">Laser or LED</text></g>
+<path d="M248 105h42l-12-10m12 10-12 10" class="a"/>
+<g transform="translate(305)"><rect width="235" height="210" rx="18" fill="#294a70" stroke="#83c7f5" stroke-width="2"/><path d="M40 68 C75 25 160 110 195 68" stroke="#76dcff" stroke-width="13" fill="none" stroke-linecap="round"/><path d="M40 68 C75 25 160 110 195 68" stroke="#fff" stroke-width="3" fill="none"/><text x="117" y="145" class="l">Guide</text><text x="117" y="174" class="d">Fibre or waveguide</text></g>
+<path d="M553 105h42l-12-10m12 10-12 10" class="a"/>
+<g transform="translate(610)"><rect width="235" height="210" rx="18" fill="#294a70" stroke="#83c7f5" stroke-width="2"/><path d="M42 70h58l25-35 25 70 25-35h18" stroke="#c7a6ff" stroke-width="8" fill="none"/><text x="117" y="145" class="l">Manipulate</text><text x="117" y="174" class="d">Modulate or filter</text></g>
+<path d="M858 105h42l-12-10m12 10-12 10" class="a"/>
+<g transform="translate(915)"><rect width="205" height="210" rx="18" fill="#294a70" stroke="#83c7f5" stroke-width="2"/><rect x="76" y="38" width="54" height="65" rx="8" fill="#75d6bd"/><path d="M103 103v23m-23 0h46" stroke="#75d6bd" stroke-width="5"/><text x="102" y="145" class="l">Detect</text><text x="102" y="174" class="d">Photodetector</text></g></g>
+<text x="600" y="382" text-anchor="middle" fill="#d7e5f5" font-family="sans-serif" font-size="18">Light can carry information, reveal properties, and deliver energy.</text></svg>

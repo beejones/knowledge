@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520" role="img" aria-labelledby="title desc">
+<title id="title">Conceptual photonic integrated circuit</title><desc id="desc">A photonic chip containing an input coupler, branching waveguides, a modulator, a ring resonator, a splitter, and output detectors.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101a35"/><stop offset="1" stop-color="#263d63"/></linearGradient><style>.lab{font:bold 18px sans-serif;fill:#fff}.sub{font:15px sans-serif;fill:#d7e5f5}.wg{stroke:#70d9ff;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}.hot{stroke:#c6a5ff;stroke-width:8;fill:none}</style></defs>
+<rect width="1100" height="520" rx="22" fill="url(#bg)"/><text x="550" y="50" text-anchor="middle" fill="white" font-family="sans-serif" font-size="28" font-weight="bold">Inside a photonic integrated circuit</text>
+<rect x="90" y="105" width="920" height="330" rx="22" fill="#1e765f" fill-opacity=".28" stroke="#80d9b8" stroke-width="3"/><text x="120" y="140" class="lab">Photonic chip</text>
+<g class="wg"><path d="M40 265H180H310H470H610H760"/><path d="M310 265V190H470"/><path d="M610 265V350H760"/><path d="M760 265H940"/><path d="M760 350H940"/></g>
+<g class="hot"><rect x="180" y="225" width="130" height="80" rx="12" fill="#c6a5ff" fill-opacity=".12"/><circle cx="545" cy="265" r="58"/><path d="M470 190h120"/></g>
+<g fill="#f6d47c" stroke="#fff0bd" stroke-width="2"><rect x="20" y="240" width="25" height="50" rx="5"/><rect x="940" y="240" width="45" height="50" rx="7"/><rect x="940" y="325" width="45" height="50" rx="7"/></g>
+<g class="lab"><text x="75" y="220">Input light</text><text x="195" y="350">Modulator</text><text x="475" y="365">Ring resonator</text><text x="325" y="175">Branch / splitter</text><text x="850" y="220">Output paths</text><text x="845" y="405">Detectors / outputs</text></g>
+<text x="550" y="475" text-anchor="middle" class="sub">Waveguides route light between compact optical functions on one chip.</text></svg>
