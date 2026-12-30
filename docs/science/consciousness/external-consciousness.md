@@ -1,5 +1,5 @@
 ---
-title: External consciousness: concepts and hypotheses
+title: "External consciousness: concepts and hypotheses"
 description: What people mean by consciousness beyond the brain, and how the main ideas differ.
 tags:
   - consciousness
