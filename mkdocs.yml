@@ -1,6 +1,7 @@
 site_name: Beejones Knowledge Base
 site_description: An assembly of knowledge assembled by Beejones
 site_author: Beejones
+site_url: https://beejones.github.io/knowledge/
 
 theme:
   name: material
@@ -61,3 +62,9 @@ markdown_extensions:
 docs_dir: docs
 extra_css:
   - stylesheets/extra.css
+
+hooks:
+  - docs/hooks/page_qr.py
+extra_javascript:
+  - https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js
+  - javascripts/page-qr.js
