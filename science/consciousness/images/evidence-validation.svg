@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" role="img" aria-labelledby="title desc">
+<title id="title">Evidence validation pathway</title><desc id="desc">A series of checks for evaluating claims that information was obtained independently of ordinary sensory channels.</desc>
+<defs><style>text{font-family:Arial,Helvetica,sans-serif;fill:#172033}.title{font-size:30px;font-weight:700}.head{font-size:20px;font-weight:700}.body{font-size:17px}.small{font-size:15px}.step{fill:#eaf2f8;stroke:#47789a;stroke-width:2}.warn{fill:#fff4e5;stroke:#bd8b3c;stroke-width:2}.arrow{stroke:#52677d;stroke-width:4;fill:none}</style></defs>
+<rect width="1200" height="660" fill="#fff"/><text x="600" y="52" text-anchor="middle" class="title">How to test a claim of information beyond the senses</text>
+<rect x="60" y="105" width="325" height="115" rx="16" class="step"/><text x="222" y="147" text-anchor="middle" class="head">1. Define the claim</text><text x="222" y="180" text-anchor="middle" class="body">What information should be obtained?</text>
+<rect x="438" y="105" width="325" height="115" rx="16" class="step"/><text x="600" y="147" text-anchor="middle" class="head">2. Lock the target</text><text x="600" y="180" text-anchor="middle" class="body">Randomize and conceal it in advance</text>
+<rect x="815" y="105" width="325" height="115" rx="16" class="step"/><text x="977" y="147" text-anchor="middle" class="head">3. Blind the process</text><text x="977" y="180" text-anchor="middle" class="body">Prevent cues and information leakage</text>
+<path d="M385 162 H430 M763 162 H807" class="arrow"/><path d="M977 220 V270 H600 V295" class="arrow"/>
+<rect x="438" y="295" width="325" height="115" rx="16" class="step"/><text x="600" y="337" text-anchor="middle" class="head">4. Preregister analysis</text><text x="600" y="370" text-anchor="middle" class="body">Specify scoring and statistics beforehand</text>
+<path d="M438 352 H280 V445" class="arrow"/>
+<rect x="60" y="445" width="325" height="115" rx="16" class="step"/><text x="222" y="487" text-anchor="middle" class="head">5. Replicate independently</text><text x="222" y="520" text-anchor="middle" class="body">Different teams, same protocol</text>
+<path d="M385 502 H430" class="arrow"/>
+<rect x="438" y="445" width="325" height="115" rx="16" class="step"/><text x="600" y="487" text-anchor="middle" class="head">6. Assess alternatives</text><text x="600" y="520" text-anchor="middle" class="body">Chance, bias, leakage, selective reporting</text>
+<path d="M763 502 H808" class="arrow"/>
+<rect x="815" y="445" width="325" height="115" rx="16" class="warn"/><text x="977" y="487" text-anchor="middle" class="head">7. Calibrate conclusion</text><text x="977" y="520" text-anchor="middle" class="body">Evidence strength is not proof by itself</text>
+<text x="600" y="620" text-anchor="middle" class="small">A vivid, sincere experience establishes that an experience was reported — not necessarily that its apparent source was external.</text></svg>
