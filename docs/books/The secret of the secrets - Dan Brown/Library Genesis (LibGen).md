@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - library-genesis
+  - digital-libraries
+  - open-access
+  - copyright
+---
+
 **Library Genesis (LibGen)** is a large online digital library, often called a *shadow library*. It provides access to millions of books, academic publications, scientific papers, textbooks and other documents, frequently without the permission of the copyright holders.
 
 It is particularly popular among students, researchers and people looking for books that are expensive or difficult to obtain.

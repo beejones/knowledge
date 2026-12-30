@@ -1,3 +1,11 @@
+---
+tags:
+  - network-state
+  - digital-governance
+  - political-theory
+  - digital-communities
+---
+
 The **Network State** is an idea developed by **Balaji Srinivasan**. His central proposition is quite radical:
 
 **What if you could create a new country starting with the internet, rather than starting with a piece of land?**

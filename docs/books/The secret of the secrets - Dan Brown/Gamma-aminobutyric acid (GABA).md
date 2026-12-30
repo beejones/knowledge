@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - gaba
+  - neurotransmitters
+  - neurochemistry
+  - neuroscience
+---
+
 **Gamma-aminobutyric acid (GABA) is the brain's main inhibitory neurotransmitter.** Its primary job is to calm down nerve-cell activity, preventing the brain from becoming excessively stimulated.
 
 Think of your brain as an electrical network:

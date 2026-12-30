@@ -1,3 +1,11 @@
+---
+tags:
+  - dante-alighieri
+  - divine-comedy
+  - inferno
+  - literature
+---
+
 # Dante's Inferno
 
 **Author:** Dante Alighieri  

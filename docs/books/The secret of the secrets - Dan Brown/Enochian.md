@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - enochian
+  - western-esotericism
+  - john-dee
+  - occult-history
+---
+
 **Enochian is a supposed angelic language, claimed to have been revealed to two 16th-century English occultists through communications with angels.** It is one of the most intriguing systems in Western esoteric traditions.
 
 It is particularly interesting in the context of *The Secret of Secrets*, because it combines ancient religious traditions, secret knowledge, mathematics, symbolism and attempts to communicate with other forms of intelligence.

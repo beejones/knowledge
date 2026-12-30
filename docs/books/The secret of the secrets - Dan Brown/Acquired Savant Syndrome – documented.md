@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - acquired-savant-syndrome
+  - neuroscience
+  - brain-injury
+  - case-reports
+---
+
 # Acquired Savant Syndrome — documented cases
 
 Acquired savant syndrome describes the emergence of an exceptional, narrowly focused ability after a person has experienced a neurological event or condition, such as a brain injury, stroke, encephalitis or neurodegenerative disease. Reported abilities include highly realistic drawing and sculpture, music, calculation and unusually detailed memory.

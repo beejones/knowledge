@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - holographic-brain-theory
+  - karl-pribram
+  - neuroscience
+  - memory
+---
+
 What you're describing is an intriguing hypothesis: **the brain might not store all our memories and images locally, but might access a much larger, distributed information system — rather like a computer accessing data in the cloud.**
 
 There are actually several theories that resemble this idea. The most relevant is the **Holographic Brain Theory**, developed by neuroscientist Karl Pribram.

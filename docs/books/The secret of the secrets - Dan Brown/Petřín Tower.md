@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - petrin-tower
+  - prague
+  - architecture
+  - landmarks
+---
+
 The **Petřín Tower** (Petřínská rozhledna) was originally built as an **observation tower**, inspired by the Eiffel Tower in Paris.
 
 

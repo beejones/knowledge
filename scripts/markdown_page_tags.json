@@ -1,0 +1,1053 @@
+{
+  "docs/AI/anthropic/index.md": [
+    "artificial-intelligence",
+    "anthropic",
+    "ai-industry",
+    "company-profile"
+  ],
+  "docs/AI/anthropic/umber-finch-incident.md": [
+    "artificial-intelligence",
+    "anthropic",
+    "ai-security",
+    "incident-analysis"
+  ],
+  "docs/AI/index.md": [
+    "artificial-intelligence",
+    "machine-learning",
+    "ai-research",
+    "knowledge-base"
+  ],
+  "docs/AI/theory/aixi/index.md": [
+    "aixi",
+    "universal-artificial-intelligence",
+    "reinforcement-learning",
+    "algorithmic-information-theory"
+  ],
+  "docs/AI/training/Google JAX.md": [
+    "google-jax",
+    "machine-learning",
+    "automatic-differentiation",
+    "python"
+  ],
+  "docs/AI/training/index.md": [
+    "artificial-intelligence",
+    "machine-learning",
+    "model-training",
+    "knowledge-base"
+  ],
+  "docs/Astronomy/concepts/drake-equation.md": [
+    "drake-equation",
+    "extraterrestrial-life",
+    "astrobiology",
+    "probability"
+  ],
+  "docs/Astronomy/concepts/fermi-paradox.md": [
+    "fermi-paradox",
+    "extraterrestrial-life",
+    "astrobiology",
+    "seti"
+  ],
+  "docs/Astronomy/concepts/index.md": [
+    "astronomy",
+    "astrobiology",
+    "space-science",
+    "knowledge-base"
+  ],
+  "docs/Astronomy/index.md": [
+    "astronomy",
+    "space-science",
+    "planetary-science",
+    "knowledge-base"
+  ],
+  "docs/Electronics/index.md": [
+    "photonics",
+    "optics",
+    "optical-communications",
+    "electronics"
+  ],
+  "docs/Energy/zero-point-energy/index.md": [
+    "zero-point-energy",
+    "quantum-physics",
+    "vacuum-energy",
+    "casimir-effect"
+  ],
+  "docs/Math/cryptography/index.md": [
+    "cryptography",
+    "cybersecurity",
+    "post-quantum-cryptography",
+    "knowledge-base"
+  ],
+  "docs/Math/cryptography/post-quantum-cryptography.md": [
+    "post-quantum-cryptography",
+    "cryptography",
+    "cybersecurity",
+    "artificial-intelligence"
+  ],
+  "docs/astronomy/index.md": [
+    "astronomy",
+    "space-science",
+    "knowledge-base"
+  ],
+  "docs/astronomy/solar-system/index.md": [
+    "solar-system",
+    "planetary-science",
+    "astronomy",
+    "knowledge-base"
+  ],
+  "docs/astronomy/solar-system/oort-cloud/index.md": [
+    "oort-cloud",
+    "comets",
+    "solar-system",
+    "astronomy"
+  ],
+  "docs/books/Dante's Inferno/index.md": [
+    "dante-alighieri",
+    "divine-comedy",
+    "inferno",
+    "literature"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Acquired Savant Syndrome – documented.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "acquired-savant-syndrome",
+    "neuroscience",
+    "brain-injury",
+    "case-reports"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Anthropology of consciousness.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "anthropology",
+    "consciousness",
+    "cultural-studies"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Artificial neurons.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "artificial-neurons",
+    "neural-networks",
+    "computational-neuroscience"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Astral projection is generally considered a type of out-of-body experience (OOBE).md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "astral-projection",
+    "out-of-body-experience",
+    "altered-states"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Bardo Body.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "bardo",
+    "tibetan-buddhism",
+    "subtle-body",
+    "afterlife"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Biomatrica – Anhydrobiosis: preserving life and biological information without water.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "anhydrobiosis",
+    "biopreservation",
+    "biotechnology",
+    "dry-state-preservation"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Caltech implant.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "brain-computer-interface",
+    "neural-prosthetics",
+    "neuroscience"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Center for Consciousness Science (CCS).md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "consciousness-research",
+    "neuroscience",
+    "academic-research"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Cistercian monks of Sedlec.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "sedlec-ossuary",
+    "cistercians",
+    "medieval-history",
+    "kutna-hora"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Clairvoyants.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "clairvoyance",
+    "parapsychology",
+    "psi-research",
+    "scientific-evidence"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Codex Gigas - Devil's Bible.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "codex-gigas",
+    "medieval-manuscripts",
+    "bohemian-history",
+    "religious-history"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Cognitive dissonance.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "cognitive-dissonance",
+    "psychology",
+    "social-psychology"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/ECHELON.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "echelon",
+    "signals-intelligence",
+    "surveillance",
+    "privacy"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Egyptian Book of the Dead.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "ancient-egypt",
+    "egyptology",
+    "funerary-texts",
+    "religion"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Eidetic memory.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "eidetic-memory",
+    "memory",
+    "cognition",
+    "visual-imagery"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Emergency Preservation and Resuscitation (EPR).md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "vagus-nerve-stimulation",
+    "neuromodulation",
+    "neuroscience",
+    "clinical-research"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Enochian.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "enochian",
+    "western-esotericism",
+    "john-dee",
+    "occult-history"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Folimanka Shelter.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "folimanka-shelter",
+    "cold-war",
+    "prague",
+    "civil-defence"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Gamma-aminobutyric acid (GABA).md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "gaba",
+    "neurotransmitters",
+    "neurochemistry",
+    "neuroscience"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Ganzfeld experiment.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "ganzfeld-experiment",
+    "parapsychology",
+    "experimental-psychology",
+    "research-methods"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Global Consciousness Project (GCP).md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "global-consciousness-project",
+    "parapsychology",
+    "random-number-generators",
+    "research-methods"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Hebbian learning.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "hebbian-learning",
+    "synaptic-plasticity",
+    "neuroscience",
+    "learning"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Holographic Brain Theory.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "holographic-brain-theory",
+    "karl-pribram",
+    "neuroscience",
+    "memory"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Immersive Computing.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "immersive-computing",
+    "virtual-reality",
+    "human-computer-interaction"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/In-Q-Tel (IQT).md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "in-q-tel",
+    "venture-capital",
+    "intelligence-community",
+    "technology-innovation"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Katherine Solomon's previous appearance.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "katherine-solomon",
+    "robert-langdon",
+    "fictional-characters"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Koch snowflake.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "koch-snowflake",
+    "fractals",
+    "geometry",
+    "mathematics"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/LLM neural network proving that the brain stored information.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "large-language-models",
+    "neural-networks",
+    "memory",
+    "information-theory"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Library Genesis (LibGen).md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "library-genesis",
+    "digital-libraries",
+    "open-access",
+    "copyright"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Lucid dreaming.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "lucid-dreaming",
+    "dreams",
+    "sleep",
+    "consciousness"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/MKULTRA: The CIA's secret mind-control programme.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "mkultra",
+    "cia",
+    "history-of-psychology",
+    "research-ethics"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Markus Raetz.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "markus-raetz",
+    "optical-illusions",
+    "visual-perception",
+    "art"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Maxwell's demon.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "maxwells-demon",
+    "thermodynamics",
+    "information-theory",
+    "statistical-mechanics"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Menger sponge.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "menger-sponge",
+    "fractals",
+    "geometry",
+    "mathematics"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Multidisciplinary Association for Psychedelic Studies.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "maps",
+    "psychedelic-research",
+    "clinical-research",
+    "mental-health"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Near-infrared spectroscopy (NIRS).md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "near-infrared-spectroscopy",
+    "neuroimaging",
+    "neuroscience",
+    "research-methods"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Neural plasticity.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "neuroplasticity",
+    "neuroscience",
+    "learning",
+    "brain-development"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Nonlocal consciousness.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "nonlocal-consciousness",
+    "consciousness",
+    "philosophy-of-mind",
+    "neuroscience"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Petřín Tower.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "petrin-tower",
+    "prague",
+    "architecture",
+    "landmarks"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Photoactivated Localization Microscopy (PALM).md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "palm-microscopy",
+    "super-resolution-microscopy",
+    "cell-biology",
+    "imaging"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Psilocybin project.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "psilocybin",
+    "psychedelics",
+    "clinical-research",
+    "neuroscience"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Psychotronics.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "psychotronics",
+    "parapsychology",
+    "history-of-research",
+    "pseudoscience-claims"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Raymond Moody's Life After Life (1975).md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "raymond-moody",
+    "near-death-experiences",
+    "consciousness",
+    "afterlife"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Remote viewing.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "remote-viewing",
+    "parapsychology",
+    "intelligence-history",
+    "research-methods"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Scientists read dreams using brain scans.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "dream-decoding",
+    "fmri",
+    "neuroscience",
+    "sleep-research"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Stargate Project.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "stargate-project",
+    "remote-viewing",
+    "intelligence-history",
+    "parapsychology"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Sudden Savant Syndrome.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "acquired-savant-syndrome",
+    "neuroscience",
+    "brain-injury",
+    "creativity"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Superconducting Magnetic Energy Storage (SMES).md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "smes",
+    "superconductivity",
+    "energy-storage",
+    "electrical-engineering"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Terror Management Theory (TMT).md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "terror-management-theory",
+    "social-psychology",
+    "mortality",
+    "human-behaviour"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Tesla My brain is only a receiver.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "nikola-tesla",
+    "consciousness",
+    "philosophy-of-mind",
+    "receiver-theory"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/The Cask of Amontillado.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "edgar-allan-poe",
+    "literature",
+    "short-fiction",
+    "gothic-fiction"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/The Golem of Prague.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "golem-of-prague",
+    "jewish-folklore",
+    "prague",
+    "cultural-history"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/The Metamorphosis – Franz Kafka (1915).md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "franz-kafka",
+    "the-metamorphosis",
+    "literature",
+    "existentialism"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Triadic Dimensional Vortical Paradigm (TDVP).md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "tdvp",
+    "consciousness",
+    "mathematical-models",
+    "speculative-theories"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Twin Paradox.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "twin-paradox",
+    "special-relativity",
+    "spacetime",
+    "physics"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Vagus Nerve Stimulation (VNS).md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "vagus-nerve-stimulation",
+    "neuromodulation",
+    "neuroscience",
+    "clinical-research"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/Vel.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "vel",
+    "murugan",
+    "hindu-mythology",
+    "religious-symbolism"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/astral projection and the Egyptian pyramids.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "astral-projection",
+    "ancient-egypt",
+    "egyptian-pyramids",
+    "altered-states"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/book phychic warrior david morehouse.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "david-morehouse",
+    "remote-viewing",
+    "military-intelligence",
+    "parapsychology"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/caduceus and hermes.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "caduceus",
+    "hermes",
+    "greek-mythology",
+    "symbolism"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/epileptic seizure and OOBE.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "epilepsy",
+    "out-of-body-experience",
+    "neurology",
+    "altered-states"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/holographic universe.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "holographic-universe",
+    "holographic-principle",
+    "cosmology",
+    "theoretical-physics"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/mind's eye.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "minds-eye",
+    "mental-imagery",
+    "visual-perception",
+    "cognitive-neuroscience"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/nanoelectric biofilament.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "bioelectronics",
+    "nanotechnology",
+    "biomaterials",
+    "neural-engineering"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/nonlinear mathematics.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "nonlinear-dynamics",
+    "chaos-theory",
+    "mathematics",
+    "complex-systems"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/out-of-body experience (OOBE).md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "out-of-body-experience",
+    "consciousness",
+    "altered-states",
+    "neuroscience"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/parapsychology.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "parapsychology",
+    "psi-research",
+    "scientific-method",
+    "research-history"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/prague.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "prague",
+    "czech-republic",
+    "novel-setting",
+    "travel-and-history"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/relation between consciousness and fractals.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "consciousness",
+    "fractals",
+    "complexity-science",
+    "mathematical-models"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/replication crisis.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "replication-crisis",
+    "scientific-method",
+    "research-methods",
+    "research-integrity"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/retrocausality.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "retrocausality",
+    "causality",
+    "quantum-foundations",
+    "theoretical-physics"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/the brain wakes up, but the body remains asleep.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "sleep-paralysis",
+    "hypnagogia",
+    "dreams",
+    "sleep-science"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/where consciousness exists.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "consciousness",
+    "neuroscience",
+    "philosophy-of-mind",
+    "nonlocal-consciousness"
+  ],
+  "docs/books/The secret of the secrets - Dan Brown/why do we forget our dreams at the moment we wake up.md": [
+    "dan-brown",
+    "the-secret-of-secrets",
+    "dreams",
+    "memory",
+    "sleep",
+    "neuroscience"
+  ],
+  "docs/books/The singularity is nearer when we merge with ai - Ray Kurzweil/Summary.md": [
+    "ray-kurzweil",
+    "the-singularity-is-nearer",
+    "artificial-intelligence",
+    "futurism"
+  ],
+  "docs/books/The singularity is nearer when we merge with ai - Ray Kurzweil/Training changes your brain, not your inherited DNA.md": [
+    "neuroplasticity",
+    "learning",
+    "genetics",
+    "ray-kurzweil"
+  ],
+  "docs/books/The singularity is nearer when we merge with ai - Ray Kurzweil/cerebellum is partly prewired when we are born.md": [
+    "cerebellum",
+    "brain-development",
+    "neuroscience",
+    "motor-learning"
+  ],
+  "docs/books/The singularity is nearer when we merge with ai - Ray Kurzweil/cerebellum.md": [
+    "cerebellum",
+    "neuroscience",
+    "motor-control",
+    "brain-anatomy"
+  ],
+  "docs/books/The singularity is nearer when we merge with ai - Ray Kurzweil/computronium.md": [
+    "computronium",
+    "computational-matter",
+    "future-technology",
+    "futurism"
+  ],
+  "docs/books/The singularity is nearer when we merge with ai - Ray Kurzweil/fine-tuning of the universe.md": [
+    "fine-tuning",
+    "cosmology",
+    "physics",
+    "philosophy-of-science"
+  ],
+  "docs/books/The singularity is nearer when we merge with ai - Ray Kurzweil/hippocampus.md": [
+    "hippocampus",
+    "memory",
+    "neuroscience",
+    "brain-anatomy"
+  ],
+  "docs/books/The singularity is nearer when we merge with ai - Ray Kurzweil/index.md": [
+    "ray-kurzweil",
+    "the-singularity-is-nearer",
+    "artificial-intelligence",
+    "book-notes"
+  ],
+  "docs/books/The singularity is nearer when we merge with ai - Ray Kurzweil/neocortex.md": [
+    "neocortex",
+    "brain-anatomy",
+    "neuroscience",
+    "cognitive-science"
+  ],
+  "docs/books/index.md": [
+    "books",
+    "reading-notes",
+    "literature",
+    "knowledge-base"
+  ],
+  "docs/business/The Entrepreneurial Playbook for the AI Era.md": [
+    "entrepreneurship",
+    "business-strategy",
+    "artificial-intelligence",
+    "future-of-work"
+  ],
+  "docs/business/index.md": [
+    "business",
+    "entrepreneurship",
+    "strategy",
+    "knowledge-base"
+  ],
+  "docs/computers/index.md": [
+    "computing",
+    "technology",
+    "software",
+    "knowledge-base"
+  ],
+  "docs/computers/linux/bash/index.md": [
+    "bash",
+    "linux",
+    "shell-scripting",
+    "system-administration"
+  ],
+  "docs/computers/linux/bash/kill-many-processes.md": [
+    "linux",
+    "bash",
+    "process-management",
+    "system-administration"
+  ],
+  "docs/computers/linux/index.md": [
+    "linux",
+    "operating-systems",
+    "system-administration",
+    "knowledge-base"
+  ],
+  "docs/computers/vpn/index.md": [
+    "vpn",
+    "networking",
+    "cybersecurity",
+    "knowledge-base"
+  ],
+  "docs/computers/vpn/tailscale.md": [
+    "tailscale",
+    "vpn",
+    "wireguard",
+    "networking"
+  ],
+  "docs/economics/Law of Accelerating Returns (LOAR).md": [
+    "law-of-accelerating-returns",
+    "ray-kurzweil",
+    "exponential-growth",
+    "technological-progress"
+  ],
+  "docs/economics/index.md": [
+    "economics",
+    "technology-economics",
+    "innovation",
+    "knowledge-base"
+  ],
+  "docs/energy/battery/Graphene-Supercapacitors.md": [
+    "graphene",
+    "supercapacitors",
+    "energy-storage",
+    "materials-science"
+  ],
+  "docs/energy/battery/Phase-Change-Battery .md": [
+    "phase-change-materials",
+    "thermal-energy-storage",
+    "batteries",
+    "energy-storage"
+  ],
+  "docs/energy/battery/index.md": [
+    "batteries",
+    "energy-storage",
+    "electrochemistry",
+    "knowledge-base"
+  ],
+  "docs/energy/home-battery/e-cat.md": [
+    "e-cat",
+    "cold-fusion-claims",
+    "energy-technology",
+    "critical-assessment"
+  ],
+  "docs/energy/home-battery/index.md": [
+    "home-battery",
+    "energy-storage",
+    "backup-power",
+    "knowledge-base"
+  ],
+  "docs/energy/home-battery/modular-48V-LiFePO4-home-backup-system.md": [
+    "lifepo4",
+    "home-battery",
+    "backup-power",
+    "electrical-design"
+  ],
+  "docs/energy/index.md": [
+    "energy",
+    "energy-storage",
+    "power-systems",
+    "knowledge-base"
+  ],
+  "docs/governance/E6 - European Cooperation.md": [
+    "e6",
+    "european-union",
+    "european-policy",
+    "geopolitics"
+  ],
+  "docs/governance/Network State.md": [
+    "network-state",
+    "digital-governance",
+    "political-theory",
+    "digital-communities"
+  ],
+  "docs/governance/index.md": [
+    "governance",
+    "public-policy",
+    "political-systems",
+    "knowledge-base"
+  ],
+  "docs/health/drugs/index.md": [
+    "medicine",
+    "pharmacology",
+    "drug-research",
+    "knowledge-base"
+  ],
+  "docs/health/drugs/kras.md": [
+    "kras",
+    "oncology",
+    "precision-medicine",
+    "targeted-therapy"
+  ],
+  "docs/health/index.md": [
+    "health",
+    "medicine",
+    "biomedical-science",
+    "knowledge-base"
+  ],
+  "docs/health/peptides/BPC-157.md": [
+    "bpc-157",
+    "peptides",
+    "experimental-therapeutics",
+    "tissue-repair"
+  ],
+  "docs/health/peptides/GHK-Cu.md": [
+    "ghk-cu",
+    "copper-peptide",
+    "peptides",
+    "skin-biology"
+  ],
+  "docs/health/peptides/SS-31.md": [
+    "ss-31",
+    "elamipretide",
+    "mitochondria",
+    "peptides"
+  ],
+  "docs/health/peptides/TB-500.md": [
+    "tb-500",
+    "thymosin-beta-4",
+    "peptides",
+    "tissue-repair"
+  ],
+  "docs/health/peptides/index.md": [
+    "peptides",
+    "biochemistry",
+    "amino-acids",
+    "knowledge-base"
+  ],
+  "docs/health/peptides/wat zijn peptides.md": [
+    "peptides",
+    "amino-acids",
+    "biochemistry",
+    "proteins"
+  ],
+  "docs/index.md": [
+    "knowledge-base",
+    "reference",
+    "learning",
+    "topics"
+  ],
+  "docs/math/Riemann Hypothesis (RH) for RSA.md": [
+    "riemann-hypothesis",
+    "rsa",
+    "cryptography",
+    "number-theory"
+  ],
+  "docs/math/Riemann Hypothesis.md": [
+    "riemann-hypothesis",
+    "analytic-number-theory",
+    "prime-numbers",
+    "mathematics"
+  ],
+  "docs/math/index.md": [
+    "mathematics",
+    "mathematical-theory",
+    "number-theory",
+    "knowledge-base"
+  ],
+  "docs/movies/Blade Runner/2019/2019 - Why not enhance humanity instead?.md": [
+    "blade-runner-2019",
+    "transhumanism",
+    "human-enhancement",
+    "bioethics"
+  ],
+  "docs/movies/Blade Runner/2019/2019 - wrong technology.md": [
+    "blade-runner-2019",
+    "technology",
+    "science-fiction",
+    "film-analysis"
+  ],
+  "docs/movies/Blade Runner/2019/Blade Runner 2019 overview.md": [
+    "blade-runner-2019",
+    "blade-runner",
+    "cyberpunk",
+    "film-analysis"
+  ],
+  "docs/movies/Blade Runner/2019/index.md": [
+    "blade-runner-2019",
+    "blade-runner",
+    "science-fiction",
+    "film-analysis"
+  ],
+  "docs/movies/Blade Runner/2049/2049 - Joi hologram.md": [
+    "blade-runner-2049",
+    "joi",
+    "artificial-intelligence",
+    "holograms"
+  ],
+  "docs/movies/Blade Runner/2049/2049 - holograms and humanoid robots.md": [
+    "blade-runner-2049",
+    "holograms",
+    "humanoid-robots",
+    "robotics"
+  ],
+  "docs/movies/Blade Runner/2049/2049 - holograms and the physical world.md": [
+    "blade-runner-2049",
+    "holography",
+    "augmented-reality",
+    "human-computer-interaction"
+  ],
+  "docs/movies/Blade Runner/2049/2049 - intelligent environments.md": [
+    "blade-runner-2049",
+    "intelligent-environments",
+    "immersive-computing",
+    "smart-buildings"
+  ],
+  "docs/movies/Blade Runner/2049/Blade Runner 2049 overview.md": [
+    "blade-runner-2049",
+    "blade-runner",
+    "science-fiction",
+    "film-analysis"
+  ],
+  "docs/movies/Blade Runner/2049/Blade runner 2049 questions.md": [
+    "blade-runner-2049",
+    "film-analysis",
+    "philosophy",
+    "future-society"
+  ],
+  "docs/movies/Blade Runner/2049/index.md": [
+    "blade-runner-2049",
+    "blade-runner",
+    "science-fiction",
+    "film-analysis"
+  ],
+  "docs/movies/Blade Runner/2049/the importance of color.md": [
+    "blade-runner-2049",
+    "cinematography",
+    "colour-theory",
+    "visual-design"
+  ],
+  "docs/movies/Blade Runner/index.md": [
+    "blade-runner",
+    "science-fiction",
+    "cyberpunk",
+    "film-analysis"
+  ],
+  "docs/movies/index.md": [
+    "movies",
+    "films",
+    "science-fiction",
+    "knowledge-base"
+  ],
+  "docs/robots/gears/Harmonic drive.md": [
+    "harmonic-drive",
+    "robotics",
+    "mechanical-engineering",
+    "gears"
+  ],
+  "docs/robots/gears/index.md": [
+    "gears",
+    "mechanical-engineering",
+    "power-transmission",
+    "knowledge-base"
+  ],
+  "docs/robots/index.md": [
+    "robotics",
+    "automation",
+    "mechanical-engineering",
+    "knowledge-base"
+  ]
+}

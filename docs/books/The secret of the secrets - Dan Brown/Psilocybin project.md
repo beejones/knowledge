@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - psilocybin
+  - psychedelics
+  - clinical-research
+  - neuroscience
+---
+
 There are two projects that are often confused when discussing the history of psilocybin:
 
 1. **The Harvard Psilocybin Project (1960–1963)** – an academic experiment led by Timothy Leary and Richard Alpert.

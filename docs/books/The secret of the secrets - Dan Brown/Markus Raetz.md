@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - markus-raetz
+  - optical-illusions
+  - visual-perception
+  - art
+---
+
 Here are some of the fascinating optical illusions by Swiss artist **Markus Raetz**. His work plays with perspective: what you see changes as you move around the sculpture.
 
 ## 1. The rotating head – Kopfdraht

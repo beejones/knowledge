@@ -1,3 +1,11 @@
+---
+tags:
+  - ghk-cu
+  - copper-peptide
+  - peptides
+  - skin-biology
+---
+
 **GHK-Cu** (ook wel kopertripeptide of copper peptide genoemd) is een klein, natuurlijk peptide van drie aminozuren (glycine-histidine-lysine) dat koper bindt. Het komt van nature voor in je lichaam (in bloedplasma, speeksel en urine). De hoeveelheid daalt naarmate je ouder wordt.
 
 Het werkt als een **signaalstof** die cellen aanzet tot herstel. Het stimuleert onder andere de aanmaak van collageen en elastine (voor stevigheid van de huid), helpt bij wondgenezing, heeft een ontstekingsremmende werking en werkt als antioxidant.

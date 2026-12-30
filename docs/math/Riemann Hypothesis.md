@@ -1,3 +1,11 @@
+---
+tags:
+  - riemann-hypothesis
+  - analytic-number-theory
+  - prime-numbers
+  - mathematics
+---
+
 The **Riemann Hypothesis** is one of the most famous mathematical problems ever posed. It dates back to 1859, and it concerns something that sounds quite simple: **the hidden pattern behind prime numbers**.
 
 And yes, there has been a remarkable development in November 2026: mathematician **Levent Alpöge**, working with Anthropic's AI model Claude, announced a proof. The proof has passed extensive computer verification, although the mathematical community is still working to understand and evaluate it fully. [AP News](https://apnews.com/article/4fe8b69a891f160f9e7f0c85af8c55c8?utm_source=chatgpt.com)

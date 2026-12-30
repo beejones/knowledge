@@ -6,3 +6,4 @@ mkdocs-glightbox
 mkdocs-mermaid2-plugin
 mkdocs-section-index
 mkdocs-redirects
+qrcode[pil]

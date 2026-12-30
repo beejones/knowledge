@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - franz-kafka
+  - the-metamorphosis
+  - literature
+  - existentialism
+---
+
 # The Metamorphosis – Franz Kafka (1915)
 
 

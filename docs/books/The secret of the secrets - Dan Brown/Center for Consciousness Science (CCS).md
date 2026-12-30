@@ -1,3 +1,12 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - consciousness-research
+  - neuroscience
+  - academic-research
+---
+
 The **Center for Consciousness Science (CCS)** is a research centre at the **University of Michigan**. Its purpose is to understand how consciousness arises from brain activity, how it changes in different states, and how that knowledge can improve medical care.
 
 It is particularly interesting because it investigates consciousness through neuroscience, anaesthesia, sleep, psychedelics and near-death experiences.

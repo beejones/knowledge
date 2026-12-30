@@ -1,3 +1,11 @@
+---
+tags:
+  - tailscale
+  - vpn
+  - wireguard
+  - networking
+---
+
 # Tailscale – Overall Overview and Recommendations
 
 Based on our discussions, Tailscale looks like a very interesting solution for your infrastructure. It could give you secure remote access to your Linux VMs, WSL2 development environment, web applications and other services without exposing them directly to the internet.

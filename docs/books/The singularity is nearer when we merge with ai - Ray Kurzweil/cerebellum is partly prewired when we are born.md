@@ -1,3 +1,11 @@
+---
+tags:
+  - cerebellum
+  - brain-development
+  - neuroscience
+  - motor-learning
+---
+
 Yes! And the computer boot analogy is actually quite good. The cerebellum is **partly prewired when we are born, but it is not a finished computational system**. It comes with an inherited biological architecture that is subsequently calibrated and refined through experience.
 
 This is particularly interesting when you look at it from an AI perspective.

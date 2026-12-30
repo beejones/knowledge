@@ -1,3 +1,11 @@
+---
+tags:
+  - fine-tuning
+  - cosmology
+  - physics
+  - philosophy-of-science
+---
+
 The statement is **partly a scientific observation and partly a philosophical interpretation**. It relates to one of the most fascinating questions in modern cosmology: the **fine-tuning of the universe**.
 
 Let's distinguish what science actually establishes from what remains speculative.

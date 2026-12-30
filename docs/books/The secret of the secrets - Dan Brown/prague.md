@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - prague
+  - czech-republic
+  - novel-setting
+  - travel-and-history
+---
+
 **The City of a Hundred Spires** is **Prague**, the capital of the Czech Republic.
 
 

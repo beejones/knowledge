@@ -1,3 +1,11 @@
+---
+tags:
+  - blade-runner-2049
+  - intelligent-environments
+  - immersive-computing
+  - smart-buildings
+---
+
 Yes! And this is actually a very active research area. What Dr. Ana Stelline has in *Blade Runner 2049* is a combination of several technologies that researchers are already developing.
 
 Her room is particularly interesting because it isn't simply a virtual-reality environment. It is a **physically isolated, environmentally controlled space whose entire appearance and atmosphere can be changed on demand.**

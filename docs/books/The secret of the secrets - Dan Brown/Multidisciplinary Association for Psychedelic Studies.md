@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - maps
+  - psychedelic-research
+  - clinical-research
+  - mental-health
+---
+
 The **Multidisciplinary Association for Psychedelic Studies (MAPS)** is a nonprofit research and educational organisation founded in 1986 by **Rick Doblin**. It is one of the most influential organisations behind the modern revival of scientific research into psychedelics.
 
 Its central idea is that substances such as MDMA, LSD and psilocybin may have therapeutic applications, particularly when combined with carefully supervised psychotherapy.

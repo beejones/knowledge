@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - sleep-paralysis
+  - hypnagogia
+  - dreams
+  - sleep-science
+---
+
 What you describe is particularly interesting because it sounds like it may be **more than ordinary lucid dreaming**. There is a recognised sleep phenomenon that comes quite close to your description: **sleep paralysis combined with hypnagogic or hypnopompic experiences**.
 
 There are also some interesting neurological explanations for the tingling sensation you experienced.

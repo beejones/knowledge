@@ -1,3 +1,11 @@
+---
+tags:
+  - post-quantum-cryptography
+  - cryptography
+  - cybersecurity
+  - artificial-intelligence
+---
+
 # Post-quantum cryptography: state of the art and the impact of AI
 
 **Status reviewed:** 29 December 2026

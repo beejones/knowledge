@@ -1,3 +1,11 @@
+---
+tags:
+  - neuroplasticity
+  - learning
+  - genetics
+  - ray-kurzweil
+---
+
 No. When you train your cerebellum, you do **not normally change your DNA in a way that passes the acquired skill to your children**.
 
 However, your question touches on a fascinating subject in evolutionary biology: the relationship between learning, genetics and inheritance.

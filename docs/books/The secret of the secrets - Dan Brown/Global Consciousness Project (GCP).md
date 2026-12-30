@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - global-consciousness-project
+  - parapsychology
+  - random-number-generators
+  - research-methods
+---
+
 The **Global Consciousness Project (GCP)** is one of the more intriguing and controversial attempts to investigate whether human consciousness might be interconnected on a global scale — and whether collective human attention can produce measurable effects in the physical world.
 
 It is particularly relevant to the themes we've been discussing: nonlocal consciousness, the brain-as-receiver hypothesis, and the possibility of a shared field of consciousness.

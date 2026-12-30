@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - menger-sponge
+  - fractals
+  - geometry
+  - mathematics
+---
+
 The **Menger sponge** is a fascinating three-dimensional fractal. You can think of it as the three-dimensional equivalent of the Koch snowflake.
 
 It is created by repeatedly removing smaller cubes from a larger cube, following a very simple mathematical rule.

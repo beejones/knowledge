@@ -155,4 +155,4 @@ tags:
 ---
 ```
 
-Use short, lowercase, hyphen-separated tags and reuse existing tags where possible. The current implementation displays tags; it does not yet create a separate tag-search or tag-index page.
+Use short, lowercase, hyphen-separated tags and reuse existing tags where possible. The Material tags plugin remains enabled for metadata extraction, but its built-in top-of-page rendering is disabled (`tags: false`). The shared `docs/hooks/page_qr.py` hook renders each page's tags directly underneath its QR code. The current implementation displays tags; it does not yet create a separate tag-search or tag-index page.

@@ -1,3 +1,11 @@
+---
+tags:
+  - cerebellum
+  - neuroscience
+  - motor-control
+  - brain-anatomy
+---
+
 The cerebellum is particularly interesting when viewed through the lens of artificial intelligence because **it performs some functions that are remarkably similar to mechanisms used in machine learning, especially prediction, error correction and adaptive learning.**
 
 In fact, some neuroscientists consider the cerebellum one of nature's most sophisticated learning machines.

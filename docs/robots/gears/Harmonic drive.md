@@ -1,3 +1,11 @@
+---
+tags:
+  - harmonic-drive
+  - robotics
+  - mechanical-engineering
+  - gears
+---
+
 A **harmonic drive** (also called a *strain wave gear*) is a highly precise gearbox used in robots, particularly robotic arms and humanoid robots.
 
 Its main purpose is to **reduce motor speed while dramatically increasing torque**, with extremely high positioning accuracy and very little mechanical backlash.

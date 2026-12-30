@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - echelon
+  - signals-intelligence
+  - surveillance
+  - privacy
+---
+
 **ECHELON was a real global electronic surveillance system associated with the intelligence agencies of the United States, United Kingdom, Canada, Australia and New Zealand.**
 
 It is particularly interesting because it represents one of the earliest known attempts to automate large-scale interception and analysis of worldwide communications.

@@ -1,3 +1,11 @@
+---
+tags:
+  - neocortex
+  - brain-anatomy
+  - neuroscience
+  - cognitive-science
+---
+
 The **neocortex** is arguably the most important structure in the human brain when discussing the relationship between neuroscience, artificial intelligence and Ray Kurzweil's vision of the Singularity.
 
 It is the part of the brain responsible for much of our higher-level cognition: reasoning, language, abstract thinking, perception, planning and conscious thought.

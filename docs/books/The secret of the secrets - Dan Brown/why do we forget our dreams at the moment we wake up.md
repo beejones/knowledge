@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - dreams
+  - memory
+  - sleep
+  - neuroscience
+---
+
 This is one of the most fascinating aspects of dreaming. You can experience an incredibly vivid dream, involving people, places, conversations and emotions, and yet **within seconds of waking up, much of it can disappear almost completely.**
 
 There are several neurological reasons for this.

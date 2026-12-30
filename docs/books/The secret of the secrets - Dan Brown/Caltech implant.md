@@ -1,3 +1,12 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - brain-computer-interface
+  - neural-prosthetics
+  - neuroscience
+---
+
 You may be referring to the **brain implant developed by Professor Richard Andersen's laboratory at Caltech**, which was used in experiments with a paralysed patient named Erik Sorto.
 
 There is an interesting connection to our discussion about out-of-body experiences.

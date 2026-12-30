@@ -1,3 +1,11 @@
+---
+tags:
+  - entrepreneurship
+  - business-strategy
+  - artificial-intelligence
+  - future-of-work
+---
+
 Here is a detailed, chapter-by-chapter breakdown of the video featuring **Daniel Priestley** and **Chris Koerner** on *The Diary Of A CEO* podcast:
 
 ---

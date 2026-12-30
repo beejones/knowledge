@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - caduceus
+  - hermes
+  - greek-mythology
+  - symbolism
+---
+
 The **caduceus** is the staff traditionally carried by **Hermes**, the messenger of the Greek gods. It is one of the most recognisable symbols from Greek mythology and has accumulated several layers of symbolic meaning involving communication, transformation, balance and healing.
 
 It is particularly interesting when viewed alongside the themes of *The Secret of Secrets*: ancient symbolism, consciousness and the relationship between the physical and spiritual worlds.

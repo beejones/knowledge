@@ -1,3 +1,11 @@
+---
+tags:
+  - blade-runner-2049
+  - holograms
+  - humanoid-robots
+  - robotics
+---
+
 I think the answer is **no, but holograms could replace humanoid robots in many situations where physical interaction isn't necessary.**
 
 In fact, I suspect the future will involve three complementary technologies: AI holograms, humanoid robots and AI agents without any physical representation.

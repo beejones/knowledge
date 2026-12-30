@@ -1,3 +1,11 @@
+---
+tags:
+  - riemann-hypothesis
+  - rsa
+  - cryptography
+  - number-theory
+---
+
 The implications of the **Riemann Hypothesis (RH) for RSA are interesting, but perhaps not what you would expect: it could improve our ability to identify prime numbers, but it does not directly make RSA easier to crack.**
 
 There are two fundamentally different mathematical problems involved.

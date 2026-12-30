@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - nonlinear-dynamics
+  - chaos-theory
+  - mathematics
+  - complex-systems
+---
+
 **Nonlinear mathematics** is the branch of mathematics that studies systems where the output is not proportional to the input.
 
 It is particularly important when studying complex systems such as the human brain, consciousness, ecosystems, weather, financial markets and even the evolution of societies.

@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - edgar-allan-poe
+  - literature
+  - short-fiction
+  - gothic-fiction
+---
+
 **“The Cask of Amontillado”** is a famous short story written by American author **Edgar Allan Poe**, first published in 1846. It is one of the classic tales of psychological horror, revenge and murder.
 
 It is particularly interesting because Poe never tells us exactly what the victim did to deserve his fate.

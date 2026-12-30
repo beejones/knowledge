@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - maxwells-demon
+  - thermodynamics
+  - information-theory
+  - statistical-mechanics
+---
+
 **Maxwell's demon** is one of the most famous thought experiments in physics. It challenges our understanding of the **second law of thermodynamics**, which states that the entropy of an isolated system cannot decrease.
 
 It was proposed in 1867 by Scottish physicist **James Clerk Maxwell**.

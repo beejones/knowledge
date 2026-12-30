@@ -1,3 +1,12 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - astral-projection
+  - out-of-body-experience
+  - altered-states
+---
+
 **Astral projection is generally considered a type of out-of-body experience (OOBE), but the two terms are not exactly interchangeable.**
 
 The main difference is that OOBE describes an experience, whereas astral projection is an interpretation of what is supposedly happening.

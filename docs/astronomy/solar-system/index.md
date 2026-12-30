@@ -1,3 +1,11 @@
+---
+tags:
+  - solar-system
+  - planetary-science
+  - astronomy
+  - knowledge-base
+---
+
 # Solar System
 
 The Solar System includes the Sun, eight planets, dwarf planets, moons, comets, asteroids, and vast populations of small icy bodies.

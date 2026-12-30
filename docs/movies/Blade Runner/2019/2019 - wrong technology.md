@@ -1,3 +1,11 @@
+---
+tags:
+  - blade-runner-2019
+  - technology
+  - science-fiction
+  - film-analysis
+---
+
 Absolutely! Watching *Blade Runner* today, the screens are probably one of the most striking examples of how wrong futuristic predictions can be.
 
 The film imagined 2019, but its technology looks like an extension of the late 1970s and early 1980s.

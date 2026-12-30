@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - sedlec-ossuary
+  - cistercians
+  - medieval-history
+  - kutna-hora
+---
+
 The **Cistercian monks of Sedlec** are closely connected to one of Europe's most extraordinary and macabre religious sites: the **Sedlec Ossuary**, often called the *Church of Bones*. It is in Kutná Hora, approximately 70 km east of Prague.
 
 The remarkable thing is that the decorations inside the chapel are made from the actual bones of tens of thousands of people.

@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - large-language-models
+  - neural-networks
+  - memory
+  - information-theory
+---
+
 **Yes! And I think you've identified one of the strongest arguments in favour of the brain-as-information-storage model.**
 
 Large Language Models (LLMs) demonstrate something remarkable: a neural network can absorb enormous amounts of information, encode it in its internal connections and subsequently retrieve and combine that information without having to consult the original documents.

@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - dream-decoding
+  - fmri
+  - neuroscience
+  - sleep-research
+---
+
 The BBC article, published on **4 April 2013**, is about a fascinating experiment by Japanese neuroscientists who developed a technique to identify some of the visual content of people's dreams by analysing their brain activity.
 
 The headline was **"Scientists 'read dreams' using brain scans."**

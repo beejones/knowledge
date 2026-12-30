@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - vel
+  - murugan
+  - hindu-mythology
+  - religious-symbolism
+---
+
 A **Vel** is a sacred spear associated with **Lord Murugan (also known as Kartikeya or Skanda)** in Hindu mythology.
 
 

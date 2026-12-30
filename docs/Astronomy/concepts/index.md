@@ -1,3 +1,11 @@
+---
+tags:
+  - astronomy
+  - astrobiology
+  - space-science
+  - knowledge-base
+---
+
 # Astronomy concepts
 
 Foundational ideas about the universe, planetary systems, and the possibility

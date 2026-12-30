@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - codex-gigas
+  - medieval-manuscripts
+  - bohemian-history
+  - religious-history
+---
+
 The **Devil's Bible**, officially known as the **Codex Gigas**, is a real medieval manuscript dating from the early 13th century. It is one of the largest and most mysterious surviving medieval books.
 
 And interestingly, it is kept in Stockholm, Sweden, rather than Prague, although its origins are closely connected to Bohemia (modern-day Czech Republic).

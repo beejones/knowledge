@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - hebbian-learning
+  - synaptic-plasticity
+  - neuroscience
+  - learning
+---
+
 **Hebbian learning** is one of the fundamental principles explaining how the brain learns and forms memories by strengthening connections between neurons.
 
 It is often summarised by the famous phrase:

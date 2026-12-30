@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - near-infrared-spectroscopy
+  - neuroimaging
+  - neuroscience
+  - research-methods
+---
+
 # Near-infrared spectroscopy (NIRS)
 
 **Near-infrared spectroscopy (NIRS)** is a technique that uses light to measure changes in the chemical composition of materials or tissues.

@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - minds-eye
+  - mental-imagery
+  - visual-perception
+  - cognitive-neuroscience
+---
+
 The **mind's eye** is the ability to create or experience images in your mind without actually seeing them with your physical eyes.
 
 It is also called **mental imagery** or, in scientific terminology, *visual imagery*.

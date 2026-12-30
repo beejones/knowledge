@@ -1,8 +1,9 @@
 ---
-title: The Secret of Secrets: consciousness reading map
+title: "The Secret of Secrets: consciousness reading map"
 description: A guide to the existing Secret of Secrets notes that discuss consciousness and related phenomena.
 tags:
   - consciousness
+  - dan-brown
   - secret-of-secrets
   - reading-map
   - nonlocal-consciousness

@@ -1,3 +1,11 @@
+---
+tags:
+  - aixi
+  - universal-artificial-intelligence
+  - reinforcement-learning
+  - algorithmic-information-theory
+---
+
 # AIXI: a mathematical model of universal intelligence
 
 AIXI (pronounced “ai̯k͡si”) is a theoretical model of an agent that learns about an unknown environment and chooses actions to maximise expected future reward. Proposed by Marcus Hutter, it combines **Solomonoff induction**—a universal, program-based theory of prediction—with **sequential decision-making**.

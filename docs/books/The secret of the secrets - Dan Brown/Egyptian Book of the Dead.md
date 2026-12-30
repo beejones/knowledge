@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - ancient-egypt
+  - egyptology
+  - funerary-texts
+  - religion
+---
+
 The **Egyptian Book of the Dead** is one of the most fascinating religious texts in human history. It is an ancient collection of spells, prayers, instructions and rituals intended to help the deceased navigate the afterlife.
 
 Its original Egyptian name is often translated as **The Book of Going Forth by Day**.

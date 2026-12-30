@@ -1,3 +1,12 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - cognitive-dissonance
+  - psychology
+  - social-psychology
+---
+
 **Cognitive dissonance is the mental discomfort you experience when your beliefs, values or knowledge conflict with your actions or with new information.**
 
 Your brain wants consistency. When something contradicts what you believe or how you see yourself, it creates psychological tension. To reduce that tension, you may change your behaviour, adjust your beliefs or find reasons to justify the contradiction.

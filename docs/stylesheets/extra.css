@@ -373,7 +373,7 @@
   gap: 0.65rem;
 }
 
-.page-tags-wrap {
+.page-qr-tags {
   width: 100%;
   display: flex;
   flex-direction: column;
@@ -381,7 +381,7 @@
   gap: 0.35rem;
 }
 
-.page-tags-label {
+.page-qr-tags-label {
   color: var(--md-default-fg-color--light);
   font-size: 0.68rem;
   font-weight: 700;
@@ -389,7 +389,7 @@
   text-transform: uppercase;
 }
 
-.page-tags {
+.page-qr-tags-list {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
@@ -399,12 +399,12 @@
   list-style: none;
 }
 
-.page-tags li {
+.page-qr-tags-list li {
   margin: 0;
   padding: 0;
 }
 
-.page-tag {
+.page-qr-tag {
   display: inline-block;
   padding: 0.2rem 0.55rem;
   border: 1px solid var(--md-default-fg-color--lightest);

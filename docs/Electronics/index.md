@@ -1,3 +1,11 @@
+---
+tags:
+  - photonics
+  - optics
+  - optical-communications
+  - electronics
+---
+
 # Photonics
 
 Photonics is the science and technology of generating, guiding, controlling,

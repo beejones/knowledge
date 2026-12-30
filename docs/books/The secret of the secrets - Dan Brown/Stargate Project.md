@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - stargate-project
+  - remote-viewing
+  - intelligence-history
+  - parapsychology
+---
+
 The **Stargate Project** was a real, classified American military and intelligence programme that investigated whether people could use psychic abilities to gather information about distant locations, secret installations and military activities.
 
 It sounds like science fiction, but the programme genuinely existed. The movie *The Men Who Stare at Goats* draws inspiration from some of the same Cold War-era military experiments, although it mixes documented history with satire, exaggeration and fiction.

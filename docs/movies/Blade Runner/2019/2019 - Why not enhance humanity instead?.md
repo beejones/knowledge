@@ -1,3 +1,11 @@
+---
+tags:
+  - blade-runner-2019
+  - transhumanism
+  - human-enhancement
+  - bioethics
+---
+
 That's actually one of the most interesting questions raised by *Blade Runner*. And it touches on a fundamental issue in technological evolution: **Why would we recreate ourselves instead of improving ourselves?**
 
 Your question is essentially: if we have the biotechnology to manufacture an artificial human, why not use that technology to enhance existing humans?

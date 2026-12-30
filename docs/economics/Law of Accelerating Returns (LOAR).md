@@ -1,3 +1,11 @@
+---
+tags:
+  - law-of-accelerating-returns
+  - ray-kurzweil
+  - exponential-growth
+  - technological-progress
+---
+
 The **Law of Accelerating Returns (LOAR)** is a theory developed and popularised by futurist and inventor **Ray Kurzweil**.
 
 It describes how technological progress accelerates over time: **the rate of technological improvement itself increases.**

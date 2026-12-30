@@ -1,3 +1,11 @@
+---
+tags:
+  - linux
+  - bash
+  - process-management
+  - system-administration
+---
+
 # Terminate Optimizer Worker Processes
 
 This document describes a targeted script for terminating optimizer worker

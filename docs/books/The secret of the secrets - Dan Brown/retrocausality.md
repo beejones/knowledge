@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - retrocausality
+  - causality
+  - quantum-foundations
+  - theoretical-physics
+---
+
 **Retrocausality is the idea that an event in the future can influence an event in the past.**
 
 Ordinary causality works in one direction:

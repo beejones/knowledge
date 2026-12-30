@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - ganzfeld-experiment
+  - parapsychology
+  - experimental-psychology
+  - research-methods
+---
+
 The **Ganzfeld experiment** is one of the best-known scientific experiments investigating telepathy and extrasensory perception (ESP).
 
 It is particularly interesting in the context of our discussions about nonlocal consciousness because researchers designed it to test whether one person can receive information directly from another person's mind, without using conventional senses.

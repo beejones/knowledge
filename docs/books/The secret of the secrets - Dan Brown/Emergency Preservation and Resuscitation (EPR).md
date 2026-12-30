@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - vagus-nerve-stimulation
+  - neuromodulation
+  - neuroscience
+  - clinical-research
+---
+
 **Vagus Nerve Stimulation (VNS)** is a scientifically established medical technique that uses mild electrical impulses to stimulate the vagus nerve, one of the most important communication pathways between your brain and body.
 
 It is particularly interesting because it connects three areas:

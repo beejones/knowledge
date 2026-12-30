@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - in-q-tel
+  - venture-capital
+  - intelligence-community
+  - technology-innovation
+---
+
 **In-Q-Tel (IQT) is one of the most interesting organisations at the intersection of Silicon Valley, venture capital, artificial intelligence and intelligence agencies.**
 
 In simple terms, it is a venture capital organisation established by the CIA to ensure that American intelligence agencies have early access to emerging technologies developed by private companies.

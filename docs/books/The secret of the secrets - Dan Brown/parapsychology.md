@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - parapsychology
+  - psi-research
+  - scientific-method
+  - research-history
+---
+
 This is an interesting passage because Dan Brown is touching on a real scientific controversy: **parapsychology**, the study of phenomena such as telepathy, clairvoyance and precognition.
 
 However, Katherine Solomon's statement that science has *proven* these phenomena are real is considerably stronger than what the scientific evidence supports.

@@ -1,3 +1,11 @@
+---
+tags:
+  - blade-runner-2049
+  - blade-runner
+  - science-fiction
+  - film-analysis
+---
+
 # Blade Runner 2049 (2017) – Spoiler-free overview
 
 

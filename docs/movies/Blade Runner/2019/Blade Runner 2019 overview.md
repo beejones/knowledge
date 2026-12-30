@@ -1,3 +1,11 @@
+---
+tags:
+  - blade-runner-2019
+  - blade-runner
+  - cyberpunk
+  - film-analysis
+---
+
 # Blade Runner (1982) – Overview Spooler free
 
 ### 1. The setting

@@ -1,3 +1,11 @@
+---
+tags:
+  - drake-equation
+  - extraterrestrial-life
+  - astrobiology
+  - probability
+---
+
 # The Drake equation
 
 The **Drake equation** is a framework for estimating how many technological

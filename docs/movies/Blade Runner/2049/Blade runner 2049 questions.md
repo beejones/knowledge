@@ -1,3 +1,11 @@
+---
+tags:
+  - blade-runner-2049
+  - film-analysis
+  - philosophy
+  - future-society
+---
+
 Yes. Although *Blade Runner 2049* continues the philosophical questions of the original, Denis Villeneuve introduces several new themes and takes others in quite different directions.
 
 I would distinguish between the themes shared with the original and the new ideas developed in 2049.

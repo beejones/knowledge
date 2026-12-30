@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - bioelectronics
+  - nanotechnology
+  - biomaterials
+  - neural-engineering
+---
+
 A **nanoelectric biofilament** is a hypothetical microscopic fibre that combines biological and electronic properties. The term appears in Dan Brown's *The Secret of Secrets*, where it is described as a possible building block for an artificial neuron.
 
 The interesting thing is that, although the exact technology is fictional, the underlying scientific ideas are very real.

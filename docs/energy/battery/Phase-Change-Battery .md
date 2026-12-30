@@ -1,3 +1,11 @@
+---
+tags:
+  - phase-change-materials
+  - thermal-energy-storage
+  - batteries
+  - energy-storage
+---
+
 # Phase-Change Battery Explained
 
 ## Overview

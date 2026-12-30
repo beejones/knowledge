@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - epilepsy
+  - out-of-body-experience
+  - neurology
+  - altered-states
+---
+
 Yes. **Certain epileptic seizures can produce experiences remarkably similar to an out-of-body experience (OOBE).** This is particularly interesting because it gives neuroscientists a way to investigate how the brain creates our sense of being located inside our own bodies.
 
 However, an epileptic seizure and an OOBE are not the same thing.

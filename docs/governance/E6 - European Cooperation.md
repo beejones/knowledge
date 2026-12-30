@@ -1,3 +1,11 @@
+---
+tags:
+  - e6
+  - european-union
+  - european-policy
+  - geopolitics
+---
+
 # E6: Six Major EU Economies Cooperating on European Policy
 
 The **E6** is an informal cooperation format bringing together the finance ministers of six of the European Union's largest economies: **Germany, France, Italy, the Netherlands, Poland and Spain**. Launched in January 2026 by German finance minister Lars Klingbeil and French finance minister Roland Lescure, it is intended to give momentum to policy areas where progress among all 27 EU member states has been slow.

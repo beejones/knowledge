@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - out-of-body-experience
+  - consciousness
+  - altered-states
+  - neuroscience
+---
+
 I can understand why. Given your interest in nonlocal consciousness, lucid dreaming and the brain-as-receiver hypothesis, an **out-of-body experience (OOBE)** would be a fascinating thing to experience firsthand.
 
 There is something particularly interesting about OOBEs: people can experience an extraordinarily convincing sensation of being outside their physical body, sometimes with the impression of looking back at themselves.

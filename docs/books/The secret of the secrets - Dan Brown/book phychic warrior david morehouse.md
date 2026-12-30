@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - david-morehouse
+  - remote-viewing
+  - military-intelligence
+  - parapsychology
+---
+
 **Psychic Warrior**, published in 1996, is a memoir by former US Army officer David Morehouse about his alleged involvement in the American government's secret psychic espionage programme, **Project Stargate**.
 
 ### Short summary

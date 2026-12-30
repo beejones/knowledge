@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - nonlocal-consciousness
+  - consciousness
+  - philosophy-of-mind
+  - neuroscience
+---
+
 **Nonlocal consciousness** is the idea that consciousness is not entirely produced or confined by the physical brain. Instead, consciousness may exist independently of the brain, or may be connected to something beyond the individual's body.
 
 It is a fascinating concept because it challenges one of the fundamental assumptions of modern neuroscience: that consciousness emerges from processes occurring inside the brain.

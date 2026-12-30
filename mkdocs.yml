@@ -37,6 +37,8 @@ theme:
 
 plugins:
   - search
+  - tags:
+      tags: false
   - awesome-pages
   - minify
   - glightbox
@@ -65,7 +67,5 @@ extra_css:
   - stylesheets/extra.css
 
 hooks:
+  # Appends each page's canonical QR footer and its front-matter tags.
   - docs/hooks/page_qr.py
-extra_javascript:
-  - https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js
-  - javascripts/page-qr.js

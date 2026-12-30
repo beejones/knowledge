@@ -1,3 +1,11 @@
+---
+tags:
+  - google-jax
+  - machine-learning
+  - automatic-differentiation
+  - python
+---
+
 **JAX is Google's high-performance numerical computing framework for machine learning.** It is particularly interesting because it is designed for training very large neural networks across thousands of GPUs or TPUs.
 
 And yes: **xAI uses JAX.** In fact, xAI explicitly disclosed that it used JAX in developing and training Grok.

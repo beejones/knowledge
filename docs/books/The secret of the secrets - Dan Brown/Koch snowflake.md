@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - koch-snowflake
+  - fractals
+  - geometry
+  - mathematics
+---
+
 The **Koch snowflake** is one of the most famous examples of a fractal: a mathematical shape with an infinitely repeating pattern.
 
 It was introduced by Swedish mathematician **Helge von Koch in 1904**.

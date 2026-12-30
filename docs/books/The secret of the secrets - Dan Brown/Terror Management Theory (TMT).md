@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - terror-management-theory
+  - social-psychology
+  - mortality
+  - human-behaviour
+---
+
 **Terror Management Theory (TMT)** is a psychological theory that attempts to explain how human beings cope with the knowledge that they are going to die.
 
 Its central idea is fascinating:

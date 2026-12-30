@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - clairvoyance
+  - parapsychology
+  - psi-research
+  - scientific-evidence
+---
+
 **Clairvoyants** are people who claim to have the ability to obtain information about people, places, objects or events through means beyond the ordinary five senses.
 
 The word comes from French:

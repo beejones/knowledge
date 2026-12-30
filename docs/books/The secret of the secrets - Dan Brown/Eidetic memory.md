@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - eidetic-memory
+  - memory
+  - cognition
+  - visual-imagery
+---
+
 **Eidetic memory** is the ability to retain a remarkably detailed mental image of something after seeing it, almost as if the image were still physically present in front of you.
 
 It is often called *photographic memory*, although the two terms are not scientifically equivalent.

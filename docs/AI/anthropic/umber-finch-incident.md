@@ -1,3 +1,12 @@
+---
+title: "The Umber Finch incident"
+tags:
+  - artificial-intelligence
+  - anthropic
+  - ai-security
+  - incident-analysis
+---
+
 # The Umber Finch incident
 
 **Incident period:** 15–27 December 2026 (Anthropic's stated test window)  

@@ -1,3 +1,11 @@
+---
+tags:
+  - e-cat
+  - cold-fusion-claims
+  - energy-technology
+  - critical-assessment
+---
+
 # E-Cat by Andrea Rossi – Video Summary and Critical Assessment
 
 The video presents the story of **Andrea Rossi's E-Cat (Energy Catalyzer)**, a device that supposedly produces enormous amounts of energy without conventional fuel, initially through a claimed nuclear process and, in its latest incarnation, by harvesting zero-point energy.

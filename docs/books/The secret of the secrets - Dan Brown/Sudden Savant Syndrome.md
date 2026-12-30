@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - acquired-savant-syndrome
+  - neuroscience
+  - brain-injury
+  - creativity
+---
+
 **Sudden Savant Syndrome**, also called *Acquired Savant Syndrome*, is a fascinating and still poorly understood neurological phenomenon in which someone develops extraordinary intellectual or artistic abilities following a brain injury, neurological illness or other change in brain function.
 
 Imagine someone who has never been particularly interested in mathematics suddenly being able to perform extremely complicated calculations mentally, or someone with no artistic background suddenly producing remarkably detailed paintings.

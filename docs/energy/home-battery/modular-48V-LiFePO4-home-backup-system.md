@@ -1,3 +1,11 @@
+---
+tags:
+  - lifepo4
+  - home-battery
+  - backup-power
+  - electrical-design
+---
+
 Excellent. I would build this as a **modular 48V LiFePO4 home backup system**, inspired by Will Prowse's design, but adapted to European electrical standards and Belgian regulations.
 
 The idea is to start with approximately 10kWh of battery storage, have automatic switching when the electricity fails, and make it possible to expand to 20–30kWh without replacing the original equipment.

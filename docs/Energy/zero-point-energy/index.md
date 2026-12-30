@@ -1,3 +1,11 @@
+---
+tags:
+  - zero-point-energy
+  - quantum-physics
+  - vacuum-energy
+  - casimir-effect
+---
+
 # Zero-point energy
 
 **Zero-point energy (ZPE)** is the lowest energy a quantum system can have. Unlike a classical oscillator, which can in principle sit motionless at the bottom of its potential, a quantum oscillator retains a non-zero ground-state energy. In quantum field theory, the corresponding idea applies to the modes of fields—even when no real particles are present.

@@ -1,3 +1,11 @@
+---
+tags:
+  - peptides
+  - amino-acids
+  - biochemistry
+  - proteins
+---
+
 **Peptiden zijn korte ketens van aminozuren** (de bouwstenen van eiwitten). Eiwitten zijn lange ketens, peptiden zijn korte stukjes (meestal 2 tot ongeveer 50 aminozuren). Ze werken in je lichaam als **boodschappers**: ze geven cellen opdrachten, zoals “maak insuline”, “voel je vol” of “bouw bot op”.
 
 ### Hoe worden ze gebruikt om de gezondheid te verbeteren?

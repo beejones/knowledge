@@ -1,3 +1,11 @@
+---
+tags:
+  - blade-runner-2049
+  - holography
+  - augmented-reality
+  - human-computer-interaction
+---
+
 Not necessarily. But you've identified an important distinction: **displaying a 3D image in space is fundamentally different from creating something that can physically interact with the real world.**
 
 A hologram can appear to sit on a table, but that doesn't mean it can pick up a glass.

@@ -1,3 +1,12 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - immersive-computing
+  - virtual-reality
+  - human-computer-interaction
+---
+
 **Immersive Computing** is an approach to computing in which technology makes digital information feel like part of your physical environment, rather than something you simply look at on a conventional screen.
 
 Instead of interacting with a computer through a keyboard, mouse and monitor, you interact with digital environments using your vision, hearing, movements, gestures and sometimes touch.

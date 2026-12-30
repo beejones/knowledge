@@ -1,3 +1,10 @@
+---
+tags:
+  - artificial-intelligence
+  - tool-calling
+  - knowledge-base
+---
+
 # Tool calling
 
 Tool calling (also known as function calling) allows an AI model to ask an

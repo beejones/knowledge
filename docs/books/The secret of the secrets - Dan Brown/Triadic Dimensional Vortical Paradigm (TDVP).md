@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - tdvp
+  - consciousness
+  - mathematical-models
+  - speculative-theories
+---
+
 The **Triadic Dimensional Vortical Paradigm (TDVP)** is a speculative theory of reality developed by **Vernon Neppe** and **Edward Close**, beginning around 2011.
 
 It is particularly relevant to our previous discussion about nonlocal consciousness because TDVP proposes something quite radical:

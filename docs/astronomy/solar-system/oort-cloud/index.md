@@ -1,3 +1,11 @@
+---
+tags:
+  - oort-cloud
+  - comets
+  - solar-system
+  - astronomy
+---
+
 # The Oort Cloud
 
 The **Oort Cloud** is a hypothesised, roughly spherical reservoir of icy bodies surrounding the Solar System at enormous distances from the Sun. It is thought to be the source of many **long-period comets**. Unlike the planets and the Kuiper Belt, the Oort Cloud has never been directly observed: its existence is inferred from comet orbits and models of Solar System formation.

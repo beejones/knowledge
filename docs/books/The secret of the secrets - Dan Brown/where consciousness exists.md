@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - consciousness
+  - neuroscience
+  - philosophy-of-mind
+  - nonlocal-consciousness
+---
+
 There are several theories about **where consciousness exists, where it is stored, and how an individual mind connects to a potentially larger consciousness**.
 
 An important distinction: some theories suggest consciousness is stored somewhere outside the brain; others suggest that consciousness isn't stored anywhere at all, but is a fundamental property of reality.

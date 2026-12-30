@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - twin-paradox
+  - special-relativity
+  - spacetime
+  - physics
+---
+
 The **Twin Paradox** is one of the most fascinating thought experiments in physics. It demonstrates that time is not absolute: **two people can experience different amounts of elapsed time, even though they started together and eventually meet again.**
 
 It comes from Albert Einstein's theory of special relativity, published in 1905.

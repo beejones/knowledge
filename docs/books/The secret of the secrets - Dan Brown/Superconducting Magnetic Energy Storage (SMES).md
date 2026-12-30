@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - smes
+  - superconductivity
+  - energy-storage
+  - electrical-engineering
+---
+
 **Superconducting Magnetic Energy Storage (SMES)** is a technology that stores electricity directly in a magnetic field, using a coil made from superconducting material.
 
 What makes it remarkable is that it can release enormous amounts of electrical power almost instantaneously, with very little energy lost in the superconducting coil.

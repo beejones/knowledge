@@ -1,3 +1,11 @@
+---
+tags:
+  - kras
+  - oncology
+  - precision-medicine
+  - targeted-therapy
+---
+
 **KRAS** is een gen dat een belangrijke rol speelt bij de regulering van celgroei. Bepaalde mutaties in dat gen kunnen ervoor zorgen dat cellen ongecontroleerd blijven groeien en kanker veroorzaken.
 
 Het interessante is dat wetenschappers erin geslaagd zijn om geneesmiddelen te ontwikkelen die het afwijkende KRAS-eiwit rechtstreeks blokkeren. Dat was jarenlang een van de moeilijkste uitdagingen in de kankerbehandeling.

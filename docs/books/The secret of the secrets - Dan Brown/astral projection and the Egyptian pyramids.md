@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - astral-projection
+  - ancient-egypt
+  - egyptian-pyramids
+  - altered-states
+---
+
 The connection between **astral projection and the Egyptian pyramids** is fascinating because it brings together ancient Egyptian beliefs about the soul, the afterlife, sacred architecture and modern esoteric interpretations.
 
 There is, however, an important distinction: ancient Egyptians genuinely believed that aspects of the soul could exist independently of the physical body, but the idea that the Great Pyramid was specifically designed as a machine for astral projection is a much later interpretation.

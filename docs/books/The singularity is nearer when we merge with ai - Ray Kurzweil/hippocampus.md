@@ -1,3 +1,11 @@
+---
+tags:
+  - hippocampus
+  - memory
+  - neuroscience
+  - brain-anatomy
+---
+
 The **hippocampus** is one of the most fascinating structures in the human brain, particularly when studying the relationship between biological intelligence, memory, learning and artificial intelligence.
 
 If we simplify the three brain structures we've discussed:

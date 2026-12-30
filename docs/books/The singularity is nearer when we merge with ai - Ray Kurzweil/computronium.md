@@ -1,3 +1,11 @@
+---
+tags:
+  - computronium
+  - computational-matter
+  - future-technology
+  - futurism
+---
+
 **Computronium** is a hypothetical form of matter or material optimized to perform computation as efficiently as physically possible.
 
 The concept is closely associated with futurist **Norman Margolus**, **Eric Drexler**, and Ray Kurzweil's vision of the technological future.

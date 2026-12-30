@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - remote-viewing
+  - parapsychology
+  - intelligence-history
+  - research-methods
+---
+
 **No. Remote viewing does not normally involve an out-of-body experience (OOBE).** They are two distinct phenomena, although some people believe they may share an underlying mechanism: consciousness accessing information beyond the physical senses.
 
 There is an interesting distinction between them.

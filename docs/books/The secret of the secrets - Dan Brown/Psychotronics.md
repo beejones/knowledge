@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - psychotronics
+  - parapsychology
+  - history-of-research
+  - pseudoscience-claims
+---
+
 **Psychotronics is a Cold War-era field of research that attempted to investigate whether the human mind could interact directly with physical matter, energy or information — potentially without using the ordinary senses or conventional communication channels.**
 
 It is particularly relevant to our discussions about Nikola Tesla, nonlocal consciousness, telepathy and the brain as a receiver.

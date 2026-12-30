@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - golem-of-prague
+  - jewish-folklore
+  - prague
+  - cultural-history
+---
+
 The most famous Golem legend comes from **Prague**, which makes it particularly relevant to Dan Brown's *The Secret of Secrets*.
 
 ## The Golem of Prague

@@ -1,3 +1,11 @@
+---
+tags:
+  - knowledge-base
+  - reference
+  - learning
+  - topics
+---
+
 <div class="home-hero" markdown>
 
 <div class="hero-copy" markdown>

@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - consciousness
+  - fractals
+  - complexity-science
+  - mathematical-models
+---
+
 The relationship between **consciousness and fractals** is a fascinating area where mathematics, neuroscience and theories of complexity meet.
 
 The central idea is that the brain is not simply a collection of isolated neurons. It is a complex, interconnected system with patterns that repeat at different scales. Some of these patterns have fractal properties.

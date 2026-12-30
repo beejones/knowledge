@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - bardo
+  - tibetan-buddhism
+  - subtle-body
+  - afterlife
+---
+
 The **Bardo Body** (sometimes called the *subtle body* or *intermediate body*) comes from Tibetan Buddhist teachings. It is particularly interesting in relation to our discussions about out-of-body experiences, astral projection and nonlocal consciousness.
 
 The central idea is that consciousness can experience existence independently of its ordinary physical body, particularly in the period between death and rebirth.

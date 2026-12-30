@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - folimanka-shelter
+  - cold-war
+  - prague
+  - civil-defence
+---
+
 The **Folimanka Shelter (Kryt Folimanka)** is a genuine Cold War underground bunker in Prague. And yes, it has a history of secrecy, restricted areas and emergency infrastructure that makes it particularly interesting in the context of Dan Brown's *The Secret of Secrets*.
 
 However, there is an important distinction between its documented military-civil-defence purpose and speculation about secret operations.

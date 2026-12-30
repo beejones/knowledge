@@ -1,3 +1,11 @@
+---
+tags:
+  - fermi-paradox
+  - extraterrestrial-life
+  - astrobiology
+  - seti
+---
+
 # The Fermi paradox
 
 The **Fermi paradox** is the apparent contradiction between the enormous number

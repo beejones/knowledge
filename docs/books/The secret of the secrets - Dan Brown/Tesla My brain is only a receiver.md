@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - nikola-tesla
+  - consciousness
+  - philosophy-of-mind
+  - receiver-theory
+---
+
 Nikola Tesla's famous statement that **"My brain is only a receiver"** expresses a fascinating idea: he believed that the human brain might not actually generate thoughts, but instead receive them from a source beyond the individual mind.
 
 This is particularly interesting given our recent discussion about nonlocal consciousness, retrocausality and the brain as a receiver rather than a generator.

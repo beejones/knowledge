@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - replication-crisis
+  - scientific-method
+  - research-methods
+  - research-integrity
+---
+
 The **replication crisis** is one of the most important developments in modern science. It refers to the discovery that a surprisingly large number of published scientific findings cannot be reliably reproduced when independent researchers repeat the experiments.
 
 In simple terms:

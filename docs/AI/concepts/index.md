@@ -1,3 +1,9 @@
+---
+tags:
+  - artificial-intelligence
+  - knowledge-base
+---
+
 # AI concepts
 
 This section explains the foundational ideas, mechanisms, and patterns behind

@@ -1,3 +1,11 @@
+---
+tags:
+  - blade-runner-2049
+  - joi
+  - artificial-intelligence
+  - holograms
+---
+
 Joi is actually one of the most interesting technological concepts in *Blade Runner 2049*. What makes her particularly fascinating is that she combines two technologies that are developing rapidly: **holographic displays and emotionally intelligent AI companions.**
 
 The short answer: We are making progress towards Joi, but we are nowhere near reproducing her full capabilities.

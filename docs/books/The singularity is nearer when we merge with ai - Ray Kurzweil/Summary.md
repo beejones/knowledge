@@ -1,3 +1,11 @@
+---
+tags:
+  - ray-kurzweil
+  - the-singularity-is-nearer
+  - artificial-intelligence
+  - futurism
+---
+
 # The Singularity Is Nearer: When We Merge with AI
 ### By Ray Kurzweil (2024)
 

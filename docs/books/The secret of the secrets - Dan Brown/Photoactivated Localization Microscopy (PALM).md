@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - palm-microscopy
+  - super-resolution-microscopy
+  - cell-biology
+  - imaging
+---
+
 **Photoactivated Localization Microscopy (PALM)** is a type of super-resolution fluorescence microscopy. It allows scientists to see structures inside cells at a scale far smaller than conventional light microscopes normally permit.
 
 It is particularly useful for studying individual proteins, molecules and the organisation of cellular structures.

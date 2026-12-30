@@ -1,3 +1,10 @@
+---
+tags:
+  - astronomy
+  - space-science
+  - knowledge-base
+---
+
 # Astronomy
 
 Astronomy explores the Solar System, stars, galaxies, and the wider universe.

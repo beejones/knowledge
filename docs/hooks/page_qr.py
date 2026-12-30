@@ -1,16 +1,27 @@
-# Append a page-specific QR code and optional tags to each rendered Markdown page.
+"""Append a page-specific QR code and optional tags to the final HTML page.
+
+The QR image is generated locally during the MkDocs build. This avoids relying
+on browser JavaScript or a third-party QR-generation CDN at viewing time.
+"""
 
 from html import escape
+import hashlib
+from pathlib import Path
+import posixpath
 from urllib.parse import urljoin
+
+import qrcode
 
 
 def _page_tags(page):
-    # Return normalized, non-empty page tags from Markdown front matter.
-    raw_tags = page.meta.get("tags", []) or []
+    """Return normalized, non-empty page tags from Markdown front matter."""
+    page_meta = getattr(page, "meta", None) or {}
+    raw_tags = page_meta.get("tags", []) or []
     if isinstance(raw_tags, str):
         raw_tags = [part.strip() for part in raw_tags.split(",")]
     if not isinstance(raw_tags, (list, tuple, set)):
         return []
+
     result = []
     seen = set()
     for tag in raw_tags:
@@ -24,40 +35,94 @@ def _page_tags(page):
     return result
 
 
-def on_page_content(html, page, config, files):
-    # Append this page's canonical QR code and its optional tags.
+def _make_qr_image(page_url, page, config):
+    """Generate a PNG in the site output and return its page-relative URL."""
+    digest = hashlib.sha256(page_url.encode("utf-8")).hexdigest()[:20]
+    filename = f"{digest}.png"
+    qr_directory = Path(config["site_dir"]) / "assets" / "page-qr"
+    qr_directory.mkdir(parents=True, exist_ok=True)
+
+    qr = qrcode.QRCode(
+        version=None,
+        error_correction=qrcode.constants.ERROR_CORRECT_M,
+        box_size=6,
+        border=4,
+    )
+    qr.add_data(page_url)
+    qr.make(fit=True)
+    qr.make_image(fill_color="#172033", back_color="#ffffff").save(
+        qr_directory / filename
+    )
+
+    # The generated page may be nested several directories below the site root.
+    page_path = page.url.split("?", 1)[0].split("#", 1)[0]
+    if page_path.endswith("/"):
+        page_directory = page_path.rstrip("/")
+    else:
+        page_directory = posixpath.dirname(page_path)
+    page_directory = page_directory or "."
+    return posixpath.relpath(
+        posixpath.join("assets", "page-qr", filename), page_directory
+    )
+
+
+def on_post_page(output, page, config):
+    """Insert the QR footer into the final rendered page, just before </article>."""
+    if 'class="page-qr-footer"' in output:
+        return output
+
     site_url = config.get("site_url")
     if not site_url:
         raise ValueError(
             "site_url must be configured in mkdocs.yml to generate absolute page QR codes"
         )
 
-    page_url = urljoin(site_url.rstrip("/") + "/", page.url)
+    page_url = urljoin(site_url.rstrip("/") + "/", page.url.lstrip("/"))
+    qr_image_url = _make_qr_image(page_url, page, config)
     safe_url = escape(page_url, quote=True)
+    safe_image_url = escape(qr_image_url, quote=True)
+
     tags = _page_tags(page)
     if tags:
         tags_html = (
-            '<div class="page-tags-wrap" aria-label="Page tags">'
-            '<span class="page-tags-label">Tags</span>'
-            '<ul class="page-tags">'
-            + "".join(f'<li><span class="page-tag">{escape(tag)}</span></li>' for tag in tags)
+            '<div class="page-qr-tags" aria-label="Page tags">'
+            '<span class="page-qr-tags-label">Tags</span>'
+            '<ul class="page-qr-tags-list">'
+            + "".join(
+                f'<li><span class="page-qr-tag">{escape(tag)}</span></li>'
+                for tag in tags
+            )
             + "</ul></div>"
         )
     else:
         tags_html = ""
 
-    qr_block = f'''
-
+    footer = f'''
 <section class="page-qr-footer" aria-label="QR code for this page">
   <div class="page-qr-copy">
     <h2>Open this page on another device</h2>
-    <p>Scan this QR code to open this exact page.</p>
+    <p>Scan this page's unique QR code to open this exact page.</p>
     <a class="page-qr-url" href="{safe_url}">{escape(page_url)}</a>
   </div>
   <div class="page-qr-aside">
-    <div class="page-qr-code" data-page-url="{safe_url}" role="img"
-         aria-label="QR code linking to {escape(page_url, quote=True)}"></div>
+    <div class="page-qr-code">
+      <img src="{safe_image_url}" width="144" height="144"
+           alt="QR code linking to {safe_url}">
+    </div>
     {tags_html}
   </div>
 </section>'''
-    return html + qr_block
+
+    # Put the footer inside the Markdown article, after its final content.
+    article_end = output.lower().rfind("</article>")
+    if article_end >= 0:
+        return output[:article_end] + footer + output[article_end:]
+
+    # Conservative fallback for a custom theme that does not use an article tag.
+    body_end = output.lower().rfind("</body>")
+    if body_end >= 0:
+        return output[:body_end] + footer + output[body_end:]
+
+    raise ValueError(
+        f"Could not find </article> or </body> while adding QR footer for {page.file.src_uri}"
+    )

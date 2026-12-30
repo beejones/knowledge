@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - neuroplasticity
+  - neuroscience
+  - learning
+  - brain-development
+---
+
 **Neural plasticity**, also called **neuroplasticity**, is the brain's ability to change and reorganise itself throughout life.
 
 In simple terms: **your brain is not a fixed piece of hardware. It continuously adapts to what you experience, learn, practise and remember.**

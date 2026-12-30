@@ -1,3 +1,11 @@
+---
+tags:
+  - graphene
+  - supercapacitors
+  - energy-storage
+  - materials-science
+---
+
 **Graphene supercapacitors** are advanced energy‑storage devices that use **graphene** as the electrode material to dramatically improve the performance of traditional supercapacitors.  
 The core idea: **supercapacitors store energy electrostatically**, not chemically like batteries — and graphene maximizes the speed, power, and lifetime of this process.
 

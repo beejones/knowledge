@@ -1,3 +1,11 @@
+---
+tags:
+  - blade-runner-2049
+  - cinematography
+  - colour-theory
+  - visual-design
+---
+
 The overwhelming yellow and orange tones in *Blade Runner 2049* are entirely deliberate. They are part of the film's visual storytelling, not simply an artistic preference.
 
 The cinematography, led by **Roger Deakins**, uses colour to communicate the state of the environment, the emotional atmosphere and the psychological condition of the characters.

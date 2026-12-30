@@ -1,3 +1,13 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - holographic-universe
+  - holographic-principle
+  - cosmology
+  - theoretical-physics
+---
+
 **The Holographic Universe by Michael Talbot (1991)** explores a fascinating possibility: **what if the reality we experience is only a projection of a deeper, interconnected level of existence?**
 
 The book combines ideas from physics, neuroscience, psychology and parapsychology.

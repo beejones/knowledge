@@ -1,3 +1,12 @@
+---
+tags:
+  - dan-brown
+  - the-secret-of-secrets
+  - katherine-solomon
+  - robert-langdon
+  - fictional-characters
+---
+
 Yes! Katherine Solomon has appeared in another Dan Brown novel. In fact, she's a returning character from one of the earlier Robert Langdon adventures.
 
 ## 1. Katherine Solomon's previous appearance
