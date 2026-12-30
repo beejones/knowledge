@@ -16,6 +16,8 @@ Amato reports that he struck his head on the bottom of a shallow swimming pool i
 
 The case received later attention from researchers. A 2021 article in the American Academy of Neurology's *Neurology Explained* describes an evaluation by Berit Brogaard, including brain imaging that showed abnormalities interpreted as possible scarring. The same article makes the limitation explicit: there were no brain scans from before the injury, immediately after it and across the period of change, and Amato had experienced earlier concussions. Darold Treffert discussed the case with Amato remotely but did not examine him in person. The case is consequently more than a simple anecdote, but the causal link between the 2006 concussion and the later musical ability has not been conclusively demonstrated. [Fitzgerald, 2021](https://www.brainhealth.com/explore/neurology-explained/studying-acquired-savant-syndrome-may-increase-understanding-of-creativity).
 
+[My Beautiful Disaster | Derek Amato | TEDxMiddlebury](https://www.youtube.com/watch?v=hxggorYIeWo)
+
 ### Alonzo Clemons — animal sculpture after childhood brain injury
 
 Clemons suffered a severe head injury after a fall when he was approximately three or four years old. Biographical accounts describe lasting developmental and communication difficulties. After the injury, he became known for making unusually realistic animal sculptures, often after only briefly seeing an animal or an image of one.
