@@ -155,4 +155,10 @@ tags:
 ---
 ```
 
-Use short, lowercase, hyphen-separated tags and reuse existing tags where possible. The Material tags plugin remains enabled for metadata extraction, but its built-in top-of-page rendering is disabled (`tags: false`). The shared `docs/hooks/page_qr.py` hook renders each page's tags directly underneath its QR code. The current implementation displays tags; it does not yet create a separate tag-search or tag-index page.
+Use short, lowercase, hyphen-separated tags and reuse existing tags where possible. The Material tags plugin remains enabled for metadata extraction, but its built-in top-of-page rendering is disabled (`tags: false`). The shared `docs/hooks/page_qr.py` hook renders each page's tags directly underneath its QR code.
+
+### Automatic tagging for new pages
+
+The same hook runs `scripts/apply_markdown_tags.py --apply` during MkDocs' `on_pre_build` event. Therefore, whenever you run `mkdocs build` or `mkdocs serve`, newly added Markdown pages without tags receive tags automatically before MkDocs reads their front matter. Known pages use the curated mapping in `scripts/markdown_page_tags.json`; new or unmapped pages use conservative tags inferred from their folder, title and content. Existing non-empty tags are preserved, and repeated builds do not keep changing already-tagged pages.
+
+The tagger updates the Markdown source files, not just the generated HTML. After a build, review `git status` and commit any newly added front matter along with your page. You can still run it manually with `python scripts/apply_markdown_tags.py --apply`, or check coverage with `python scripts/apply_markdown_tags.py --check`.
