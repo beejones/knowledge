@@ -6,11 +6,59 @@ on browser JavaScript or a third-party QR-generation CDN at viewing time.
 
 from html import escape
 import hashlib
+import logging
 from pathlib import Path
 import posixpath
+import subprocess
+import sys
 from urllib.parse import urljoin
 
 import qrcode
+
+
+_LOGGER = logging.getLogger("mkdocs")
+
+
+def on_pre_build(config):
+    """Add tags to newly created Markdown pages before MkDocs reads them.
+
+    The tagging script is idempotent: pages that already have non-empty tags
+    are left untouched. This makes tagging automatic for both `mkdocs build`
+    and `mkdocs serve`.
+    """
+    docs_dir = Path(config["docs_dir"]).resolve()
+    repo_root = docs_dir.parent
+    tag_script = repo_root / "scripts" / "apply_markdown_tags.py"
+
+    if not tag_script.is_file():
+        raise FileNotFoundError(
+            f"Markdown tag generator not found: {tag_script}. "
+            "Apply the Knowledge Base tagging-generator patch first."
+        )
+
+    command = [
+        sys.executable,
+        str(tag_script),
+        "--apply",
+        "--docs-dir",
+        str(docs_dir),
+    ]
+    _LOGGER.info("Checking Markdown pages for missing tags...")
+    result = subprocess.run(
+        command,
+        cwd=repo_root,
+        check=True,
+        capture_output=True,
+        text=True,
+    )
+    if result.stdout.strip():
+        for line in result.stdout.splitlines():
+            if line.startswith("UPDATE ") or line.startswith("Summary"):
+                _LOGGER.info(line)
+            elif line.startswith("  "):
+                _LOGGER.info(line)
+    if result.stderr.strip():
+        _LOGGER.warning(result.stderr.strip())
 
 
 def _page_tags(page):
