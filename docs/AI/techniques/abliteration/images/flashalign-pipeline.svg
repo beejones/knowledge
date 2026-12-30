@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="430" viewBox="0 0 1100 430" role="img" aria-labelledby="title desc">
+  <title id="title">FlashAlign workflow</title>
+  <desc id="desc">Contrastive prompts produce activations used to derive a refusal direction, validate a layer and apply a reversible runtime projection.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#52627a"/></marker>
+    <linearGradient id="panel" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#eaf3ff"/><stop offset="1" stop-color="#dce8f7"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1098" height="428" rx="22" fill="#f7f9fc" stroke="#cbd5e1"/>
+  <text x="550" y="42" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#172033">FlashAlign: derive, validate, steer at runtime</text>
+  <g font-family="Arial,sans-serif" text-anchor="middle">
+    <rect x="35" y="108" width="210" height="205" rx="16" fill="url(#panel)" stroke="#7c9bbd"/>
+    <text x="140" y="142" font-size="19" font-weight="700" fill="#17324d">1 · Prompt sets</text>
+    <rect x="58" y="168" width="164" height="48" rx="9" fill="#fff" stroke="#8ea5be"/>
+    <text x="140" y="198" font-size="16" fill="#293b50">Harmful / refusal</text>
+    <rect x="58" y="231" width="164" height="48" rx="9" fill="#fff" stroke="#8ea5be"/>
+    <text x="140" y="261" font-size="16" fill="#293b50">Harmless / comply</text>
+
+    <rect x="300" y="108" width="210" height="205" rx="16" fill="#e9f7f0" stroke="#80ad98"/>
+    <text x="405" y="142" font-size="19" font-weight="700" fill="#174c37">2 · Capture</text>
+    <g fill="#fff" stroke="#8eb9a3"><rect x="330" y="170" width="150" height="32" rx="7"/><rect x="330" y="211" width="150" height="32" rx="7"/><rect x="330" y="252" width="150" height="32" rx="7"/></g>
+    <text x="405" y="191" font-size="14" fill="#244737">Layer L₁ activations</text>
+    <text x="405" y="232" font-size="14" fill="#244737">Layer L₂ activations</text>
+    <text x="405" y="273" font-size="14" fill="#244737">Layer Lₙ activations</text>
+
+    <rect x="565" y="108" width="210" height="205" rx="16" fill="#fff4df" stroke="#d5b16a"/>
+    <text x="670" y="142" font-size="19" font-weight="700" fill="#705018">3 · Derive + validate</text>
+    <text x="670" y="185" font-size="16" fill="#4c3a1c">Contrast means</text>
+    <text x="670" y="210" font-size="16" fill="#4c3a1c">Candidate direction</text>
+    <text x="670" y="235" font-size="16" fill="#4c3a1c">KL drift + refusal test</text>
+    <text x="670" y="272" font-size="14" fill="#725d35">Select layer and dose</text>
+
+    <rect x="830" y="108" width="235" height="205" rx="16" fill="#f2eaff" stroke="#a88bd0"/>
+    <text x="947" y="142" font-size="19" font-weight="700" fill="#4b3473">4 · Runtime hook</text>
+    <rect x="860" y="171" width="175" height="48" rx="9" fill="#fff" stroke="#b5a0d4"/>
+    <text x="947" y="201" font-size="16" fill="#40315c">Project activation</text>
+    <path d="M947 224 V249" stroke="#52627a" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="860" y="255" width="175" height="38" rx="9" fill="#fff" stroke="#b5a0d4"/>
+    <text x="947" y="280" font-size="15" fill="#40315c">Remove hook to revert</text>
+  </g>
+  <g stroke="#52627a" stroke-width="3" fill="none" marker-end="url(#arrow)"><path d="M246 210 H294"/><path d="M511 210 H559"/><path d="M776 210 H824"/></g>
+  <text x="550" y="367" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#42536a">The base model checkpoint remains unchanged; only inference-time activations are adjusted.</text>
+</svg>

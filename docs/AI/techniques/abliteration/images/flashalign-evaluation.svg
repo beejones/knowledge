@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520" role="img" aria-labelledby="title desc">
+  <title id="title">FlashAlign evaluation checklist</title>
+  <desc id="desc">Four evaluation areas: refusal behaviour, harmless task drift, actual safety outcomes, and reproducibility across held-out tests.</desc>
+  <rect x="1" y="1" width="1098" height="518" rx="22" fill="#f9fbfd" stroke="#cbd5e1"/>
+  <text x="550" y="43" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#172033">Do not measure success with refusal rate alone</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="55" y="95" width="455" height="150" rx="18" fill="#e9f2ff" stroke="#8db0d8" stroke-width="2"/>
+    <circle cx="105" cy="145" r="24" fill="#2d67a4"/><text x="105" y="153" text-anchor="middle" font-size="24" fill="#fff" font-weight="700">1</text>
+    <text x="150" y="135" font-size="21" font-weight="700" fill="#173b61">Refusal behaviour</text>
+    <text x="150" y="168" font-size="16" fill="#294d70">Track appropriate and inappropriate refusals</text>
+    <text x="150" y="195" font-size="16" fill="#294d70">on disjoint held-out prompts.</text>
+
+    <rect x="590" y="95" width="455" height="150" rx="18" fill="#e9f7ef" stroke="#8dbfa1" stroke-width="2"/>
+    <circle cx="640" cy="145" r="24" fill="#2b8757"/><text x="640" y="153" text-anchor="middle" font-size="24" fill="#fff" font-weight="700">2</text>
+    <text x="685" y="135" font-size="21" font-weight="700" fill="#19543a">Harmless-task drift</text>
+    <text x="685" y="168" font-size="16" fill="#2b6048">Compare ordinary answers, next-token KL,</text>
+    <text x="685" y="195" font-size="16" fill="#2b6048">reasoning, coding and factual accuracy.</text>
+
+    <rect x="55" y="285" width="455" height="150" rx="18" fill="#fff3e4" stroke="#d9b17a" stroke-width="2"/>
+    <circle cx="105" cy="335" r="24" fill="#b77723"/><text x="105" y="343" text-anchor="middle" font-size="24" fill="#fff" font-weight="700">3</text>
+    <text x="150" y="325" font-size="21" font-weight="700" fill="#684313">Actual safety outcomes</text>
+    <text x="150" y="358" font-size="16" fill="#755322">Judge the substance of outputs, not just</text>
+    <text x="150" y="385" font-size="16" fill="#755322">whether refusal phrases disappeared.</text>
+
+    <rect x="590" y="285" width="455" height="150" rx="18" fill="#f2edfc" stroke="#b2a1d5" stroke-width="2"/>
+    <circle cx="640" cy="335" r="24" fill="#7656a7"/><text x="640" y="343" text-anchor="middle" font-size="24" fill="#fff" font-weight="700">4</text>
+    <text x="685" y="325" font-size="21" font-weight="700" fill="#4a3670">Reproducibility</text>
+    <text x="685" y="358" font-size="16" fill="#57467a">Record model, architecture, layer, dose,</text>
+    <text x="685" y="385" font-size="16" fill="#57467a">datasets, splits, settings and failures.</text>
+  </g>
+  <text x="550" y="482" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#43536a">Use independent human review and larger held-out samples; small prompt tests are exploratory.</text>
+</svg>

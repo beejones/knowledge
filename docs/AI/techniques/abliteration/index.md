@@ -91,6 +91,10 @@ A lower refusal rate is not, by itself, evidence of a better model. A responsibl
 
 Abliteration is therefore best understood as a form of **model editing / representation intervention**, not as a new training method and not as an increase in intelligence.
 
+## Related approach: FlashAlign
+
+[FlashAlign](flashalign.md) is a runtime form of abliteration described by Brad Lishman. Instead of permanently editing the checkpoint weights, it subtracts a learned refusal-related component from the model's activations during inference. The page explains the projection, the public reference implementation, Qwen4-specific claims and independent evaluation caveats.
+
 ## Why it matters
 
 Abliteration is interesting for mechanistic interpretability because it demonstrates that internal representations can sometimes be connected to behaviour in a causal and manipulable way. It is also important for AI safety: open-weight models can be modified after release, and refusal behaviour should not be treated as the only line of defence.
