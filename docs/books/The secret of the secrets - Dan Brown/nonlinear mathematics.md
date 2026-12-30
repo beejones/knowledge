@@ -164,3 +164,15 @@ The central question is:
 Nonlinear mathematics helps us investigate the first possibility. It does not rule out the second, but neither does it provide evidence for it.
 
 That distinction is important when exploring theories such as nonlocal consciousness, the holographic brain hypothesis and TDVP.
+
+## Visual references from Langdon’s World
+
+The following images and references are drawn from the chapter-by-chapter visual companion. They are included to help identify the places, objects or concepts discussed here. Captions distinguish direct illustrations from contextual comparisons.
+
+### Toroidal geometry
+
+![Toroidal geometry](https://langdonsworld.com/wp-content/uploads/2025/10/toroidal_coord.png?w=500)
+
+*A coordinate illustration of a torus, included in the chapter companion’s discussion of toroidal examples.*
+
+_Source: [Langdon’s World](https://langdonsworld.com/2025/10/07/chapter-103-110/)._

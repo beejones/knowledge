@@ -180,3 +180,15 @@ More than 3,500 years ago, the Egyptians were already asking:
 - Can knowledge help us transcend our physical limitations?
 
 These questions connect ancient Egyptian religion with Greek philosophy, modern consciousness research and some of the central themes in Dan Brown's *The Secret of Secrets*.
+
+## Visual references from Langdon’s World
+
+The following images and references are drawn from the chapter-by-chapter visual companion. They are included to help identify the places, objects or concepts discussed here. Captions distinguish direct illustrations from contextual comparisons.
+
+### Ancient Egyptian funerary imagery
+
+![Ancient Egyptian funerary imagery](https://langdonsworld.com/wp-content/uploads/2025/09/egyptian-horakhty-stela.webp?w=819)
+
+*A painted Egyptian stela showing Horakhty and a ritual offering scene. This is a related example of Egyptian religious imagery, rather than an illustration of a specific Book of the Dead spell.*
+
+_Source: [Langdon’s World](https://langdonsworld.com/2025/09/09/02-chapter-1/)._

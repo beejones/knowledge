@@ -151,3 +151,31 @@ Think about what that implies: independent electricity, air filtration, water, d
 It is a fascinating example of how seriously Czechoslovakia prepared for the possibility of nuclear conflict.
 
 **The interesting historical question is whether Folimanka was connected to Prague's wider Cold War civil-defence command network, and which government officials or organisations were designated to use it.** That would be a worthwhile subject for further investigation.
+
+## Visual references from Langdon’s World
+
+The following images and references are drawn from the chapter-by-chapter visual companion. They are included to help identify the places, objects or concepts discussed here. Captions distinguish direct illustrations from contextual comparisons.
+
+### Crucifix Bastion and Prague fortifications
+
+![Crucifix Bastion and Prague fortifications](https://langdonsworld.com/wp-content/uploads/2025/09/langdons-sasha.png?w=1024)
+
+*Aerial view marking the Crucifix Bastion in Prague.*
+
+_Source: [Langdon’s World](https://langdonsworld.com/2025/09/16/chapter-31-36/)._
+
+### Folimanka Park
+
+![Folimanka Park](https://langdonsworld.com/wp-content/uploads/2025/09/screenshot-2025-09-16-at-11.26.57-pm.png?w=1024)
+
+*A view of Folimanka Park, one of the locations referenced in the chapter notes.*
+
+_Source: [Langdon’s World](https://langdonsworld.com/2025/09/16/chapter-31-36/)._
+
+### Folimanka Fountain
+
+![Folimanka Fountain](https://langdonsworld.com/wp-content/uploads/2025/09/screenshot-2025-09-16-at-11.34.26-pm.png?w=926)
+
+*The fountain in Folimanka Park.*
+
+_Source: [Langdon’s World](https://langdonsworld.com/2025/09/16/chapter-31-36/)._

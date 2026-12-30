@@ -119,3 +119,23 @@ It is not in Prague itself, but in Kutná Hora, a historic silver-mining town ea
 If you ever visit Prague, I would strongly recommend a trip there. The combination of the Bone Church and the magnificent Gothic architecture of Kutná Hora makes it one of the most memorable historical excursions in the Czech Republic.
 
 **Official website:** [Sedlec Ossuary – History and visitor information](https://www.sedlec.info/en/ossuary/history/?utm_source=chatgpt.com)
+
+## Visual references from Langdon’s World
+
+The following images and references are drawn from the chapter-by-chapter visual companion. They are included to help identify the places, objects or concepts discussed here. Captions distinguish direct illustrations from contextual comparisons.
+
+### Sedlec Ossuary
+
+![Sedlec Ossuary](https://langdonsworld.com/wp-content/uploads/2025/09/adobestock_356423629_editorial_use_only.png?w=1024)
+
+*The bone chandelier inside the Sedlec Ossuary, Kutná Hora.*
+
+_Source: [Langdon’s World](https://langdonsworld.com/2025/09/16/chapter-31-36/)._
+
+### Sedlec Ossuary interior
+
+![Sedlec Ossuary interior](https://langdonsworld.com/wp-content/uploads/2025/09/adobestock_431536229.png?w=596)
+
+*Exterior view of the cemetery church associated with the Sedlec Ossuary.*
+
+_Source: [Langdon’s World](https://langdonsworld.com/2025/09/16/chapter-31-36/)._

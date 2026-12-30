@@ -74,3 +74,15 @@ Given the themes in *The Secret of Secrets*, I think three areas are particularl
 - **Consciousness and ancient civilisations:** How Egyptian, Tibetan and other traditions understood consciousness as something potentially independent of the physical body.
 
 One particularly fascinating starting point is Erika Bourguignon's research: it provides a genuine anthropological foundation for investigating altered consciousness without assuming in advance that paranormal explanations are true.
+
+## Visual references from Langdon’s World
+
+The following images and references are drawn from the chapter-by-chapter visual companion. They are included to help identify the places, objects or concepts discussed here. Captions distinguish direct illustrations from contextual comparisons.
+
+### Rigveda manuscript
+
+![Rigveda manuscript](https://langdonsworld.com/wp-content/uploads/2025/10/rigveda_ms2097.jpg?w=1024)
+
+*A manuscript page of the Rigveda, a primary text in the history of South Asian religious thought.*
+
+_Source: [Langdon’s World](https://langdonsworld.com/2025/10/03/chapter-87-91/)._

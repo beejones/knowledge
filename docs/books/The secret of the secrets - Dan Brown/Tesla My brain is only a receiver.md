@@ -133,3 +133,15 @@ And perhaps the most interesting question is not whether the brain receives thou
 **Could consciousness be a fundamental property of reality, in the same way that space, time and energy are fundamental features of our physical descriptions of the universe?**
 
 That is a serious philosophical question, although it remains far from an established scientific conclusion.
+
+## Visual references from Langdon’s World
+
+The following images and references are drawn from the chapter-by-chapter visual companion. They are included to help identify the places, objects or concepts discussed here. Captions distinguish direct illustrations from contextual comparisons.
+
+### Nikola Tesla
+
+![Nikola Tesla](https://langdonsworld.com/wp-content/uploads/2025/09/tesla_circa_1890.jpeg.webp)
+
+*Portrait of Nikola Tesla, included as a visual reference for the quotation attributed to him.*
+
+_Source: [Langdon’s World](https://langdonsworld.com/2025/09/24/chapter-66-74/)._

@@ -156,3 +156,15 @@ There is an interesting connection between TDVP and three other approaches:
 All three approach consciousness and reality from very different directions.
 
 Comparing them is a useful way to understand where TDVP fits into the broader debate about the nature of consciousness.
+
+## Visual references from Langdon’s World
+
+The following images and references are drawn from the chapter-by-chapter visual companion. They are included to help identify the places, objects or concepts discussed here. Captions distinguish direct illustrations from contextual comparisons.
+
+### Toroidal geometry reference
+
+![Toroidal geometry reference](https://langdonsworld.com/wp-content/uploads/2025/10/toroidal_coord.png?w=500)
+
+*A toroidal coordinate illustration referenced by Langdon’s World. The image is a geometric visual aid, not evidence for TDVP.*
+
+_Source: [Langdon’s World](https://langdonsworld.com/2025/10/07/chapter-103-110/)._

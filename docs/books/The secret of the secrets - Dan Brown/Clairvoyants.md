@@ -128,3 +128,15 @@ These terms are often used interchangeably, but there is a distinction:
 Remote viewing is particularly interesting because researchers attempted to turn a supposedly paranormal ability into something measurable and repeatable.
 
 It connects directly to the Ganzfeld experiments, psychotronics and the CIA's Stargate programme that we discussed earlier.
+
+## Visual references from Langdon’s World
+
+The following images and references are drawn from the chapter-by-chapter visual companion. They are included to help identify the places, objects or concepts discussed here. Captions distinguish direct illustrations from contextual comparisons.
+
+### Delphi and the Oracle
+
+![Delphi and the Oracle](https://langdonsworld.com/wp-content/uploads/2025/10/screenshot-2025-10-03-at-9.40.04-am.png?w=1014)
+
+*Map locating Delphi in Greece, associated with the ancient Oracle of Delphi.*
+
+_Source: [Langdon’s World](https://langdonsworld.com/2025/10/03/chapter-87-91/)._
