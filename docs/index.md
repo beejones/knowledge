@@ -51,6 +51,14 @@ Browse by subject, or use search to find a specific idea.
 
     [Explore books](books/index.md)
 
+-   <span class="topic-icon" aria-hidden="true">∑</span>
+
+    **Science**
+
+    Scientific ideas, research and open questions.
+
+    [Explore science](science/index.md)
+
 -   <span class="topic-icon" aria-hidden="true">⌘</span>
 
     **Computers**

@@ -139,3 +139,20 @@ pip freeze > requirements.txt
 This ensures reproducible builds across machines.
 
 ---
+
+
+## Markdown page tags
+
+Add YAML front matter at the very top of a Markdown page. The page-specific QR code hook displays the tags as small labels directly beneath that page's QR code. Pages without a `tags` field continue to work normally.
+
+```yaml
+---
+title: Example topic
+tags:
+  - science
+  - neuroscience
+  - research-methods
+---
+```
+
+Use short, lowercase, hyphen-separated tags and reuse existing tags where possible. The current implementation displays tags; it does not yet create a separate tag-search or tag-index page.

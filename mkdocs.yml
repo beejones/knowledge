@@ -45,6 +45,7 @@ plugins:
   - redirects
 
 markdown_extensions:
+  - meta
   - admonition
   - attr_list
   - codehilite
