@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="760" viewBox="0 0 1500 760" role="img" aria-labelledby="title desc">
+<title id="title">Sobol and TPE sampling compared</title><desc id="desc">The Sobol path advances through a precomputed low-discrepancy sequence and evaluates each point. The TPE path observes objective scores, updates good and remaining density models, and chooses the next candidate from that feedback.</desc>
+<rect width="1500" height="760" rx="28" fill="#f7f8ff"/><g font-family="Inter,Segoe UI,Arial,sans-serif" text-anchor="middle">
+<text x="750" y="56" font-size="30" font-weight="700" fill="#28366d">Two different ways to choose the next experiment</text>
+<text x="365" y="116" font-size="25" font-weight="700" fill="#197f83">Sobol: sequence-driven coverage</text>
+<text x="1135" y="116" font-size="25" font-weight="700" fill="#4d5fb4">TPE: feedback-driven search</text>
+<g stroke="#168f91" stroke-width="3" fill="none"><path d="M365 220 V275 H365 V315"/><path d="M365 410 V475"/><path d="M365 570 V620"/></g>
+<g><rect x="185" y="150" width="360" height="70" rx="16" fill="#e4f6f5" stroke="#168f91" stroke-width="2"/><text x="365" y="193" font-size="20" fill="#176e72">Generate next sequence point</text>
+<rect x="185" y="315" width="360" height="95" rx="16" fill="#ffffff" stroke="#168f91" stroke-width="2"/><text x="365" y="352" font-size="20" fill="#176e72">Evaluate objective</text><text x="365" y="382" font-size="16" fill="#5c7f82">Record the score</text>
+<rect x="185" y="475" width="360" height="95" rx="16" fill="#ffffff" stroke="#168f91" stroke-width="2"/><text x="365" y="512" font-size="20" fill="#176e72">Advance sequence</text><text x="365" y="542" font-size="16" fill="#5c7f82">Next point is not chosen from score</text>
+<rect x="185" y="620" width="360" height="70" rx="16" fill="#e4f6f5" stroke="#168f91" stroke-width="2"/><text x="365" y="663" font-size="20" fill="#176e72">Broad coverage of search space</text></g>
+<g stroke="#6474cf" stroke-width="3" fill="none"><path d="M1135 220 V275 H1135 V315"/><path d="M1135 410 V475"/><path d="M1135 570 V620"/></g>
+<g><rect x="955" y="150" width="360" height="70" rx="16" fill="#e9edff" stroke="#6474cf" stroke-width="2"/><text x="1135" y="193" font-size="20" fill="#35468f">Observe completed trials</text>
+<rect x="955" y="315" width="360" height="95" rx="16" fill="#ffffff" stroke="#6474cf" stroke-width="2"/><text x="1135" y="352" font-size="20" fill="#35468f">Fit good / remaining models</text><text x="1135" y="382" font-size="16" fill="#6876a9">l(x) and g(x)</text>
+<rect x="955" y="475" width="360" height="95" rx="16" fill="#ffffff" stroke="#6474cf" stroke-width="2"/><text x="1135" y="512" font-size="20" fill="#35468f">Rank new candidates</text><text x="1135" y="542" font-size="16" fill="#6876a9">Prefer high l(x) / g(x)</text>
+<rect x="955" y="620" width="360" height="70" rx="16" fill="#e9edff" stroke="#6474cf" stroke-width="2"/><text x="1135" y="663" font-size="20" fill="#35468f">Adapt toward promising regions</text></g>
+<rect x="645" y="310" width="210" height="250" rx="22" fill="#fff" stroke="#d5dced" stroke-width="2"/><text x="750" y="365" font-size="19" font-weight="700" fill="#515d82">Key difference</text><text x="750" y="415" font-size="17" fill="#5d698a">Sobol uses a</text><text x="750" y="442" font-size="17" fill="#5d698a">predefined coverage</text><text x="750" y="485" font-size="17" fill="#5d698a">TPE learns from</text><text x="750" y="512" font-size="17" fill="#5d698a">observed scores</text>
+</g></svg>

@@ -162,7 +162,18 @@ TPE is especially attractive when evaluations are costly, the search space mixes
 
 TPE is therefore an optimization tool, not a substitute for good experiment design. Keep a final test set separate from the validation objective, record seeds and budgets, and compare against a sensible baseline such as random search.
 
-## 8. TPE and related methods
+## 8. Sobol sampling and TPE: complementary approaches
+
+[Sobol sequences](../sobol/index.md) are low-discrepancy quasi-random designs that spread a fixed number of candidate points across a numerical search space. Unlike TPE, a standard Sobol sampler does not use previous objective scores to decide where the next point should go. TPE is adaptive: it updates its good-trial and remaining-trial density models after observations and uses them to propose increasingly promising candidates.
+
+A practical distinction is:
+
+- **Sobol:** structured coverage before knowing which regions perform well.
+- **TPE:** feedback-driven search that learns from measured performance.
+
+Sobol sampling can be a useful initial design or baseline before an adaptive method such as TPE takes over. For a fixed-dimensional numerical search space, Sobol can provide broad coverage; for conditional spaces with categorical branches, TPE is usually the more natural fit. See [Sobol sequences and quasi-Monte Carlo](../sobol/index.md) for the sequence construction, Optuna example and a fuller comparison.
+
+## 9. TPE and related methods
 
 | Method | Main idea | Typical distinction |
 |---|---|---|
