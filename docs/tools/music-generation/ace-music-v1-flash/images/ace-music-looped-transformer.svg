@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-labelledby="title desc">
+  <title id="title">ACE Music looped transformer layout</title>
+  <desc id="desc">The Qwen-derived language model has eight prelude layers, an eight-layer recurrent block that is run twice by default, and eight coda layers. The repeated block reuses the same weights.</desc>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3 Z" fill="#526b83"/></marker><style>
+    .h{font:700 23px Arial,sans-serif;fill:#17324b}.p{font:17px Arial,sans-serif;fill:#344d64}.s{font:14px Arial,sans-serif;fill:#526b83}.pre{fill:#eaf2fb;stroke:#6584a5;stroke-width:2}.rec{fill:#fff0df;stroke:#c18a48;stroke-width:2}.post{fill:#edf8f1;stroke:#4a9668;stroke-width:2}.a{stroke:#526b83;stroke-width:3;fill:none;marker-end:url(#a)}
+  </style></defs>
+  <rect x="12" y="12" width="1176" height="446" rx="24" fill="#fff" stroke="#d5dee8"/><text x="48" y="57" class="h">A recurrent block reuses the same middle layers</text>
+  <rect class="pre" x="65" y="155" width="250" height="150" rx="18"/><text x="190" y="198" class="h" text-anchor="middle">Prelude</text><text x="190" y="236" class="p" text-anchor="middle">8 layers</text><text x="190" y="273" class="s" text-anchor="middle">Process the incoming state</text>
+  <path class="a" d="M320 230 H390"/>
+  <rect class="rec" x="395" y="125" width="400" height="210" rx="18"/><text x="595" y="165" class="h" text-anchor="middle">Recurrent block</text>
+  <rect x="445" y="195" width="300" height="48" rx="10" fill="#fff" stroke="#c18a48"/><text x="595" y="225" class="p" text-anchor="middle">Same 8 middle layers — pass 1</text>
+  <path d="M595 248 V267" stroke="#c18a48" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <rect x="445" y="272" width="300" height="48" rx="10" fill="#fff" stroke="#c18a48"/><text x="595" y="302" class="p" text-anchor="middle">Same weights — pass 2 (default)</text>
+  <path class="a" d="M800 230 H875"/>
+  <rect class="post" x="880" y="155" width="250" height="150" rx="18"/><text x="1005" y="198" class="h" text-anchor="middle">Coda</text><text x="1005" y="236" class="p" text-anchor="middle">8 layers</text><text x="1005" y="273" class="s" text-anchor="middle">Produce the next-token output</text>
+  <rect x="290" y="365" width="620" height="54" rx="12" fill="#f6f8fa" stroke="#d5dee8"/><text x="600" y="399" class="p" text-anchor="middle">24 physical layers; 32 layer traversals at the default two recurrent passes</text>
+</svg>

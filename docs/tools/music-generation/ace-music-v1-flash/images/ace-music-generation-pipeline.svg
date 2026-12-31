@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="590" viewBox="0 0 1200 590" role="img" aria-labelledby="title desc">
+  <title id="title">ACE Music v1 Flash generation pipeline</title>
+  <desc id="desc">A prompt and optional lyrics enter a looped language model that produces a plan, optional ABC score and music tokens. A draft model accelerates token generation. A diffusion transformer converts tokens into an audio latent and a decoder produces stereo audio.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3 Z" fill="#526b83"/></marker>
+    <style>
+      .h{font:700 22px Arial,sans-serif;fill:#17324b}.p{font:17px Arial,sans-serif;fill:#344d64}.s{font:14px Arial,sans-serif;fill:#526b83}.box{fill:#f4f7fb;stroke:#8da2b7;stroke-width:2}.lm{fill:#fff4e8;stroke:#c18a48;stroke-width:2}.draft{fill:#f5efff;stroke:#8e72b8;stroke-width:2}.audio{fill:#eef3ff;stroke:#607bb1;stroke-width:2}.out{fill:#edf8f1;stroke:#4a9668;stroke-width:2}.a{stroke:#526b83;stroke-width:3;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect x="12" y="12" width="1176" height="566" rx="24" fill="#fff" stroke="#d5dee8"/>
+  <text x="48" y="55" class="h">From a written idea to a streamed song</text>
+  <rect class="box" x="45" y="150" width="190" height="190" rx="18"/>
+  <text x="140" y="194" class="h" text-anchor="middle">Input</text>
+  <text x="140" y="235" class="p" text-anchor="middle">Description</text><text x="140" y="267" class="p" text-anchor="middle">Optional lyrics</text><text x="140" y="299" class="s" text-anchor="middle">Style • mood • language</text>
+  <path class="a" d="M240 245 H295"/>
+  <rect class="lm" x="300" y="115" width="270" height="260" rx="18"/>
+  <text x="435" y="160" class="h" text-anchor="middle">Looped language model</text>
+  <text x="435" y="205" class="p" text-anchor="middle">1. Plan</text><text x="435" y="240" class="p" text-anchor="middle">2. Optional ABC score</text><text x="435" y="275" class="p" text-anchor="middle">3. Music tokens</text><text x="435" y="322" class="s" text-anchor="middle">Qwen3.5 2B-derived model</text>
+  <rect class="draft" x="320" y="405" width="230" height="78" rx="14"/><text x="435" y="438" class="h" text-anchor="middle">DSpark drafter</text><text x="435" y="464" class="s" text-anchor="middle">Proposes tokens; LM verifies</text>
+  <path d="M435 400 V380" stroke="#8e72b8" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/><text x="565" y="450" class="s">Speculative decoding</text>
+  <path class="a" d="M575 245 H650"/>
+  <rect class="audio" x="655" y="150" width="205" height="190" rx="18"/>
+  <text x="757" y="194" class="h" text-anchor="middle">2B DiT</text><text x="757" y="235" class="p" text-anchor="middle">Music tokens +</text><text x="757" y="267" class="p" text-anchor="middle">conditioning</text><text x="757" y="307" class="s" text-anchor="middle">Audio latent</text>
+  <path class="a" d="M865 245 H925"/>
+  <rect class="out" x="930" y="150" width="220" height="190" rx="18"/>
+  <text x="1040" y="194" class="h" text-anchor="middle">Audio decoder</text><text x="1040" y="235" class="p" text-anchor="middle">Converts latent</text><text x="1040" y="267" class="p" text-anchor="middle">to sound</text><text x="1040" y="307" class="s" text-anchor="middle">48 kHz stereo output</text>
+  <path d="M1040 345 V405" stroke="#4a9668" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <rect class="out" x="880" y="410" width="320" height="75" rx="14"/><text x="1040" y="442" class="h" text-anchor="middle">Streamed song</text><text x="1040" y="467" class="s" text-anchor="middle">Playback can begin before generation ends</text>
+  <text x="48" y="540" class="s">Conceptual diagram based on the upstream architecture documentation. DSpark assists token drafting; the language model verifies the proposed tokens.</text>
+</svg>
