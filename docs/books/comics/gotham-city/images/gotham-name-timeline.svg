@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Timeline of the name Gotham and its comic-book geography</title>
+  <desc id="desc">A timeline from English Gotham folklore through Washington Irving's 1807 use for New York, Batman's naming of the city in 1941, and DC's New Jersey placement references in 1977, 1979, 1983 and 1990.</desc>
+  <defs><style>
+    .h{font:700 28px Arial,sans-serif;fill:#172b4d}.date{font:700 22px Arial,sans-serif;fill:#394e76}.p{font:17px Arial,sans-serif;fill:#30445f}.s{font:14px Arial,sans-serif;fill:#596d80}.line{stroke:#8796aa;stroke-width:5}.dot{fill:#fff;stroke:#4e6394;stroke-width:5}.card{fill:#f4f6fb;stroke:#cbd5e3;stroke-width:2;rx:16}
+  </style></defs>
+  <rect x="12" y="12" width="1176" height="496" rx="26" fill="#fff" stroke="#d5deea" stroke-width="2"/>
+  <text x="52" y="60" class="h">From an English place-name to Batman's fictional city</text>
+  <path class="line" d="M95 250 H1100"/>
+  <g><circle class="dot" cx="130" cy="250" r="13"/><path class="line" d="M130 236 V172"/><rect class="card" x="55" y="92" width="210" height="78"/><text x="75" y="122" class="date">15th century</text><text x="75" y="149" class="p">English “Wise Men</text><text x="75" y="166" class="p">of Gotham” tales</text></g>
+  <g><circle class="dot" cx="355" cy="250" r="13"/><path class="line" d="M355 264 V322"/><rect class="card" x="260" y="324" width="210" height="108"/><text x="280" y="355" class="date">1807</text><text x="280" y="382" class="p">Washington Irving uses</text><text x="280" y="406" class="p">“Gotham” for New York</text></g>
+  <g><circle class="dot" cx="580" cy="250" r="13"/><path class="line" d="M580 236 V172"/><rect class="card" x="475" y="92" width="210" height="78"/><text x="495" y="122" class="date">1941</text><text x="495" y="149" class="p">Batman #4 names</text><text x="495" y="166" class="p">Batman's city Gotham</text></g>
+  <g><circle class="dot" cx="805" cy="250" r="13"/><path class="line" d="M805 264 V322"/><rect class="card" x="700" y="324" width="230" height="108"/><text x="720" y="355" class="date">1977–1983</text><text x="720" y="382" class="p">DC sources place Gotham</text><text x="720" y="406" class="p">in New Jersey</text></g>
+  <g><circle class="dot" cx="1050" cy="250" r="13"/><path class="line" d="M1050 236 V172"/><rect class="card" x="940" y="92" width="210" height="78"/><text x="960" y="122" class="date">1990</text><text x="960" y="149" class="p">DC Universe atlas maps</text><text x="960" y="166" class="p">Gotham in New Jersey</text></g>
+  <text x="600" y="476" class="s" text-anchor="middle">Dates summarise sources discussed in DC's official history and location features.</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="510" viewBox="0 0 1200 510" role="img" aria-labelledby="title desc">
+  <title id="title">New York inspiration and Gotham as a fictional city</title>
+  <desc id="desc">Two conceptual panels compare New York's real urban vocabulary with Gotham's fictional noir exaggeration, emphasising inspiration rather than identity.</desc>
+  <defs><style>
+    .h{font:700 28px Arial,sans-serif;fill:#172b4d}.p{font:18px Arial,sans-serif;fill:#30445f}.s{font:15px Arial,sans-serif;fill:#52657e}.ny{fill:#fff6e8;stroke:#b17a2b;stroke-width:2}.go{fill:#edf1fb;stroke:#4d5e9d;stroke-width:2}.building{fill:#d7e2ee;stroke:#536a84;stroke-width:2}.dark{fill:#8995ae;stroke:#33445f;stroke-width:2}.line{stroke:#75869b;stroke-width:3;stroke-dasharray:9 8;fill:none}
+  </style></defs>
+  <rect x="12" y="12" width="1176" height="486" rx="26" fill="#fff" stroke="#d5deea" stroke-width="2"/>
+  <text x="52" y="60" class="h">One inspiration, a separate fictional identity</text>
+  <rect x="50" y="95" width="520" height="315" rx="22" class="ny"/>
+  <rect x="630" y="95" width="520" height="315" rx="22" class="go"/>
+  <text x="310" y="140" class="h" text-anchor="middle">NEW YORK CITY</text>
+  <text x="890" y="140" class="h" text-anchor="middle">GOTHAM CITY</text>
+  <g transform="translate(95 170)">
+    <rect class="building" x="0" y="85" width="72" height="115"/><rect class="building" x="88" y="35" width="85" height="165"/><rect class="building" x="188" y="65" width="70" height="135"/><rect class="building" x="274" y="5" width="88" height="195"/>
+    <path d="M0 200 H375" stroke="#536a84" stroke-width="4"/><path d="M0 218 H375" stroke="#b17a2b" stroke-width="5"/>
+    <text x="185" y="252" class="p" text-anchor="middle">Real city and source of visual ideas</text>
+  </g>
+  <g transform="translate(680 170)">
+    <rect class="dark" x="0" y="85" width="72" height="115"/><rect class="dark" x="88" y="35" width="85" height="165"/><rect class="dark" x="188" y="65" width="70" height="135"/><rect class="dark" x="274" y="5" width="88" height="195"/>
+    <path d="M0 200 H375" stroke="#33445f" stroke-width="4"/><path d="M0 218 H375" stroke="#4d5e9d" stroke-width="5"/>
+    <text x="185" y="252" class="p" text-anchor="middle">Fictional noir / gothic exaggeration</text>
+  </g>
+  <path class="line" d="M575 255 H625"/>
+  <text x="600" y="238" class="s" text-anchor="middle">inspiration</text>
+  <text x="600" y="458" class="s" text-anchor="middle">Shared urban vocabulary does not mean the two cities are the same place.</text>
+</svg>

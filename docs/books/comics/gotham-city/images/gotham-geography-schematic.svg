@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+  <title id="title">Schematic DC geography of Gotham and Metropolis</title>
+  <desc id="desc">A simplified conceptual map showing New York as the inspiration, Gotham in New Jersey, and Metropolis in Delaware across a bay. Not to scale and not a navigational map.</desc>
+  <defs>
+    <style>
+      .title{font:700 30px Arial,sans-serif;fill:#172b4d}.label{font:700 25px Arial,sans-serif;fill:#172b4d}.body{font:18px Arial,sans-serif;fill:#30445f}.small{font:15px Arial,sans-serif;fill:#53657d}.water{fill:#eaf4fb;stroke:#9cb9ce;stroke-width:2}.land{fill:#eef1e8;stroke:#9da991;stroke-width:3}.city{fill:#fff;stroke:#355b8a;stroke-width:3}.fiction{fill:#f4efff;stroke:#6652a3;stroke-width:3}.inspire{fill:#fff6e8;stroke:#b17a2b;stroke-width:3}.dash{stroke:#74859b;stroke-width:3;stroke-dasharray:10 9;fill:none}
+    </style>
+  </defs>
+  <rect x="12" y="12" width="1176" height="626" rx="26" fill="#fff" stroke="#d5deea" stroke-width="2"/>
+  <text x="52" y="62" class="title">Gotham, Metropolis and New York — a conceptual relationship</text>
+  <path class="water" d="M50 110 H1150 V580 H50 Z"/>
+  <path class="land" d="M55 120 H455 Q480 155 450 210 Q420 275 455 330 Q475 385 430 455 L390 575 H55 Z"/>
+  <path class="land" d="M765 120 H1145 V575 H680 Q735 520 720 445 Q705 365 750 300 Q790 235 765 170 Z"/>
+  <path class="land" d="M465 120 Q510 160 495 230 Q480 300 520 350 Q560 420 535 500 L500 575 H410 Q455 500 450 435 Q470 360 445 300 Q420 230 455 175 Z"/>
+  <text x="220" y="160" class="label" text-anchor="middle">New York</text>
+  <text x="220" y="190" class="small" text-anchor="middle">real city / inspiration</text>
+  <rect x="110" y="220" width="220" height="96" rx="18" class="inspire"/>
+  <text x="220" y="258" class="body" text-anchor="middle">Gotham's strongest</text><text x="220" y="284" class="body" text-anchor="middle">urban inspiration</text>
+  <text x="920" y="160" class="label" text-anchor="middle">New Jersey</text>
+  <rect x="820" y="220" width="220" height="105" rx="18" class="fiction"/>
+  <text x="930" y="260" class="label" text-anchor="middle">GOTHAM</text><text x="930" y="291" class="small" text-anchor="middle">fictional city</text>
+  <text x="930" y="380" class="small" text-anchor="middle">Traditional DC placement</text>
+  <text x="610" y="520" class="label" text-anchor="middle">Delaware</text>
+  <rect x="515" y="400" width="190" height="92" rx="18" class="fiction"/>
+  <text x="610" y="438" class="label" text-anchor="middle">METROPOLIS</text><text x="610" y="466" class="small" text-anchor="middle">fictional city</text>
+  <path class="dash" d="M820 335 C775 375 745 388 710 420"/>
+  <text x="800" y="395" class="small" text-anchor="middle">Across the bay in the</text><text x="800" y="416" class="small" text-anchor="middle">1990 DC atlas geography</text>
+  <text x="600" y="605" class="small" text-anchor="middle">Schematic only — relationships are illustrative; shapes, distances and exact coordinates are not to scale.</text>
+</svg>
