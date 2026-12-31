@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc">
+  <title id="title">Concat AI-assisted editing workflow</title>
+  <desc id="desc">A source recording is transcribed; the editor can use the transcript to remove sections, generate captions and shorts, process audio or background, and return the results to the timeline for human review.</desc>
+  <defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3 Z" fill="#526b83"/></marker><style>
+    .h{font:700 23px Arial,sans-serif;fill:#17324b}.p{font:18px Arial,sans-serif;fill:#344d64}.s{font:15px Arial,sans-serif;fill:#526b83}.box{fill:#f4f7fb;stroke:#8da2b7;stroke-width:2}.ai{fill:#eef3ff;stroke:#607bb1;stroke-width:2}.human{fill:#edf8f1;stroke:#4a9668;stroke-width:2}.a{stroke:#526b83;stroke-width:3;fill:none;marker-end:url(#arr)}
+  </style></defs>
+  <rect x="12" y="12" width="1176" height="576" rx="24" fill="#fff" stroke="#d5dee8"/><text x="48" y="58" class="h">AI assists the edit; the timeline remains the place to review and refine</text>
+  <rect class="box" x="55" y="130" width="205" height="110" rx="16"/><text x="157" y="173" class="h" text-anchor="middle">Source recording</text><text x="157" y="204" class="p" text-anchor="middle">Video + audio</text>
+  <path class="a" d="M265 185 H325"/>
+  <rect class="ai" x="330" y="130" width="235" height="110" rx="16"/><text x="447" y="173" class="h" text-anchor="middle">Transcription</text><text x="447" y="204" class="p" text-anchor="middle">Words + timestamps</text>
+  <path class="a" d="M570 185 H630"/>
+  <rect class="human" x="635" y="130" width="245" height="110" rx="16"/><text x="757" y="173" class="h" text-anchor="middle">Text-based edit</text><text x="757" y="204" class="p" text-anchor="middle">Remove words / pauses</text>
+  <path class="a" d="M885 185 H945"/>
+  <rect class="box" x="950" y="130" width="195" height="110" rx="16"/><text x="1047" y="173" class="h" text-anchor="middle">Edited cut</text><text x="1047" y="204" class="p" text-anchor="middle">Timeline</text>
+  <path class="a" d="M1047 245 V300 H1020"/>
+  <rect class="ai" x="785" y="310" width="360" height="175" rx="16"/><text x="965" y="352" class="h" text-anchor="middle">Additional AI tools</text>
+  <text x="965" y="390" class="p" text-anchor="middle">Word-level captions • short-form clips</text><text x="965" y="421" class="p" text-anchor="middle">Voice tools • background cut-out</text><text x="965" y="452" class="p" text-anchor="middle">Audio isolation / cleanup</text>
+  <path class="a" d="M780 395 H710"/>
+  <rect class="human" x="330" y="310" width="375" height="175" rx="16"/><text x="517" y="352" class="h" text-anchor="middle">Human review and refinement</text><text x="517" y="390" class="p" text-anchor="middle">Correct transcript and captions</text><text x="517" y="421" class="p" text-anchor="middle">Check cuts, framing and audio</text><text x="517" y="452" class="p" text-anchor="middle">Confirm voice and media rights</text>
+  <path class="a" d="M515 490 V535 H600"/>
+  <rect class="box" x="605" y="510" width="300" height="54" rx="12"/><text x="755" y="545" class="h" text-anchor="middle">Final export</text>
+  <text x="55" y="555" class="s">Conceptual workflow; individual tools and their availability depend on the installed version and model downloads.</text>
+</svg>

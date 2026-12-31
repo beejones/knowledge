@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-labelledby="title desc">
+  <title id="title">Concat MCP and JSON-RPC integration</title>
+  <desc id="desc">An AI agent or script sends project and editing requests using MCP or JSON-RPC. Concat exposes those requests through its application or headless engine to a local project and media files. A user reviews the output.</desc>
+  <defs><marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3 Z" fill="#526b83"/></marker><style>
+    .h{font:700 24px Arial,sans-serif;fill:#17324b}.p{font:18px Arial,sans-serif;fill:#344d64}.s{font:15px Arial,sans-serif;fill:#526b83}.box{fill:#f4f7fb;stroke:#8da2b7;stroke-width:2}.api{fill:#eef3ff;stroke:#607bb1;stroke-width:2}.local{fill:#edf8f1;stroke:#4a9668;stroke-width:2}.a{stroke:#526b83;stroke-width:3;fill:none;marker-end:url(#ar)}
+  </style></defs>
+  <rect x="12" y="12" width="1176" height="516" rx="24" fill="#fff" stroke="#d5dee8"/><text x="48" y="58" class="h">Agent-assisted editing through explicit local interfaces</text>
+  <rect class="box" x="55" y="150" width="250" height="200" rx="18"/><text x="180" y="195" class="h" text-anchor="middle">AI agent / script</text><text x="180" y="237" class="p" text-anchor="middle">Plan an edit</text><text x="180" y="270" class="p" text-anchor="middle">Request captions</text><text x="180" y="303" class="p" text-anchor="middle">Arrange clips / export</text>
+  <path class="a" d="M310 225 H390"/>
+  <rect class="api" x="395" y="130" width="300" height="240" rx="18"/><text x="545" y="175" class="h" text-anchor="middle">Connection layer</text><rect x="435" y="205" width="220" height="54" rx="10" fill="#fff" stroke="#9aaed1"/><text x="545" y="239" class="p" text-anchor="middle">MCP server</text><rect x="435" y="278" width="220" height="54" rx="10" fill="#fff" stroke="#9aaed1"/><text x="545" y="312" class="p" text-anchor="middle">JSON-RPC API</text>
+  <path class="a" d="M700 225 H780"/>
+  <rect class="local" x="785" y="130" width="350" height="240" rx="18"/><text x="960" y="175" class="h" text-anchor="middle">Concat engine</text><text x="960" y="225" class="p" text-anchor="middle">Projects • timeline • media</text><text x="960" y="260" class="p" text-anchor="middle">Titles • captions • effects</text><text x="960" y="295" class="p" text-anchor="middle">Preview • render • export</text><text x="960" y="335" class="s" text-anchor="middle">Window-connected or headless mode</text>
+  <path class="a" d="M960 375 V425"/>
+  <rect class="box" x="785" y="430" width="350" height="60" rx="12"/><text x="960" y="468" class="h" text-anchor="middle">Local project and output files</text>
+  <path d="M180 355 V460 H430" stroke="#4a9668" stroke-width="2.5" fill="none" marker-end="url(#ar)"/><rect class="local" x="435" y="430" width="260" height="60" rx="12"/><text x="565" y="468" class="p" text-anchor="middle">User reviews the edit</text>
+  <text x="55" y="405" class="s">MCP/JSON-RPC requests can change projects and start exports. Apply least privilege and review results.</text>
+</svg>
