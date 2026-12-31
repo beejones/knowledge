@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="720" viewBox="0 0 1320 720" role="img" aria-labelledby="title desc">
+<title id="title">First-order and total-order Sobol sensitivity indices</title><desc id="desc">Illustrative bars compare first-order sensitivity S1 with total-order sensitivity ST for three model inputs. The gap between total and first order suggests interaction contributions.</desc>
+<rect width="1320" height="720" rx="26" fill="#f7f8ff"/><g font-family="Inter,Segoe UI,Arial,sans-serif">
+<text x="660" y="58" text-anchor="middle" font-size="30" font-weight="700" fill="#28366d">Sobol sensitivity indices (illustrative values)</text>
+<text x="660" y="96" text-anchor="middle" font-size="18" fill="#69738e">S1: individual effect   |   ST: total effect including interactions</text>
+<g stroke="#cfd5e6" stroke-width="1"><path d="M245 160 V570"/><path d="M245 570 H1135"/><path d="M423 160 V570"/><path d="M601 160 V570"/><path d="M779 160 V570"/><path d="M957 160 V570"/><path d="M1135 160 V570"/></g>
+<g fill="#727c97" font-size="15"><text x="245" y="603" text-anchor="middle">0.0</text><text x="423" y="603" text-anchor="middle">0.2</text><text x="601" y="603" text-anchor="middle">0.4</text><text x="779" y="603" text-anchor="middle">0.6</text><text x="957" y="603" text-anchor="middle">0.8</text><text x="1135" y="603" text-anchor="middle">1.0</text></g>
+<g fill="#35426b" font-size="19" font-weight="700"><text x="100" y="252">Input A</text><text x="100" y="382">Input B</text><text x="100" y="512">Input C</text></g>
+<g><rect x="245" y="208" width="267" height="24" rx="6" fill="#6474cf"/><rect x="245" y="239" width="356" height="24" rx="6" fill="#18a0a1"/><rect x="245" y="338" width="178" height="24" rx="6" fill="#6474cf"/><rect x="245" y="369" width="490" height="24" rx="6" fill="#18a0a1"/><rect x="245" y="468" width="45" height="24" rx="6" fill="#6474cf"/><rect x="245" y="499" width="178" height="24" rx="6" fill="#18a0a1"/></g>
+<g fill="#425071" font-size="16"><text x="625" y="227">S1 = 0.30</text><text x="615" y="258">ST = 0.40</text><text x="447" y="357">S1 = 0.20</text><text x="750" y="388">ST = 0.55</text><text x="304" y="487">S1 = 0.05</text><text x="438" y="518">ST = 0.20</text></g>
+<rect x="245" y="640" width="24" height="18" rx="4" fill="#6474cf"/><text x="279" y="655" font-size="16" fill="#596583">First-order effect (S1)</text><rect x="530" y="640" width="24" height="18" rx="4" fill="#18a0a1"/><text x="564" y="655" font-size="16" fill="#596583">Total-order effect (ST)</text>
+<text x="660" y="692" text-anchor="middle" font-size="14" fill="#7b849c">Hypothetical values for explanation only; real indices are estimated from model evaluations.</text>
+</g></svg>
