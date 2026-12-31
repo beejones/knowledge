@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+<title id="title">Blood's agent feedback loop</title><desc id="desc">An AI coding agent edits code, Blood checks and tests it, diagnostics return to the agent, and the cycle repeats until the change is verified.</desc>
+<defs><style>
+ .bg{fill:#f7f8fc}.box{fill:#fff;stroke:#5967c8;stroke-width:3}.soft{fill:#e9edff;stroke:#8793dc;stroke-width:2}.good{fill:#e6f5ee;stroke:#4e9b75;stroke-width:2}.t{font:600 27px system-ui,sans-serif;fill:#172554}.s{font:400 20px system-ui,sans-serif;fill:#334155}.small{font:500 17px system-ui,sans-serif;fill:#475569}.arr{fill:none;stroke:#475569;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.loop{fill:none;stroke:#5967c8;stroke-width:5;stroke-dasharray:11 10;stroke-linecap:round}
+</style><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L9 3 L0 6Z" fill="#475569"/></marker><marker id="b" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L9 3 L0 6Z" fill="#5967c8"/></marker></defs>
+<rect class="bg" x="0" y="0" width="1200" height="650" rx="24"/>
+<text class="t" x="600" y="58" text-anchor="middle" font-size="34">Fast edit → check → test → feedback</text>
+<rect class="box" x="55" y="185" width="235" height="170" rx="22"/><text class="t" x="172" y="235" text-anchor="middle">AI coding agent</text><text class="s" x="172" y="278" text-anchor="middle">Reads the guide</text><text class="s" x="172" y="309" text-anchor="middle">Edits Blood code</text>
+<rect class="soft" x="375" y="185" width="235" height="170" rx="22"/><text class="t" x="492" y="235" text-anchor="middle">Blood compiler</text><text class="s" x="492" y="278" text-anchor="middle">Types + ownership</text><text class="s" x="492" y="309" text-anchor="middle">Effects + diagnostics</text>
+<rect class="soft" x="695" y="185" width="220" height="170" rx="22"/><text class="t" x="805" y="235" text-anchor="middle">Test tools</text><text class="s" x="805" y="278" text-anchor="middle">Affected tests</text><text class="s" x="805" y="309" text-anchor="middle">Properties + models</text>
+<rect class="good" x="990" y="185" width="165" height="170" rx="22"/><text class="t" x="1072" y="245" text-anchor="middle">Verdict</text><text class="s" x="1072" y="285" text-anchor="middle">Pass / fail</text><text class="s" x="1072" y="315" text-anchor="middle">Evidence</text>
+<path class="arr" d="M290 270 H365" marker-end="url(#a)"/><path class="arr" d="M610 270 H685" marker-end="url(#a)"/><path class="arr" d="M915 270 H980" marker-end="url(#a)"/>
+<path class="loop" d="M1070 365 V470 H500 V365" marker-end="url(#b)"/><text class="small" x="785" y="510" text-anchor="middle">Failure details guide the next edit; successful checks close the loop</text>
+<path class="loop" d="M805 365 V410 H170 V365" marker-end="url(#b)" opacity=".55"/>
+<text class="small" x="600" y="590" text-anchor="middle">The goal: shorter, more informative feedback cycles for people and agents.</text>
+</svg>

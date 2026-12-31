@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+<title id="title">Typed effects and test substitutes in Blood</title><desc id="desc">A function declares the services it needs, such as file system and network. Production supplies real services; tests supply deterministic substitutes such as an in-memory file system.</desc>
+<defs><style>.bg{fill:#f7f8fc}.panel{fill:#fff;stroke:#6875c8;stroke-width:3}.prod{fill:#e8f1ff;stroke:#5890c8;stroke-width:2}.test{fill:#e7f6ef;stroke:#4e9b75;stroke-width:2}.t{font:600 27px system-ui,sans-serif;fill:#172554}.s{font:400 20px system-ui,sans-serif;fill:#334155}.code{font:500 22px ui-monospace,monospace;fill:#1e293b}.arr{fill:none;stroke:#475569;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}</style><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6Z" fill="#475569"/></marker></defs>
+<rect class="bg" width="1200" height="620" rx="24"/>
+<text class="t" x="600" y="58" text-anchor="middle" font-size="34">Declare dependencies; swap them in tests</text>
+<rect class="panel" x="280" y="110" width="640" height="160" rx="20"/>
+<text class="t" x="600" y="151" text-anchor="middle">Function interface (conceptual example)</text>
+<text class="code" x="340" y="204">fn load_config() needs { Fs } fails { IoError }</text>
+<text class="s" x="600" y="242" text-anchor="middle">The function states the external service and possible failure.</text>
+<path class="arr" d="M600 270 V325 H310 V370" marker-end="url(#a)"/><path class="arr" d="M600 325 H890 V370" marker-end="url(#a)"/>
+<rect class="prod" x="95" y="375" width="430" height="165" rx="20"/><text class="t" x="310" y="420" text-anchor="middle">Production</text><text class="s" x="310" y="460" text-anchor="middle">Provide the real file system</text><text class="code" x="310" y="500" text-anchor="middle">Fs → disk</text>
+<rect class="test" x="675" y="375" width="430" height="165" rx="20"/><text class="t" x="890" y="420" text-anchor="middle">Test</text><text class="s" x="890" y="460" text-anchor="middle">Provide a controlled fake service</text><text class="code" x="890" y="500" text-anchor="middle">Fs → MemFs</text>
+<text class="s" x="600" y="585" text-anchor="middle">Conceptual illustration: exact syntax and APIs should follow the current Blood guide.</text>
+</svg>
