@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+<title id="title">Blood compilation targets and application areas</title><desc id="desc">Blood source code passes through its compiler to native binaries or WebAssembly, supporting command line tools, native applications, backend services and data processing.</desc>
+<defs><style>.bg{fill:#f7f8fc}.core{fill:#e9edff;stroke:#5967c8;stroke-width:3}.target{fill:#fff;stroke:#6f7bc5;stroke-width:2.5}.app{fill:#fff;stroke:#94a3b8;stroke-width:2}.t{font:600 27px system-ui,sans-serif;fill:#172554}.s{font:400 20px system-ui,sans-serif;fill:#334155}.small{font:500 17px system-ui,sans-serif;fill:#475569}.arr{fill:none;stroke:#5967c8;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}</style><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6Z" fill="#5967c8"/></marker></defs>
+<rect class="bg" width="1200" height="700" rx="24"/>
+<text class="t" x="600" y="58" text-anchor="middle" font-size="34">One language, multiple targets and uses</text>
+<rect class="app" x="435" y="95" width="330" height="75" rx="18"/><text class="t" x="600" y="143" text-anchor="middle">Blood source code</text>
+<path class="arr" d="M600 170 V218" marker-end="url(#a)"/>
+<rect class="core" x="385" y="230" width="430" height="115" rx="22"/><text class="t" x="600" y="276" text-anchor="middle">Blood compiler + toolchain</text><text class="s" x="600" y="312" text-anchor="middle">Check • build • test • verify</text>
+<path class="arr" d="M490 345 V390 H285 V425" marker-end="url(#a)"/><path class="arr" d="M710 345 V390 H915 V425" marker-end="url(#a)"/>
+<rect class="target" x="100" y="435" width="370" height="95" rx="18"/><text class="t" x="285" y="477" text-anchor="middle">Native machine code</text><text class="small" x="285" y="507" text-anchor="middle">Desktop, server and CLI targets</text>
+<rect class="target" x="730" y="435" width="370" height="95" rx="18"/><text class="t" x="915" y="477" text-anchor="middle">WebAssembly</text><text class="small" x="915" y="507" text-anchor="middle">Browser and other WASM hosts</text>
+<path class="arr" d="M285 530 V565 H600 V590" marker-end="url(#a)"/><path class="arr" d="M915 530 V565 H600"/>
+<rect class="app" x="105" y="590" width="990" height="78" rx="18"/><text class="s" x="600" y="621" text-anchor="middle">Examples: developer tools • native UI apps • network services • data processing</text><text class="small" x="600" y="649" text-anchor="middle">These are supported use areas, not a claim that every component is production-ready.</text>
+</svg>

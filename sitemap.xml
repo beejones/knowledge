@@ -2,650 +2,666 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://beejones.github.io/knowledge/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/AI/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/AI/anthropic/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/AI/anthropic/umber-finch-incident/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/AI/concepts/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/AI/concepts/tool-calling/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://beejones.github.io/knowledge/AI/languages/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://beejones.github.io/knowledge/AI/languages/blood/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://beejones.github.io/knowledge/AI/security/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://beejones.github.io/knowledge/AI/security/lazarus-backdoor/</loc>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/AI/techniques/abliteration/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/AI/techniques/abliteration/flashalign/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/AI/theory/aixi/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/AI/training/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/AI/training/Google%20JAX/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/Astronomy/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/Astronomy/concepts/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/Astronomy/concepts/drake-equation/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/Astronomy/concepts/fermi-paradox/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/Electronics/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/Energy/zero-point-energy/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/Math/cryptography/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/Math/cryptography/post-quantum-cryptography/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/astronomy/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/astronomy/solar-system/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/astronomy/solar-system/oort-cloud/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/Dante%27s%20Inferno/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Acquired%20Savant%20Syndrome%20%E2%80%93%20documented/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Anthropology%20of%20consciousness/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Artificial%20neurons/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Astral%20projection%20is%20generally%20considered%20a%20type%20of%20out-of-body%20experience%20%28OOBE%29/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Bardo%20Body/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Biomatrica%20%E2%80%93%20Anhydrobiosis%3A%20preserving%20life%20and%20biological%20information%20without%20water/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Caltech%20implant/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Center%20for%20Consciousness%20Science%20%28CCS%29/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Cistercian%20monks%20of%20Sedlec/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Clairvoyants/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Codex%20Gigas%20-%20Devil%27s%20Bible/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Cognitive%20dissonance/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/ECHELON/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Egyptian%20Book%20of%20the%20Dead/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Eidetic%20memory/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Emergency%20Preservation%20and%20Resuscitation%20%28EPR%29/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Enochian/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Folimanka%20Shelter/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Gamma-aminobutyric%20acid%20%28GABA%29/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Ganzfeld%20experiment/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Global%20Consciousness%20Project%20%28GCP%29/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Hebbian%20learning/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Holographic%20Brain%20Theory/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Immersive%20Computing/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/In-Q-Tel%20%28IQT%29/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Katherine%20Solomon%27s%20previous%20appearance/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Koch%20snowflake/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/LLM%20neural%20network%20proving%20that%20the%20brain%20stored%20information/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Library%20Genesis%20%28LibGen%29/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Lucid%20dreaming/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/MKULTRA%3A%20The%20CIA%27s%20secret%20mind-control%20programme/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Markus%20Raetz/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Maxwell%27s%20demon/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Menger%20sponge/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Multidisciplinary%20Association%20for%20Psychedelic%20Studies/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Near-infrared%20spectroscopy%20%28NIRS%29/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Neural%20plasticity/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Nonlocal%20consciousness/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Pet%C5%99%C3%ADn%20Tower/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Photoactivated%20Localization%20Microscopy%20%28PALM%29/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Psilocybin%20project/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Psychotronics/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Raymond%20Moody%27s%20Life%20After%20Life%20%281975%29/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Remote%20viewing/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Scientists%20read%20dreams%20using%20brain%20scans/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Stargate%20Project/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Sudden%20Savant%20Syndrome/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Superconducting%20Magnetic%20Energy%20Storage%20%28SMES%29/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Terror%20Management%20Theory%20%28TMT%29/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Tesla%20My%20brain%20is%20only%20a%20receiver/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/The%20Cask%20of%20Amontillado/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/The%20Golem%20of%20Prague/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/The%20Metamorphosis%20%E2%80%93%20Franz%20Kafka%20%281915%29/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Triadic%20Dimensional%20Vortical%20Paradigm%20%28TDVP%29/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Twin%20Paradox/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Vagus%20Nerve%20Stimulation%20%28VNS%29/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Vel/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/astral%20projection%20and%20the%20Egyptian%20pyramids/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/book%20phychic%20warrior%20david%20morehouse/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/caduceus%20and%20hermes/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/epileptic%20seizure%20and%20OOBE/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/holographic%20universe/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/mind%27s%20eye/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/nanoelectric%20biofilament/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/nonlinear%20mathematics/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/out-of-body%20experience%20%28OOBE%29/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/parapsychology/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/prague/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/relation%20between%20consciousness%20and%20fractals/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/replication%20crisis/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/retrocausality/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/the%20brain%20wakes%20up%2C%20but%20the%20body%20remains%20asleep/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/where%20consciousness%20exists/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/why%20do%20we%20forget%20our%20dreams%20at%20the%20moment%20we%20wake%20up/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20singularity%20is%20nearer%20when%20we%20merge%20with%20ai%20-%20Ray%20Kurzweil/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20singularity%20is%20nearer%20when%20we%20merge%20with%20ai%20-%20Ray%20Kurzweil/Summary/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20singularity%20is%20nearer%20when%20we%20merge%20with%20ai%20-%20Ray%20Kurzweil/Training%20changes%20your%20brain%2C%20not%20your%20inherited%20DNA/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20singularity%20is%20nearer%20when%20we%20merge%20with%20ai%20-%20Ray%20Kurzweil/cerebellum%20is%20partly%20prewired%20when%20we%20are%20born/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20singularity%20is%20nearer%20when%20we%20merge%20with%20ai%20-%20Ray%20Kurzweil/cerebellum/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20singularity%20is%20nearer%20when%20we%20merge%20with%20ai%20-%20Ray%20Kurzweil/computronium/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20singularity%20is%20nearer%20when%20we%20merge%20with%20ai%20-%20Ray%20Kurzweil/fine-tuning%20of%20the%20universe/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20singularity%20is%20nearer%20when%20we%20merge%20with%20ai%20-%20Ray%20Kurzweil/hippocampus/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/books/The%20singularity%20is%20nearer%20when%20we%20merge%20with%20ai%20-%20Ray%20Kurzweil/neocortex/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/business/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/business/The%20Entrepreneurial%20Playbook%20for%20the%20AI%20Era/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/computers/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/computers/linux/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/computers/linux/bash/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/computers/linux/bash/kill-many-processes/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/computers/vpn/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/computers/vpn/tailscale/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/economics/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/economics/Law%20of%20Accelerating%20Returns%20%28LOAR%29/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/energy/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/energy/battery/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/energy/battery/Graphene-Supercapacitors/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/energy/battery/Phase-Change-Battery%20/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/energy/home-battery/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/energy/home-battery/e-cat/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/energy/home-battery/modular-48V-LiFePO4-home-backup-system/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/governance/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/governance/E6%20-%20European%20Cooperation/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/governance/Network%20State/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/health/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/health/drugs/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/health/drugs/kras/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/health/peptides/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/health/peptides/BPC-157/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/health/peptides/GHK-Cu/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/health/peptides/SS-31/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/health/peptides/TB-500/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/health/peptides/wat%20zijn%20peptides/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/math/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/math/Riemann%20Hypothesis%20%28RH%29%20for%20RSA/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/math/Riemann%20Hypothesis/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/movies/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/movies/Blade%20Runner/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/movies/Blade%20Runner/2019/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/movies/Blade%20Runner/2019/2019%20-%20Why%20not%20enhance%20humanity%20instead%3F/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/movies/Blade%20Runner/2019/2019%20-%20wrong%20technology/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/movies/Blade%20Runner/2019/Blade%20Runner%202019%20overview/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/movies/Blade%20Runner/2049/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/movies/Blade%20Runner/2049/2049%20-%20Joi%20hologram/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/movies/Blade%20Runner/2049/2049%20-%20holograms%20and%20humanoid%20robots/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/movies/Blade%20Runner/2049/2049%20-%20holograms%20and%20the%20physical%20world/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/movies/Blade%20Runner/2049/2049%20-%20intelligent%20environments/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/movies/Blade%20Runner/2049/Blade%20Runner%202049%20overview/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/movies/Blade%20Runner/2049/Blade%20runner%202049%20questions/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/movies/Blade%20Runner/2049/the%20importance%20of%20color/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/robots/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/robots/gears/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/robots/gears/Harmonic%20drive/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/science/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/science/consciousness/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/science/consciousness/external-consciousness/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/science/consciousness/science-of-external-consciousness/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/science/consciousness/secret-of-secrets-reading-map/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
 </urlset>

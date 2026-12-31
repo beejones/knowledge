@@ -153,11 +153,11 @@ def on_post_page(output, page, config):
     <a class="page-qr-url" href="{safe_url}">{escape(page_url)}</a>
   </div>
   <div class="page-qr-aside">
+    {tags_html}
     <div class="page-qr-code">
       <img src="{safe_image_url}" width="144" height="144"
            alt="QR code linking to {safe_url}">
     </div>
-    {tags_html}
   </div>
 </section>'''
 
