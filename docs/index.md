@@ -61,6 +61,14 @@ Browse by subject, or use search to find a specific idea.
 
 -   <span class="topic-icon" aria-hidden="true">∑</span>
 
+    **Math**
+
+    Mathematical ideas, open problems, statistics, and methods for reasoning about uncertainty.
+
+    [Explore math](math/index.md)
+
+-   <span class="topic-icon" aria-hidden="true">∑</span>
+
     **Science**
 
     Scientific ideas, research and open questions.

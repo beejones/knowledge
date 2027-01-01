@@ -17,7 +17,7 @@ This section collects topics in the knowledge base that relate to those problems
 
 -   [**Riemann Hypothesis**](riemann-hypothesis/index.md)
 
-    A conjecture about the non-trivial zeros of the Riemann zeta function and the distribution of prime numbers.
+    A conjecture about the non-trivial zeros of the Riemann zeta function and the distribution of prime numbers. See also the related note on [Riemann Hypothesis implications for RSA](riemann-hypothesis/rsa-implications.md).
 
 -   [**Navier–Stokes existence and smoothness**](navier-stokes/index.md)
 

@@ -96,3 +96,7 @@ That would be a major turning point in science.
 And it connects directly to Ray Kurzweil's *Law of Accelerating Returns*: AI could accelerate scientific discovery, and those discoveries could help build even more capable AI.
 
 **One important distinction:** The computer has verified the formal proof, but human mathematical understanding and acceptance are still catching up. The Clay Mathematics Institute has not yet formally declared the problem solved. [Clay Mathematics Institute](https://www.claymath.org/news/millennium-prize-problems-update/?trk=public_post_comment-text\&utm_source=chatgpt.com)
+
+## Related reading
+
+- [Riemann Hypothesis (RH) and implications for RSA](rsa-implications.md)

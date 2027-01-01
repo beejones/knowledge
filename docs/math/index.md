@@ -18,6 +18,6 @@ tags:
 
 -   [**Statistics and optimization**](statistics/index.md)
 
-    This section explores how statistical models help us reason about uncertainty, interpret data and choose experiments. It also covers optimization methods that use previous results to guide expensive
+    Explore statistical methods for reasoning about uncertainty, designing experiments, analysing data and optimizing expensive evaluations.
 
 </div>
