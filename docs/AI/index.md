@@ -28,6 +28,10 @@ tags:
 
     Practical tools for making AI-assisted development more efficient, including token compression, coding-agent integrations and developer utilities.
 
+-   [**Data centres in space**](datacenter/index.md)
+
+    Orbital computing infrastructure, including Google Project Suncatcher, SpaceX proposals, solar power, thermal management and the engineering and economic barriers to operating data centres in orbit.
+
 -   [**AI security**](security/index.md)
 
     This section covers threats to AI models and systems that use them, including model supply-chain compromise, hidden backdoors, unsafe tool access and practical defensive

@@ -59,7 +59,7 @@ Modern proposals for solar-powered computing satellites are an interesting, very
 
 But neither project is a Dyson swarm in the astronomical sense. They are Earth-orbiting systems, not collectors distributed around the Sun, and their purpose is to provide computing capacity rather than to capture a meaningful fraction of the Sun's total output. They are better understood as early experiments in space-based infrastructure that illustrate a few relevant building blocks: distributed solar power, autonomous spacecraft, optical networking and orbital manufacturing at scale.
 
-See [Data centres in space](../space-based-data-centers/index.md) for the current projects, engineering barriers and their relationship to this much larger concept.
+See [Data centres in space](../../AI/datacenter/index.md) for current orbital-computing projects and their engineering barriers. The article explains why these systems are useful analogies for distributed solar-powered infrastructure, but remain many orders of magnitude and a different purpose away from a Dyson swarm.
 
 ## Scale and limitations
 

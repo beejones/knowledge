@@ -11,6 +11,8 @@ tags:
 
 # Data centres in space
 
+This article belongs to the AI infrastructure section. For the larger astroengineering idea that motivates some long-term comparisons, see [Dyson swarm](../../astronomy/dyson-swarm/index.md). A practical orbital data-centre constellation is not itself a Dyson swarm: it is a limited computing infrastructure in orbit around Earth, not a star-scale energy-collection system.
+
 A **space-based data centre** places computing hardware, storage, power systems and communications equipment on satellites or other orbital platforms. Instead of bringing all raw data to a ground facility, a spacecraft could process some of it in orbit and send the results to Earth or to other spacecraft.
 
 The idea has gained attention because AI computing requires substantial electricity, cooling infrastructure and land. In suitable orbits, solar arrays can receive sunlight for much longer periods than ground-based panels, and orbital systems can process data close to where it is collected. However, the technology is still experimental. A satellite that successfully runs an AI workload is not the same thing as a commercially viable, large-scale orbital data centre.
