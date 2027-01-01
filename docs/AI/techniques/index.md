@@ -20,4 +20,8 @@ This section covers practical and research techniques that change how AI models 
 
     Abliteration: editing refusal behaviour in language
 
+-   [**Knowledge distillation**](distillation/index.md)
+
+    Transfer selected capabilities from a larger teacher model into a smaller, more efficient student model.
+
 </div>

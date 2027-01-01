@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="430" viewBox="0 0 1100 430" role="img" aria-labelledby="title desc">
+<title id="title">Teacher and student model distillation</title><desc id="desc">Training examples enter a large teacher model. The teacher produces targets and examples used to train a smaller student model. The student is then deployed independently.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3 z" fill="#526579"/></marker></defs>
+<rect width="1100" height="430" rx="24" fill="#f5f8fc"/>
+<g font-family="Arial, sans-serif" text-anchor="middle">
+<rect x="35" y="150" width="190" height="120" rx="16" fill="#e5edf7" stroke="#52759b" stroke-width="2"/><text x="130" y="197" font-size="24" font-weight="bold" fill="#18334f">Training data</text><text x="130" y="231" font-size="16" fill="#304b66">prompts / examples</text>
+<path d="M225 210 H300" stroke="#526579" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="310" y="105" width="230" height="210" rx="18" fill="#dce9f8" stroke="#386b9d" stroke-width="3"/><text x="425" y="160" font-size="25" font-weight="bold" fill="#18334f">Teacher model</text><text x="425" y="197" font-size="17" fill="#304b66">larger / stronger</text><text x="425" y="236" font-size="15" fill="#304b66">generates targets,</text><text x="425" y="260" font-size="15" fill="#304b66">scores or examples</text>
+<path d="M540 210 H625" stroke="#526579" stroke-width="4" marker-end="url(#arrow)"/><text x="582" y="184" font-size="15" fill="#304b66">supervision</text>
+<rect x="635" y="105" width="210" height="210" rx="18" fill="#e2f2e9" stroke="#3b8961" stroke-width="3"/><text x="740" y="160" font-size="25" font-weight="bold" fill="#174b34">Student model</text><text x="740" y="197" font-size="17" fill="#285b43">smaller / efficient</text><text x="740" y="236" font-size="15" fill="#285b43">learns to imitate</text><text x="740" y="260" font-size="15" fill="#285b43">selected behaviour</text>
+<path d="M845 210 H920" stroke="#526579" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="930" y="150" width="145" height="120" rx="16" fill="#fff0d9" stroke="#bd8740" stroke-width="2"/><text x="1002" y="197" font-size="22" font-weight="bold" fill="#65451b">Deploy</text><text x="1002" y="231" font-size="15" fill="#65451b">student runs</text>
+<text x="550" y="375" font-size="17" fill="#43566b">Teacher is usually needed during training — not for every student inference.</text>
+</g></svg>
