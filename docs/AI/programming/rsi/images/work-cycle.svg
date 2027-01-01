@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 390" role="img" aria-labelledby="title desc">
+  <title id="title">A practical work and comfort feedback cycle</title>
+  <desc id="desc">Four connected steps: vary the task, take a brief movement or rest pause, check comfort, and adjust the workstation or workload. The cycle repeats, with professional assessment recommended for persistent or worsening symptoms.</desc>
+  <defs><style>
+    .box{fill:#eff6ff;stroke:#1d4ed8;stroke-width:3;rx:18}
+    .txt{font:600 23px sans-serif;fill:#0f172a;text-anchor:middle}
+    .sub{font:16px sans-serif;fill:#475569;text-anchor:middle}
+    .arrow{fill:none;stroke:#64748b;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+  </style></defs>
+  <rect width="960" height="390" rx="24" fill="#f8fafc"/>
+  <rect x="35" y="105" width="195" height="125" class="box"/><text x="132" y="150" class="txt">Vary work</text><text x="132" y="183" class="sub">Change tasks</text>
+  <rect x="275" y="105" width="195" height="125" class="box"/><text x="372" y="150" class="txt">Pause briefly</text><text x="372" y="183" class="sub">Move or rest</text>
+  <rect x="515" y="105" width="195" height="125" class="box"/><text x="612" y="150" class="txt">Check comfort</text><text x="612" y="183" class="sub">Notice symptoms</text>
+  <rect x="755" y="105" width="170" height="125" class="box"/><text x="840" y="150" class="txt">Adjust</text><text x="840" y="183" class="sub">Setup or load</text>
+  <path d="M230 168H265M257 158L267 168L257 178M470 168H505M497 158L507 168L497 178M710 168H745M737 158L747 168L737 178" class="arrow"/>
+  <path d="M840 240V295H132V240M122 250L132 238L142 250" class="arrow"/>
+  <text x="480" y="335" class="sub">Repeat as needed. Persistent or worsening symptoms warrant professional advice.</text>
+</svg>

@@ -24,6 +24,10 @@ This section explores the engineering ideas behind AI-powered software: how mode
 
     Learn for-loops, while-loops, iterators, common control-flow bugs, asynchronous event loops and the feedback cycles used by AI agents.
 
+-   [**Repetitive strain injury (RSI) in programming**](rsi/index.md)
+
+    Understand common contributors to discomfort during computer work, workstation ergonomics, workload variation and when to seek professional advice.
+
 </div>
 ## A useful distinction
 

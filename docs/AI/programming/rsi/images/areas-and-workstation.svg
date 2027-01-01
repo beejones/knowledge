@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+  <title id="title">Areas that may become uncomfortable during computer work</title>
+  <desc id="desc">A simplified person seated at a desk using a computer. Highlighted callouts point to the neck, shoulders, forearms, wrists and hands. The illustration is educational and does not indicate a diagnosis.</desc>
+  <defs>
+    <style>
+      .line{fill:none;stroke:#334155;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+      .soft{fill:#e2e8f0;stroke:#334155;stroke-width:5;stroke-linejoin:round}
+      .accent{fill:#f59e0b;stroke:#92400e;stroke-width:3}
+      .label{font:600 22px sans-serif;fill:#0f172a}
+      .small{font:16px sans-serif;fill:#475569}
+      .call{fill:none;stroke:#b45309;stroke-width:3;stroke-dasharray:7 6}
+    </style>
+  </defs>
+  <rect width="960" height="520" rx="24" fill="#f8fafc"/>
+  <text x="38" y="48" class="label">Common areas of discomfort</text>
+  <!-- desk and screen -->
+  <path d="M420 300H900M455 300V455M860 300V455" class="line"/>
+  <rect x="650" y="105" width="205" height="145" rx="10" class="soft"/>
+  <path d="M752 250V290M710 290H794" class="line"/>
+  <!-- seated figure -->
+  <circle cx="300" cy="125" r="47" class="soft"/>
+  <path d="M300 174L300 305L390 350" class="line"/>
+  <path d="M300 220L390 255L500 255L590 285" class="line"/>
+  <path d="M300 305L235 395L390 395" class="line"/>
+  <path d="M390 350L470 405" class="line"/>
+  <path d="M270 395H420" class="line"/>
+  <!-- chair -->
+  <path d="M205 220V385H250M205 385L180 455M205 385L260 455" class="line"/>
+  <!-- keyboard and mouse -->
+  <rect x="490" y="276" width="105" height="14" rx="5" fill="#94a3b8"/>
+  <ellipse cx="620" cy="282" rx="16" ry="10" fill="#94a3b8"/>
+  <!-- highlights -->
+  <circle cx="300" cy="164" r="13" class="accent"/>
+  <circle cx="300" cy="214" r="13" class="accent"/>
+  <circle cx="520" cy="255" r="13" class="accent"/>
+  <circle cx="590" cy="285" r="13" class="accent"/>
+  <circle cx="620" cy="282" r="13" class="accent"/>
+  <!-- callouts -->
+  <path d="M300 164L150 105H45" class="call"/><text x="45" y="91" class="label">Neck</text>
+  <path d="M300 214L155 245H45" class="call"/><text x="45" y="232" class="label">Shoulders</text>
+  <path d="M520 255L525 145H650" class="call"/><text x="660" y="151" class="label">Forearms</text>
+  <path d="M590 285L625 370H750" class="call"/><text x="760" y="378" class="label">Wrists</text>
+  <path d="M620 282L720 420H800" class="call"/><text x="810" y="428" class="label">Hands</text>
+  <text x="38" y="490" class="small">Illustrative areas only — symptoms can have many different causes.</text>
+</svg>

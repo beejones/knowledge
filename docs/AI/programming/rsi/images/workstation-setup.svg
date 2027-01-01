@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">An adaptable computer workstation</title>
+  <desc id="desc">Side-view schematic of a person at a desk. Labels indicate supported feet, a supported back, relaxed shoulders, elbows near the body, approximately level forearms, neutral wrists and a screen positioned for a comfortable head posture.</desc>
+  <defs><style>
+    .stroke{fill:none;stroke:#334155;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+    .fill{fill:#e2e8f0;stroke:#334155;stroke-width:5;stroke-linejoin:round}
+    .accent{fill:#dbeafe;stroke:#1d4ed8;stroke-width:3}
+    .label{font:600 20px sans-serif;fill:#0f172a}
+    .note{font:16px sans-serif;fill:#475569}
+    .guide{fill:none;stroke:#2563eb;stroke-width:3;stroke-dasharray:8 6}
+  </style></defs>
+  <rect width="960" height="540" rx="24" fill="#f8fafc"/>
+  <text x="35" y="45" class="label">A comfortable setup to adjust to your body</text>
+  <!-- desk -->
+  <path d="M360 300H910M400 300V480M875 300V480" class="stroke"/>
+  <!-- monitor -->
+  <rect x="680" y="95" width="185" height="140" rx="9" class="fill"/>
+  <path d="M772 235V290M730 290H814" class="stroke"/>
+  <!-- chair -->
+  <path d="M205 190V390H255M205 390L180 475M205 390L275 475" class="stroke"/>
+  <!-- body -->
+  <circle cx="300" cy="130" r="43" class="fill"/>
+  <path d="M300 176L310 300L390 350" class="stroke"/>
+  <path d="M310 215L390 255L510 255L585 285" class="stroke"/>
+  <path d="M390 350L475 410L555 410" class="stroke"/>
+  <path d="M310 300L255 390" class="stroke"/>
+  <!-- feet -->
+  <path d="M555 410L605 430H650" class="stroke"/>
+  <!-- keyboard -->
+  <rect x="485" y="276" width="110" height="13" rx="5" fill="#94a3b8"/>
+  <!-- posture / level guides -->
+  <path d="M310 215L390 255L510 255" class="guide"/>
+  <path d="M295 85L660 85" class="guide"/>
+  <!-- callouts -->
+  <path d="M310 215L120 105H35" class="guide"/><text x="35" y="91" class="label">Relaxed shoulders</text>
+  <path d="M390 255L340 170H160" class="guide"/><text x="35" y="158" class="label">Elbows near the body</text>
+  <path d="M510 255L540 160H650" class="guide"/><text x="660" y="155" class="label">Forearms roughly level</text>
+  <path d="M585 285L620 350H760" class="guide"/><text x="770" y="357" class="label">Neutral wrists</text>
+  <path d="M300 130L180 60H35" class="guide"/><text x="35" y="58" class="note">Head comfortable, not forced forward</text>
+  <path d="M220 280L100 320H35" class="guide"/><text x="35" y="345" class="label">Back supported</text>
+  <path d="M605 430L690 465H760" class="guide"/><text x="770" y="472" class="label">Feet supported</text>
+  <text x="35" y="510" class="note">Schematic, not a rigid posture prescription. Change position regularly.</text>
+</svg>
