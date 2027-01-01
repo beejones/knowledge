@@ -20,6 +20,10 @@ This section explores the engineering ideas behind AI-powered software: how mode
 
     AI model harnesses: the software around the
 
+-   [**Programming loops: repetition, iteration and agent cycles**](loops/index.md)
+
+    Learn for-loops, while-loops, iterators, common control-flow bugs, asynchronous event loops and the feedback cycles used by AI agents.
+
 </div>
 ## A useful distinction
 
