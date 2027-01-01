@@ -70,6 +70,8 @@ Levent Alpöge worked with Claude to develop a proof.
 
 The proof was written in a special programming language called **Lean**.
 
+For a broader introduction to Lean, proof assistants, and the limits of formal verification, see [Lean: Formalizing Mathematics](../../formalization/lean/index.md).
+
 Think of Lean as a mathematical proof checker:
 
 1. The mathematician and AI develop a mathematical argument.

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 300" role="img" aria-labelledby="title desc">
+  <title id="title">Lean proof assistant workflow</title>
+  <desc id="desc">A mathematical statement is formalized in Lean, a proof is constructed, and the Lean kernel checks it to produce a verified result relative to the formal assumptions.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#526579"/></marker>
+    <style>
+      .box{fill:#f3f6fa;stroke:#526579;stroke-width:2;rx:14}
+      .head{font: bold 22px sans-serif;fill:#172b4d;text-anchor:middle}
+      .sub{font: 16px sans-serif;fill:#344563;text-anchor:middle}
+      .arrow{stroke:#526579;stroke-width:3;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect x="20" y="70" width="230" height="150" class="box"/>
+  <text x="135" y="125" class="head">Mathematics</text><text x="135" y="158" class="sub">Definitions and theorem</text><text x="135" y="184" class="sub">with explicit assumptions</text>
+  <path d="M255 145 H300" class="arrow"/>
+  <rect x="310" y="70" width="230" height="150" class="box"/>
+  <text x="425" y="125" class="head">Formalize</text><text x="425" y="158" class="sub">Encode the statement</text><text x="425" y="184" class="sub">in Lean</text>
+  <path d="M545 145 H590" class="arrow"/>
+  <rect x="600" y="70" width="230" height="150" class="box"/>
+  <text x="715" y="125" class="head">Construct proof</text><text x="715" y="158" class="sub">Terms, tactics,</text><text x="715" y="184" class="sub">and library lemmas</text>
+  <path d="M835 145 H880" class="arrow"/>
+  <rect x="890" y="70" width="190" height="150" class="box"/>
+  <text x="985" y="125" class="head">Kernel</text><text x="985" y="158" class="sub">Checks proof</text><text x="985" y="184" class="sub">against its type</text>
+  <text x="550" y="270" class="sub">Accepted means valid relative to the formal environment — not automatically that the encoding matches every intended interpretation.</text>
+</svg>

@@ -67,6 +67,8 @@ On 11 September 2026, the Clay Mathematics Institute published an announcement s
 
 OpenAI also published a proposed solution in September 2026, claiming a finite-time singularity and providing a Lean formalization. Its approach addresses the breakdown alternative in the Clay formulation. These are significant developments, but the mathematical claims, assumptions, formalization, and their relationship to the exact official problem statement need to be assessed carefully by the research community and the Clay Mathematics Institute.
 
+For background on the proof assistant used in that formalization, see [Lean: Formalizing Mathematics](../../formalization/lean/index.md).
+
 For the latest authoritative status, consult the [Clay Mathematics Institute's Navier–Stokes page](https://www.claymath.org/millennium/Navier-Stokes-Equation/) and its [11 September 2026 announcement](https://www.claymath.org/news/navier-stokes-announcement/). The [OpenAI research paper and Lean proof](https://openai.com/index/navier-stokes-solution/) describe OpenAI's claimed result.
 
 ## 5. Why does it matter?
