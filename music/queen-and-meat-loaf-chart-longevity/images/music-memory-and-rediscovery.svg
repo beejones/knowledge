@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="550" viewBox="0 0 1200 550" role="img" aria-labelledby="title desc">
+<title id="title">How music remains popular across generations</title>
+<desc id="desc">A flow diagram showing formative listening, autobiographical memories, sharing between generations, media rediscovery and renewed listening and voting.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L9 3 L0 6Z" fill="#63778b"/></marker><style>.h{font:700 28px Arial,sans-serif;fill:#172b43}.box{fill:#eef3f8;stroke:#6f88a0;stroke-width:2}.media{fill:#edf6f1;stroke:#558a70;stroke-width:2}.vote{fill:#fff2e8;stroke:#ba8050;stroke-width:2}.t{font:700 19px Arial,sans-serif;fill:#243c53}.s{font:15px Arial,sans-serif;fill:#53677b}.a{stroke:#63778b;stroke-width:3;fill:none;marker-end:url(#arrow)}</style></defs>
+<rect x="12" y="12" width="1176" height="526" rx="24" fill="#fff" stroke="#d7e0e9"/>
+<text x="48" y="58" class="h">Why old music can stay emotionally current</text>
+<text x="48" y="88" class="s">A synthesis of music-memory research and modern media exposure — not a deterministic formula.</text>
+<rect class="box" x="60" y="145" width="300" height="105" rx="18"/><text class="t" x="210" y="183" text-anchor="middle">Formative listening</text><text class="s" x="210" y="212" text-anchor="middle">Adolescence and early adulthood</text>
+<rect class="box" x="450" y="145" width="300" height="105" rx="18"/><text class="t" x="600" y="183" text-anchor="middle">Autobiographical memory</text><text class="s" x="600" y="212" text-anchor="middle">Identity, people and life events</text>
+<rect class="media" x="840" y="145" width="300" height="105" rx="18"/><text class="t" x="990" y="183" text-anchor="middle">Cultural transmission</text><text class="s" x="990" y="212" text-anchor="middle">Family, friends and shared media</text>
+<path class="a" d="M360 197 H440"/><path class="a" d="M750 197 H830"/>
+<rect class="media" x="240" y="335" width="300" height="105" rx="18"/><text class="t" x="390" y="373" text-anchor="middle">Rediscovery</text><text class="s" x="390" y="402" text-anchor="middle">Film, sport, streaming, social media</text>
+<rect class="vote" x="660" y="335" width="300" height="105" rx="18"/><text class="t" x="810" y="373" text-anchor="middle">Renewed exposure</text><text class="s" x="810" y="402" text-anchor="middle">Listening, recall and voting again</text>
+<path class="a" d="M990 250 V285 H390 V325"/><path class="a" d="M540 388 H650"/><path class="a" d="M810 335 V290 H600 V260"/>
+<text class="s" x="48" y="493">Psychological studies find a reminiscence bump in music memory and evidence that preferences can also pass between generations.</text>
+</svg>

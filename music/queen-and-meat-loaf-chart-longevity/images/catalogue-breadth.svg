@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+<title id="title">Difference between catalogue breadth and concentrated signature hits</title>
+<desc id="desc">Conceptual diagram showing Queen's broad set of recurring hit songs contrasted with Meat Loaf's smaller group of signature recordings. It illustrates a catalogue-structure hypothesis, not a measured count.</desc>
+<defs><style>.h{font:700 29px Arial,sans-serif;fill:#172b43}.sub{font:17px Arial,sans-serif;fill:#53677b}.head{font:700 23px Arial,sans-serif;fill:#263d53}.pill{font:16px Arial,sans-serif;fill:#17304a}.q{fill:#eaf1f8;stroke:#547ba5;stroke-width:2}.m{fill:#fbf0e7;stroke:#b77742;stroke-width:2}.note{font:15px Arial,sans-serif;fill:#53677b}</style></defs>
+<rect x="12" y="12" width="1176" height="496" rx="24" fill="#fff" stroke="#d7e0e9"/>
+<text x="48" y="58" class="h">Catalogue breadth versus concentrated signature repertoire</text>
+<text x="48" y="88" class="sub">A conceptual explanation for why one artist may occupy more positions in a long listener poll.</text>
+<rect x="50" y="125" width="535" height="300" rx="22" fill="#f5f8fb" stroke="#d7e0e9"/>
+<text x="82" y="170" class="head">Queen — many entry points</text>
+<rect class="q" x="82" y="200" width="205" height="58" rx="14"/><text class="pill" x="184" y="235" text-anchor="middle">Bohemian Rhapsody</text>
+<rect class="q" x="310" y="200" width="235" height="58" rx="14"/><text class="pill" x="427" y="235" text-anchor="middle">We Will Rock You</text>
+<rect class="q" x="82" y="275" width="205" height="58" rx="14"/><text class="pill" x="184" y="310" text-anchor="middle">Don't Stop Me Now</text>
+<rect class="q" x="310" y="275" width="235" height="58" rx="14"/><text class="pill" x="427" y="310" text-anchor="middle">The Show Must Go On</text>
+<rect class="q" x="82" y="350" width="205" height="48" rx="14"/><text class="pill" x="184" y="380" text-anchor="middle">Radio Ga Ga</text>
+<rect class="q" x="310" y="350" width="235" height="48" rx="14"/><text class="pill" x="427" y="380" text-anchor="middle">Another One Bites…</text>
+<rect x="615" y="125" width="535" height="300" rx="22" fill="#fdf8f3" stroke="#e8d8c9"/>
+<text x="647" y="170" class="head">Meat Loaf — concentrated epics</text>
+<rect class="m" x="675" y="205" width="415" height="58" rx="14"/><text class="pill" x="882" y="240" text-anchor="middle">Paradise by the Dashboard Light</text>
+<rect class="m" x="675" y="280" width="415" height="58" rx="14"/><text class="pill" x="882" y="315" text-anchor="middle">I'd Do Anything for Love</text>
+<rect class="m" x="675" y="355" width="415" height="48" rx="14"/><text class="pill" x="882" y="385" text-anchor="middle">Bat Out of Hell</text>
+<text x="50" y="466" class="note">Illustrative only: this is not a complete catalogue or statistical count. Queen also has signature songs; Meat Loaf has more recordings than shown.</text>
+<text x="1150" y="488" text-anchor="end" class="note">Interpretive model based on the broader chart histories and the 2026 listener lists.</text>
+</svg>

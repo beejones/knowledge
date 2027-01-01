@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+<title id="title">Queen and Meat Loaf in Belgian all-time listener charts, 2026</title>
+<desc id="desc">Selected song positions from the Qmusic Top 1000 and JOE Top 2000. Queen has more listed entries, while Meat Loaf remains present with multiple songs.</desc>
+<defs><style>
+.h{font:700 29px Arial,sans-serif;fill:#172b43}.sub{font:17px Arial,sans-serif;fill:#53677b}.lab{font:700 20px Arial,sans-serif;fill:#263d53}.small{font:15px Arial,sans-serif;fill:#53677b}.chipq{fill:#eaf1f8;stroke:#4c77a8;stroke-width:1.5}.chipm{fill:#fbf0e7;stroke:#b77742;stroke-width:1.5}.txt{font:16px Arial,sans-serif;fill:#243c53}.qhead{font:700 17px Arial,sans-serif;fill:#375f8a}.mhead{font:700 17px Arial,sans-serif;fill:#9d5d2c}.panel{fill:#f7f9fb;stroke:#d7e0e9;stroke-width:2}
+</style></defs>
+<rect x="12" y="12" width="1176" height="626" rx="24" fill="#fff" stroke="#d7e0e9"/>
+<text x="48" y="58" class="h">2026 Belgian all-time listener charts</text>
+<text x="48" y="88" class="sub">Selected placements only. The numbers are chart positions, not bar lengths or popularity scores.</text>
+<rect x="48" y="120" width="530" height="460" rx="18" class="panel"/>
+<text x="78" y="160" class="lab">Qmusic Q-Top 1000</text>
+<text x="78" y="197" class="qhead">QUEEN</text>
+<g class="chipq"><rect x="78" y="212" width="225" height="38" rx="10"/><rect x="313" y="212" width="225" height="38" rx="10"/><rect x="78" y="259" width="225" height="38" rx="10"/><rect x="313" y="259" width="225" height="38" rx="10"/><rect x="78" y="306" width="225" height="38" rx="10"/><rect x="313" y="306" width="225" height="38" rx="10"/><rect x="78" y="353" width="225" height="38" rx="10"/><rect x="313" y="353" width="225" height="38" rx="10"/></g>
+<g class="txt"><text x="92" y="237">#2  Bohemian Rhapsody</text><text x="327" y="237">#66  Don't Stop Me Now</text><text x="92" y="284">#115  The Show Must Go On</text><text x="327" y="284">#166  I Want to Break Free</text><text x="92" y="331">#287  We Will Rock You</text><text x="327" y="331">#326  Radio Ga Ga</text><text x="92" y="378">#387  Under Pressure</text><text x="327" y="378">#919  Thank God It's Christmas</text></g>
+<text x="78" y="431" class="mhead">MEAT LOAF</text><rect class="chipm" x="78" y="446" width="460" height="42" rx="10"/><text class="txt" x="94" y="473">#84  Paradise by the Dashboard Light</text>
+<text x="78" y="535" class="small">More Queen titles appear across the list;</text><text x="78" y="555" class="small">Meat Loaf is not absent.</text>
+<rect x="620" y="120" width="532" height="460" rx="18" class="panel"/>
+<text x="650" y="160" class="lab">JOE Top 2000</text>
+<text x="650" y="197" class="qhead">QUEEN — selected</text>
+<g class="chipq"><rect x="650" y="212" width="225" height="38" rx="10"/><rect x="885" y="212" width="235" height="38" rx="10"/><rect x="650" y="259" width="225" height="38" rx="10"/><rect x="885" y="259" width="235" height="38" rx="10"/></g>
+<g class="txt"><text x="664" y="237">#1  Bohemian Rhapsody</text><text x="899" y="237">#19  Don't Stop Me Now</text><text x="664" y="284">#56  The Show Must Go On</text><text x="899" y="284">#72  I Want to Break Free</text></g>
+<text x="650" y="341" class="small">Other Queen entries include #86, #186, #300 and #470.</text>
+<text x="650" y="381" class="mhead">MEAT LOAF</text>
+<g class="chipm"><rect x="650" y="396" width="225" height="38" rx="10"/><rect x="885" y="396" width="235" height="38" rx="10"/><rect x="650" y="443" width="225" height="38" rx="10"/><rect x="885" y="443" width="235" height="38" rx="10"/></g>
+<g class="txt"><text x="664" y="421">#17  Paradise by the…</text><text x="899" y="421">#122  I'd Do Anything…</text><text x="664" y="468">#303  Bat Out of Hell</text><text x="899" y="468">#448  You Took the Words…</text></g>
+<text x="650" y="520" class="small">A fifth Meat Loaf entry: #622, I'd Lie for You.</text>
+<text x="48" y="615" class="small">Source: complete 2026 lists published by Hitnoteringen Vlaanderen; see references in the article.</text>
+</svg>
