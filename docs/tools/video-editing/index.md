@@ -17,4 +17,10 @@ This section covers video-editing applications, workflows and automation. It inc
 
 ## Topics
 
-- [Concat: an open-source alternative to CapCut](concat/index.md)
+<div class="grid cards" markdown>
+
+-   [**Concat: an open-source alternative to CapCut**](concat/index.md)
+
+    Concat: an open-source alternative to
+
+</div>

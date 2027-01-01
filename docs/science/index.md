@@ -12,4 +12,10 @@ This section collects scientific topics and research questions. It aims to disti
 
 ## Topics
 
-- [Consciousness: brain, mind and the wider world](consciousness/index.md)
+<div class="grid cards" markdown>
+
+-   [**Consciousness: brain, mind and the wider world**](consciousness/index.md)
+
+    Consciousness: brain, mind and the wider
+
+</div>

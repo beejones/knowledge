@@ -14,5 +14,14 @@ This section explores how statistical models help us reason about uncertainty, i
 
 ## Topics
 
-- [Bayesian optimization with the Tree-structured Parzen Estimator (TPE)](bayesian-tpe/index.md)
-- [Sobol sequences: quasi-Monte Carlo sampling and optimization](sobol/index.md)
+<div class="grid cards" markdown>
+
+-   [**Bayesian optimization with the Tree-structured Parzen Estimator (TPE)**](bayesian-tpe/index.md)
+
+    Bayesian optimization with the Tree-structured Parzen Estimator
+
+-   [**Sobol sequences: quasi-Monte Carlo sampling and optimization**](sobol/index.md)
+
+    Sobol sequences: quasi-Monte Carlo sampling and
+
+</div>

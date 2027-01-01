@@ -15,4 +15,10 @@ Astronomy explores the Solar System, stars, galaxies, and the wider universe.
 
 ## Topics
 
-- [Solar System](solar-system/index.md)
+<div class="grid cards" markdown>
+
+-   [**Solar System**](solar-system/index.md)
+
+    The Solar System includes the Sun, eight planets, dwarf planets, moons, comets, asteroids, and vast populations of small icy
+
+</div>

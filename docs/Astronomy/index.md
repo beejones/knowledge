@@ -13,4 +13,10 @@ galaxies, and the possibility of life elsewhere.
 
 ## Topics
 
-- [Astronomy concepts](concepts/index.md)
+<div class="grid cards" markdown>
+
+-   [**Astronomy concepts**](concepts/index.md)
+
+    Foundational ideas about the universe, planetary systems, and the possibility of life beyond
+
+</div>

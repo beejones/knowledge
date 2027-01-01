@@ -14,4 +14,10 @@ This section covers practical and research techniques that change how AI models 
 
 ## Topics
 
-- [Abliteration: editing refusal behaviour in language models](abliteration/index.md)
+<div class="grid cards" markdown>
+
+-   [**Abliteration: editing refusal behaviour in language models**](abliteration/index.md)
+
+    Abliteration: editing refusal behaviour in language
+
+</div>

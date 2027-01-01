@@ -35,6 +35,18 @@ An agent is only as safe as the tools and permissions it can use. Treat messages
 
 ## Topics
 
-- [Hermes Agent by Nous Research](hermes/index.md)
-- [OpenClaw: a personal AI assistant across your devices](openclaw/index.md)
-- [OpenMausBot: a team of AI bots with computer use](openmausbot/index.md)
+<div class="grid cards" markdown>
+
+-   [**Hermes Agent by Nous Research**](hermes/index.md)
+
+    Hermes Agent is a general-purpose assistant designed to retain useful context between sessions and improve its ability to perform recurring tasks. It can remember user preferences, search conversation history and turn…
+
+-   [**OpenClaw: a personal AI assistant across your devices**](openclaw/index.md)
+
+    OpenClaw: a personal AI assistant across your
+
+-   [**OpenMausBot: a team of AI bots with computer use**](openmausbot/index.md)
+
+    OpenMausBot: a team of AI bots with computer
+
+</div>

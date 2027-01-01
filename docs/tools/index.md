@@ -18,5 +18,14 @@ A catalogue of useful applications, developer utilities and open-source projects
 
 ## Topics
 
-- [Music generation tools](music-generation/index.md)
-- [Video editing tools](video-editing/index.md)
+<div class="grid cards" markdown>
+
+-   [**Music generation tools**](music-generation/index.md)
+
+    This section covers software that creates or assists with music using machine-learning models. Topics include prompt-to-song systems, controllable composition, local inference, audio editing, stem separation and…
+
+-   [**Video editing tools**](video-editing/index.md)
+
+    This section covers video-editing applications, workflows and automation. It includes traditional timeline editors as well as tools that use AI for transcription, captions, audio processing, background removal and…
+
+</div>

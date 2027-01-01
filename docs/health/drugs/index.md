@@ -10,4 +10,10 @@ tags:
 
 ## Topics
 
-- [kras](kras.md)
+<div class="grid cards" markdown>
+
+-   [**Kras**](kras.md)
+
+    Het interessante is dat wetenschappers erin geslaagd zijn om geneesmiddelen te ontwikkelen die het afwijkende KRAS-eiwit rechtstreeks blokkeren. Dat was jarenlang een van de moeilijkste uitdagingen in de…
+
+</div>

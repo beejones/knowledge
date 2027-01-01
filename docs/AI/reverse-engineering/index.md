@@ -29,4 +29,10 @@ The goal is to move from **observation to evidence to a tested reconstruction**.
 
 ## Topics
 
-- [REA: Reverse Engineer Anything](rea/index.md)
+<div class="grid cards" markdown>
+
+-   [**REA: Reverse Engineer Anything**](rea/index.md)
+
+    Project: morluto/rea on GitHub · Official website · Setup
+
+</div>

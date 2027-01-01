@@ -18,4 +18,10 @@ This section explores programming languages and development environments that ar
 
 ## Topics
 
-- [Blood: a programming language for AI-era development](blood/index.md)
+<div class="grid cards" markdown>
+
+-   [**Blood: a programming language for AI-era development**](blood/index.md)
+
+    Blood: a programming language for AI-era
+
+</div>

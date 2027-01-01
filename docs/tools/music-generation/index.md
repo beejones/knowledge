@@ -27,4 +27,10 @@ This section covers software that creates or assists with music using machine-le
 
 ## Topics
 
-- [ACE Music v1 Flash: local AI music generation](ace-music-v1-flash/index.md)
+<div class="grid cards" markdown>
+
+-   [**ACE Music v1 Flash: local AI music generation**](ace-music-v1-flash/index.md)
+
+    ACE Music v1 Flash: local AI music
+
+</div>

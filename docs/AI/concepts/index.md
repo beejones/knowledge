@@ -16,7 +16,13 @@ work, why they are designed that way, and how the concepts fit together.
 | --- | --- |
 | [Tool calling](tool-calling.md) | How an AI model requests external capabilities, how the host application executes them, and how results are returned to the model. Includes the orchestration lifecycle, examples, MCP, and security considerations. |
 
-- [tool-calling](tool-calling.md)
+<div class="grid cards" markdown>
+
+-   [**Tool Calling**](tool-calling.md)
+
+    Tool calling (also known as function calling) allows an AI model to ask an application to execute an operation on its behalf. The operation might be a web search, a database query, a calculation, or an action in an…
+
+</div>
 ## Reading guide
 
 Start with the topic most relevant to your question. These pages are intended

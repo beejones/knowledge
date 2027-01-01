@@ -10,4 +10,10 @@ tags:
 
 ## Topics
 
-- [Bash](bash/index.md)
+<div class="grid cards" markdown>
+
+-   [**Bash**](bash/index.md)
+
+    Explore the topics and articles in the Bash section.
+
+</div>

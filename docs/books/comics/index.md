@@ -20,4 +20,10 @@ More comic-book topics can be added here as the collection grows.
 
 ## Topics
 
-- [Gotham City: is Batman's city really in New Jersey?](gotham-city/index.md)
+<div class="grid cards" markdown>
+
+-   [**Gotham City: is Batman's city really in New Jersey?**](gotham-city/index.md)
+
+    Gotham City: is Batman's city really in New
+
+</div>

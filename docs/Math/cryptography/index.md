@@ -17,4 +17,10 @@ verify identities, and establish trust in digital systems.
 | --- | --- |
 | [Post-quantum cryptography](post-quantum-cryptography.md) | The current standards for quantum-resistant cryptography, the migration from RSA and elliptic-curve cryptography, and the implications of AI-assisted cryptanalysis. |
 
-- [post-quantum-cryptography](post-quantum-cryptography.md)
+<div class="grid cards" markdown>
+
+-   [**Post Quantum Cryptography**](post-quantum-cryptography.md)
+
+    Post-quantum cryptography: state of the art and the impact of
+
+</div>

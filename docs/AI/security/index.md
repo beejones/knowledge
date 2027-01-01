@@ -16,4 +16,10 @@ This section covers threats to AI models and systems that use them, including mo
 
 The central security principle is to treat model weights as executable software: establish provenance, verify integrity, limit permissions and monitor actions.
 
-- [Lazarus: weight-level backdoors in AI agents](lazarus-backdoor/index.md)
+<div class="grid cards" markdown>
+
+-   [**Lazarus: weight-level backdoors in AI agents**](lazarus-backdoor/index.md)
+
+    Lazarus: weight-level backdoors in AI
+
+</div>

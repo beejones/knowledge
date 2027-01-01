@@ -14,4 +14,10 @@ This section explores the mathematical and computational foundations of artifici
 
 ## Topics
 
-- [AIXI: a mathematical model of universal intelligence](aixi/index.md)
+<div class="grid cards" markdown>
+
+-   [**AIXI: a mathematical model of universal intelligence**](aixi/index.md)
+
+    AIXI: a mathematical model of universal
+
+</div>

@@ -16,4 +16,10 @@ This section explores music from several angles: artists and recordings, listeni
 
 More artist profiles, genres, recordings and music research can be added here.
 
-- [Why Queen remains in all-time charts while Meat Loaf seems to disappear](queen-and-meat-loaf-chart-longevity/index.md)
+<div class="grid cards" markdown>
+
+-   [**Why Queen remains in all-time charts while Meat Loaf seems to disappear**](queen-and-meat-loaf-chart-longevity/index.md)
+
+    Why Queen remains in all-time charts while Meat Loaf seems to
+
+</div>

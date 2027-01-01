@@ -40,6 +40,18 @@ The section therefore separates **the experience**, **the explanation**, and **t
 
 ## Topics
 
-- [external-consciousness](external-consciousness.md)
-- [science-of-external-consciousness](science-of-external-consciousness.md)
-- [secret-of-secrets-reading-map](secret-of-secrets-reading-map.md)
+<div class="grid cards" markdown>
+
+-   [**External consciousness: concepts and hypotheses**](external-consciousness.md)
+
+    What people mean by consciousness beyond the brain, and how the main ideas differ.
+
+-   [**The science of consciousness beyond the brain**](science-of-external-consciousness.md)
+
+    Evidence, research methods and open questions concerning nonlocal or external consciousness claims.
+
+-   [**The Secret of Secrets: consciousness reading map**](secret-of-secrets-reading-map.md)
+
+    A guide to the existing Secret of Secrets notes that discuss consciousness and related phenomena.
+
+</div>

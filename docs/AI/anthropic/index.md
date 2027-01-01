@@ -12,4 +12,10 @@ Anthropic is an artificial-intelligence company best known for the Claude family
 
 ## Topics
 
-- [umber-finch-incident](umber-finch-incident.md)
+<div class="grid cards" markdown>
+
+-   [**The Umber Finch incident**](umber-finch-incident.md)
+
+    In late December 2026, independent developers reverse-engineering Claude Desktop discovered an encrypted component named umber-finch.bin. When enabled for selected accounts by Anthropic's servers, the component could…
+
+</div>

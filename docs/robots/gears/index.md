@@ -10,4 +10,10 @@ tags:
 
 ## Topics
 
-- [Harmonic drive](Harmonic%20drive.md)
+<div class="grid cards" markdown>
+
+-   [**Harmonic Drive**](Harmonic%20drive.md)
+
+    A harmonic drive (also called a strain wave gear) is a highly precise gearbox used in robots, particularly robotic arms and humanoid
+
+</div>

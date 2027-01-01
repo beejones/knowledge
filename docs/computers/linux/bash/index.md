@@ -10,4 +10,10 @@ tags:
 
 ## Topics
 
-- [kill-many-processes](kill-many-processes.md)
+<div class="grid cards" markdown>
+
+-   [**Kill Many Processes**](kill-many-processes.md)
+
+    Terminate Optimizer Worker
+
+</div>

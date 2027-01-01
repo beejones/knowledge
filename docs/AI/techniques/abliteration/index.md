@@ -119,4 +119,10 @@ Those questions require separate measurements.
 
 ## Topics
 
-- [flashalign](flashalign.md)
+<div class="grid cards" markdown>
+
+-   [**FlashAlign: runtime abliteration without changing model weights**](flashalign.md)
+
+    Brad Lishman's FlashAlign approach uses a live activation hook to suppress a refusal-related direction while leaving the model checkpoint unchanged.
+
+</div>

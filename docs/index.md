@@ -111,22 +111,82 @@ This library is always evolving. Follow a subject that interests you, or search 
 
 ## Topics
 
-- [AI](AI/index.md)
-- [Astronomy](Astronomy/index.md)
-- [Astronomy](astronomy/index.md)
-- [Books](books/index.md)
-- [Business](business/index.md)
-- [Computers](computers/index.md)
-- [Economics](economics/index.md)
-- [Electronics](Electronics/index.md)
-- [Energy](Energy/index.md)
-- [Energy](energy/index.md)
-- [Governance](governance/index.md)
-- [Health](health/index.md)
-- [Math](Math/index.md)
-- [Math](math/index.md)
-- [Movies](movies/index.md)
-- [Music](music/index.md)
-- [Robots](robots/index.md)
-- [Science](science/index.md)
-- [Tools](tools/index.md)
+<div class="grid cards" markdown>
+
+-   [**AI**](AI/index.md)
+
+    This section collects open-source assistants and agent platforms that go beyond a single chat interface. They can connect to models, tools, messaging channels, desktop environments and persistent memory to help
+
+-   [**Astronomy**](Astronomy/index.md)
+
+    Astronomy explores objects and phenomena beyond Earth, including stars, planets, galaxies, and the possibility of life
+
+-   [**Astronomy**](Astronomy/index.md)
+
+    Astronomy explores the Solar System, stars, galaxies, and the wider
+
+-   [**Books**](books/index.md)
+
+    This section explores comic-book stories and worlds, their characters, settings, history and connections to the
+
+-   [**Business**](business/index.md)
+
+    Here is a detailed, chapter-by-chapter breakdown of the video featuring Daniel Priestley and Chris Koerner on The Diary Of A
+
+-   [**Computers**](computers/index.md)
+
+    Explore the topics and articles in the Linux
+
+-   [**Economics**](economics/index.md)
+
+    The Law of Accelerating Returns (LOAR) is a theory developed and popularised by futurist and inventor
+
+-   [**Electronics**](Electronics/index.md)
+
+    This section covers electronic components and systems, from semiconductor devices and circuits to optical and photonic
+
+-   [**Energy**](energy/index.md)
+
+    The phrase is sometimes used in popular culture to suggest an inexhaustible source of energy. That is not what established physics says. Quantum vacuum effects are real and measurable, but there is no
+
+-   [**Energy**](energy/index.md)
+
+    ⚡ Short answer A graphene supercapacitor is a high‑power energy storage device that uses graphene’s enormous surface area and conductivity to store electric charge extremely fast, deliver huge bursts of
+
+-   [**Governance**](governance/index.md)
+
+    E6: Six Major EU Economies Cooperating on
+
+-   [**Health**](health/index.md)
+
+    Het interessante is dat wetenschappers erin geslaagd zijn om geneesmiddelen te ontwikkelen die het afwijkende KRAS-eiwit rechtstreeks blokkeren. Dat was jarenlang een van de moeilijkste uitdagingen
+
+-   [**Math**](math/index.md)
+
+    Cryptography studies the mathematical techniques used to protect information, verify identities, and establish trust in
+
+-   [**Math**](math/index.md)
+
+    Explore the topics and articles in the Math section.
+
+-   [**Movies**](movies/index.md)
+
+    Explore the topics and articles in the Movies section.
+
+-   [**Music**](music/index.md)
+
+    This section explores music from several angles: artists and recordings, listening culture, music technology, and the psychology and science of musical
+
+-   [**Robots**](robots/index.md)
+
+    Explore the topics and articles in the Robots section.
+
+-   [**Science**](science/index.md)
+
+    This section collects scientific topics and research questions. It aims to distinguish well-supported findings, active areas of investigation and more speculative
+
+-   [**Tools**](tools/index.md)
+
+    A catalogue of useful applications, developer utilities and open-source projects. Pages focus on what a tool does, how it works, where it is useful, and any important privacy, security or licensing
+
+</div>

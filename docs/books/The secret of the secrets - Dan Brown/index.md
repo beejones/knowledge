@@ -52,77 +52,302 @@ Use the navigation menu or the site's search to explore the individual topics. T
 
 ## Topics
 
-- [Acquired Savant Syndrome – documented](Acquired%20Savant%20Syndrome%20%E2%80%93%20documented.md)
-- [Anthropology of consciousness](Anthropology%20of%20consciousness.md)
-- [Artificial neurons](Artificial%20neurons.md)
-- [astral projection and the Egyptian pyramids](astral%20projection%20and%20the%20Egyptian%20pyramids.md)
-- [Astral projection is generally considered a type of out-of-body experience (OOBE)](Astral%20projection%20is%20generally%20considered%20a%20type%20of%20out-of-body%20experience%20%28OOBE%29.md)
-- [Bardo Body](Bardo%20Body.md)
-- [Biomatrica – Anhydrobiosis: preserving life and biological information without water](Biomatrica%20%E2%80%93%20Anhydrobiosis%3A%20preserving%20life%20and%20biological%20information%20without%20water.md)
-- [book phychic warrior david morehouse](book%20phychic%20warrior%20david%20morehouse.md)
-- [caduceus and hermes](caduceus%20and%20hermes.md)
-- [Caltech implant](Caltech%20implant.md)
-- [Center for Consciousness Science (CCS)](Center%20for%20Consciousness%20Science%20%28CCS%29.md)
-- [Cistercian monks of Sedlec](Cistercian%20monks%20of%20Sedlec.md)
-- [Clairvoyants](Clairvoyants.md)
-- [Codex Gigas - Devil's Bible](Codex%20Gigas%20-%20Devil%27s%20Bible.md)
-- [Cognitive dissonance](Cognitive%20dissonance.md)
-- [ECHELON](ECHELON.md)
-- [Egyptian Book of the Dead](Egyptian%20Book%20of%20the%20Dead.md)
-- [Eidetic memory](Eidetic%20memory.md)
-- [Emergency Preservation and Resuscitation (EPR)](Emergency%20Preservation%20and%20Resuscitation%20%28EPR%29.md)
-- [Enochian](Enochian.md)
-- [epileptic seizure and OOBE](epileptic%20seizure%20and%20OOBE.md)
-- [Folimanka Shelter](Folimanka%20Shelter.md)
-- [Gamma-aminobutyric acid (GABA)](Gamma-aminobutyric%20acid%20%28GABA%29.md)
-- [Ganzfeld experiment](Ganzfeld%20experiment.md)
-- [Global Consciousness Project (GCP)](Global%20Consciousness%20Project%20%28GCP%29.md)
-- [Hebbian learning](Hebbian%20learning.md)
-- [Holographic Brain Theory](Holographic%20Brain%20Theory.md)
-- [holographic universe](holographic%20universe.md)
-- [Immersive Computing](Immersive%20Computing.md)
-- [In-Q-Tel (IQT)](In-Q-Tel%20%28IQT%29.md)
-- [Katherine Solomon's previous appearance](Katherine%20Solomon%27s%20previous%20appearance.md)
-- [Koch snowflake](Koch%20snowflake.md)
-- [Library Genesis (LibGen)](Library%20Genesis%20%28LibGen%29.md)
-- [LLM neural network proving that the brain stored information](LLM%20neural%20network%20proving%20that%20the%20brain%20stored%20information.md)
-- [Lucid dreaming](Lucid%20dreaming.md)
-- [Markus Raetz](Markus%20Raetz.md)
-- [Maxwell's demon](Maxwell%27s%20demon.md)
-- [Menger sponge](Menger%20sponge.md)
-- [mind's eye](mind%27s%20eye.md)
-- [MKULTRA: The CIA's secret mind-control programme](MKULTRA%3A%20The%20CIA%27s%20secret%20mind-control%20programme.md)
-- [Multidisciplinary Association for Psychedelic Studies](Multidisciplinary%20Association%20for%20Psychedelic%20Studies.md)
-- [nanoelectric biofilament](nanoelectric%20biofilament.md)
-- [Near-infrared spectroscopy (NIRS)](Near-infrared%20spectroscopy%20%28NIRS%29.md)
-- [Neural plasticity](Neural%20plasticity.md)
-- [nonlinear mathematics](nonlinear%20mathematics.md)
-- [Nonlocal consciousness](Nonlocal%20consciousness.md)
-- [out-of-body experience (OOBE)](out-of-body%20experience%20%28OOBE%29.md)
-- [parapsychology](parapsychology.md)
-- [Petřín Tower](Pet%C5%99%C3%ADn%20Tower.md)
-- [Photoactivated Localization Microscopy (PALM)](Photoactivated%20Localization%20Microscopy%20%28PALM%29.md)
-- [prague](prague.md)
-- [Psilocybin project](Psilocybin%20project.md)
-- [Psychotronics](Psychotronics.md)
-- [Raymond Moody's Life After Life (1975)](Raymond%20Moody%27s%20Life%20After%20Life%20%281975%29.md)
-- [relation between consciousness and fractals](relation%20between%20consciousness%20and%20fractals.md)
-- [Remote viewing](Remote%20viewing.md)
-- [replication crisis](replication%20crisis.md)
-- [retrocausality](retrocausality.md)
-- [Scientists read dreams using brain scans](Scientists%20read%20dreams%20using%20brain%20scans.md)
-- [Stargate Project](Stargate%20Project.md)
-- [Sudden Savant Syndrome](Sudden%20Savant%20Syndrome.md)
-- [Superconducting Magnetic Energy Storage (SMES)](Superconducting%20Magnetic%20Energy%20Storage%20%28SMES%29.md)
-- [Terror Management Theory (TMT)](Terror%20Management%20Theory%20%28TMT%29.md)
-- [Tesla My brain is only a receiver](Tesla%20My%20brain%20is%20only%20a%20receiver.md)
-- [the brain wakes up, but the body remains asleep](the%20brain%20wakes%20up%2C%20but%20the%20body%20remains%20asleep.md)
-- [The Cask of Amontillado](The%20Cask%20of%20Amontillado.md)
-- [The Golem of Prague](The%20Golem%20of%20Prague.md)
-- [The Metamorphosis – Franz Kafka (1915)](The%20Metamorphosis%20%E2%80%93%20Franz%20Kafka%20%281915%29.md)
-- [Triadic Dimensional Vortical Paradigm (TDVP)](Triadic%20Dimensional%20Vortical%20Paradigm%20%28TDVP%29.md)
-- [Twin Paradox](Twin%20Paradox.md)
-- [Vagus Nerve Stimulation (VNS)](Vagus%20Nerve%20Stimulation%20%28VNS%29.md)
-- [Vel](Vel.md)
-- [where consciousness exists](where%20consciousness%20exists.md)
-- [why do we forget our dreams at the moment we wake up](why%20do%20we%20forget%20our%20dreams%20at%20the%20moment%20we%20wake%20up.md)
+<div class="grid cards" markdown>
+
+-   [**Acquired Savant Syndrome – Documented**](Acquired%20Savant%20Syndrome%20%E2%80%93%20documented.md)
+
+    Acquired Savant Syndrome — documented
+
+-   [**Anthropology Of Consciousness**](Anthropology%20of%20consciousness.md)
+
+    It is particularly interesting because the Western scientific view—that consciousness is primarily generated by the brain—is only one way humans have understood
+
+-   [**Artificial Neurons**](Artificial%20neurons.md)
+
+    They are particularly interesting because they could eventually connect conventional computers directly with the human nervous
+
+-   [**Astral Projection And The Egyptian Pyramids**](astral%20projection%20and%20the%20Egyptian%20pyramids.md)
+
+    The connection between astral projection and the Egyptian pyramids is fascinating because it brings together ancient Egyptian beliefs about the soul, the afterlife, sacred architecture and modern esoteric…
+
+-   [**Astral Projection Is Generally Considered A Type Of Out Of Body Experience (Oobe)**](Astral%20projection%20is%20generally%20considered%20a%20type%20of%20out-of-body%20experience%20%28OOBE%29.md)
+
+    The main difference is that OOBE describes an experience, whereas astral projection is an interpretation of what is supposedly
+
+-   [**Bardo Body**](Bardo%20Body.md)
+
+    The Bardo Body (sometimes called the subtle body or intermediate body) comes from Tibetan Buddhist teachings. It is particularly interesting in relation to our discussions about out-of-body experiences, astral…
+
+-   [**Biomatrica – Anhydrobiosis: Preserving Life And Biological Information Without Water**](Biomatrica%20%E2%80%93%20Anhydrobiosis%3A%20preserving%20life%20and%20biological%20information%20without%20water.md)
+
+    These three technologies are quite different, but they have something in common: they represent ways of manipulating matter and information at levels that are difficult to see with the naked
+
+-   [**Book Phychic Warrior David Morehouse**](book%20phychic%20warrior%20david%20morehouse.md)
+
+    Morehouse describes how, in 1987, he was struck in the helmet by a machine-gun bullet during a military exercise in Jordan. Following the incident, he reportedly began experiencing unusual visions and out-of-body…
+
+-   [**Caduceus And Hermes**](caduceus%20and%20hermes.md)
+
+    The caduceus is the staff traditionally carried by Hermes, the messenger of the Greek gods. It is one of the most recognisable symbols from Greek mythology and has accumulated several layers of symbolic meaning…
+
+-   [**Caltech Implant**](Caltech%20implant.md)
+
+    You may be referring to the brain implant developed by Professor Richard Andersen's laboratory at Caltech, which was used in experiments with a paralysed patient named Erik
+
+-   [**Center For Consciousness Science (Ccs)**](Center%20for%20Consciousness%20Science%20%28CCS%29.md)
+
+    The Center for Consciousness Science (CCS) is a research centre at the University of Michigan. Its purpose is to understand how consciousness arises from brain activity, how it changes in different states, and how that…
+
+-   [**Cistercian Monks Of Sedlec**](Cistercian%20monks%20of%20Sedlec.md)
+
+    The Cistercian monks of Sedlec are closely connected to one of Europe's most extraordinary and macabre religious sites: the Sedlec Ossuary, often called the Church of Bones. It is in Kutná Hora, approximately 70 km east…
+
+-   [**Clairvoyants**](Clairvoyants.md)
+
+    The word comes from French: - Clair = clear - Voyant =
+
+-   [**Codex Gigas Devil'S Bible**](Codex%20Gigas%20-%20Devil%27s%20Bible.md)
+
+    The Devil's Bible, officially known as the Codex Gigas, is a real medieval manuscript dating from the early 13th century. It is one of the largest and most mysterious surviving medieval
+
+-   [**Cognitive Dissonance**](Cognitive%20dissonance.md)
+
+    Your brain wants consistency. When something contradicts what you believe or how you see yourself, it creates psychological tension. To reduce that tension, you may change your behaviour, adjust your beliefs or find…
+
+-   [**Echelon**](ECHELON.md)
+
+    It is particularly interesting because it represents one of the earliest known attempts to automate large-scale interception and analysis of worldwide
+
+-   [**Egyptian Book Of The Dead**](Egyptian%20Book%20of%20the%20Dead.md)
+
+    The Egyptian Book of the Dead is one of the most fascinating religious texts in human history. It is an ancient collection of spells, prayers, instructions and rituals intended to help the deceased navigate the…
+
+-   [**Eidetic Memory**](Eidetic%20memory.md)
+
+    It is often called photographic memory, although the two terms are not scientifically
+
+-   [**Emergency Preservation And Resuscitation (Epr)**](Emergency%20Preservation%20and%20Resuscitation%20%28EPR%29.md)
+
+    It is particularly interesting because it connects three areas: - The nervous system and brain. - The body's stress and relaxation responses. - Brain plasticity, learning and emotional
+
+-   [**Enochian**](Enochian.md)
+
+    It is particularly interesting in the context of The Secret of Secrets, because it combines ancient religious traditions, secret knowledge, mathematics, symbolism and attempts to communicate with other forms of…
+
+-   [**Epileptic Seizure And Oobe**](epileptic%20seizure%20and%20OOBE.md)
+
+    Yes. Certain epileptic seizures can produce experiences remarkably similar to an out-of-body experience (OOBE). This is particularly interesting because it gives neuroscientists a way to investigate how the brain…
+
+-   [**Folimanka Shelter**](Folimanka%20Shelter.md)
+
+    The Folimanka Shelter (Kryt Folimanka) is a genuine Cold War underground bunker in Prague. And yes, it has a history of secrecy, restricted areas and emergency infrastructure that makes it particularly interesting in…
+
+-   [**Gamma Aminobutyric Acid (Gaba)**](Gamma-aminobutyric%20acid%20%28GABA%29.md)
+
+    Think of your brain as an electrical network: - Glutamate acts like an accelerator: it stimulates nerve cells. - GABA acts like a brake: it reduces nerve-cell
+
+-   [**Ganzfeld Experiment**](Ganzfeld%20experiment.md)
+
+    The Ganzfeld experiment is one of the best-known scientific experiments investigating telepathy and extrasensory perception
+
+-   [**Global Consciousness Project (Gcp)**](Global%20Consciousness%20Project%20%28GCP%29.md)
+
+    The Global Consciousness Project (GCP) is one of the more intriguing and controversial attempts to investigate whether human consciousness might be interconnected on a global scale — and whether collective human…
+
+-   [**Hebbian Learning**](Hebbian%20learning.md)
+
+    It is often summarised by the famous
+
+-   [**Holographic Brain Theory**](Holographic%20Brain%20Theory.md)
+
+    What you're describing is an intriguing hypothesis: the brain might not store all our memories and images locally, but might access a much larger, distributed information system — rather like a computer accessing data…
+
+-   [**Holographic Universe**](holographic%20universe.md)
+
+    The book combines ideas from physics, neuroscience, psychology and
+
+-   [**Immersive Computing**](Immersive%20Computing.md)
+
+    Instead of interacting with a computer through a keyboard, mouse and monitor, you interact with digital environments using your vision, hearing, movements, gestures and sometimes
+
+-   [**In Q Tel (Iqt)**](In-Q-Tel%20%28IQT%29.md)
+
+    In simple terms, it is a venture capital organisation established by the CIA to ensure that American intelligence agencies have early access to emerging technologies developed by private
+
+-   [**Katherine Solomon'S Previous Appearance**](Katherine%20Solomon%27s%20previous%20appearance.md)
+
+    Yes! Katherine Solomon has appeared in another Dan Brown novel. In fact, she's a returning character from one of the earlier Robert Langdon
+
+-   [**Koch Snowflake**](Koch%20snowflake.md)
+
+    The Koch snowflake is one of the most famous examples of a fractal: a mathematical shape with an infinitely repeating
+
+-   [**Library Genesis (Libgen)**](Library%20Genesis%20%28LibGen%29.md)
+
+    It is particularly popular among students, researchers and people looking for books that are expensive or difficult to
+
+-   [**Llm Neural Network Proving That The Brain Stored Information**](LLM%20neural%20network%20proving%20that%20the%20brain%20stored%20information.md)
+
+    Large Language Models (LLMs) demonstrate something remarkable: a neural network can absorb enormous amounts of information, encode it in its internal connections and subsequently retrieve and combine that information…
+
+-   [**Lucid Dreaming**](Lucid%20dreaming.md)
+
+    Awaiting content.
+
+-   [**Markus Raetz**](Markus%20Raetz.md)
+
+    Here are some of the fascinating optical illusions by Swiss artist Markus Raetz. His work plays with perspective: what you see changes as you move around the
+
+-   [**Maxwell'S Demon**](Maxwell%27s%20demon.md)
+
+    It was proposed in 1867 by Scottish physicist James Clerk
+
+-   [**Menger Sponge**](Menger%20sponge.md)
+
+    The Menger sponge is a fascinating three-dimensional fractal. You can think of it as the three-dimensional equivalent of the Koch
+
+-   [**Mind'S Eye**](mind%27s%20eye.md)
+
+    The mind's eye is the ability to create or experience images in your mind without actually seeing them with your physical
+
+-   [**Mkultra: The Cia'S Secret Mind Control Programme**](MKULTRA%3A%20The%20CIA%27s%20secret%20mind-control%20programme.md)
+
+    MKULTRA: The CIA's secret mind-control
+
+-   [**Multidisciplinary Association For Psychedelic Studies**](Multidisciplinary%20Association%20for%20Psychedelic%20Studies.md)
+
+    The Multidisciplinary Association for Psychedelic Studies (MAPS) is a nonprofit research and educational organisation founded in 1986 by Rick Doblin. It is one of the most influential organisations behind the modern…
+
+-   [**Nanoelectric Biofilament**](nanoelectric%20biofilament.md)
+
+    A nanoelectric biofilament is a hypothetical microscopic fibre that combines biological and electronic properties. The term appears in Dan Brown's The Secret of Secrets, where it is described as a possible building…
+
+-   [**Near Infrared Spectroscopy (Nirs)**](Near-infrared%20spectroscopy%20%28NIRS%29.md)
+
+    In neuroscience, it is particularly interesting because it allows researchers to monitor changes in blood oxygenation in the brain without putting anything inside the
+
+-   [**Neural Plasticity**](Neural%20plasticity.md)
+
+    In simple terms: your brain is not a fixed piece of hardware. It continuously adapts to what you experience, learn, practise and
+
+-   [**Nonlinear Mathematics**](nonlinear%20mathematics.md)
+
+    It is particularly important when studying complex systems such as the human brain, consciousness, ecosystems, weather, financial markets and even the evolution of
+
+-   [**Nonlocal Consciousness**](Nonlocal%20consciousness.md)
+
+    It is a fascinating concept because it challenges one of the fundamental assumptions of modern neuroscience: that consciousness emerges from processes occurring inside the
+
+-   [**Out Of Body Experience (Oobe)**](out-of-body%20experience%20%28OOBE%29.md)
+
+    I can understand why. Given your interest in nonlocal consciousness, lucid dreaming and the brain-as-receiver hypothesis, an out-of-body experience (OOBE) would be a fascinating thing to experience
+
+-   [**Parapsychology**](parapsychology.md)
+
+    This is an interesting passage because Dan Brown is touching on a real scientific controversy: parapsychology, the study of phenomena such as telepathy, clairvoyance and
+
+-   [**Petřín Tower**](Pet%C5%99%C3%ADn%20Tower.md)
+
+    The Petřín Tower (Petřínská rozhledna) was originally built as an observation tower, inspired by the Eiffel Tower in
+
+-   [**Photoactivated Localization Microscopy (Palm)**](Photoactivated%20Localization%20Microscopy%20%28PALM%29.md)
+
+    It is particularly useful for studying individual proteins, molecules and the organisation of cellular
+
+-   [**Prague**](prague.md)
+
+    Prague is known by this nickname because its historic skyline is filled with hundreds of church towers, cathedral spires, castle turrets and medieval
+
+-   [**Psilocybin Project**](Psilocybin%20project.md)
+
+    There are two projects that are often confused when discussing the history of
+
+-   [**Psychotronics**](Psychotronics.md)
+
+    It is particularly relevant to our discussions about Nikola Tesla, nonlocal consciousness, telepathy and the brain as a
+
+-   [**Raymond Moody'S Life After Life (1975)**](Raymond%20Moody%27s%20Life%20After%20Life%20%281975%29.md)
+
+    His central conclusion is
+
+-   [**Relation Between Consciousness And Fractals**](relation%20between%20consciousness%20and%20fractals.md)
+
+    The relationship between consciousness and fractals is a fascinating area where mathematics, neuroscience and theories of complexity
+
+-   [**Remote Viewing**](Remote%20viewing.md)
+
+    There is an interesting distinction between
+
+-   [**Replication Crisis**](replication%20crisis.md)
+
+    The replication crisis is one of the most important developments in modern science. It refers to the discovery that a surprisingly large number of published scientific findings cannot be reliably reproduced when…
+
+-   [**Retrocausality**](retrocausality.md)
+
+    Ordinary causality works in one
+
+-   [**Scientists Read Dreams Using Brain Scans**](Scientists%20read%20dreams%20using%20brain%20scans.md)
+
+    The BBC article, published on 4 April 2013, is about a fascinating experiment by Japanese neuroscientists who developed a technique to identify some of the visual content of people's dreams by analysing their brain…
+
+-   [**Stargate Project**](Stargate%20Project.md)
+
+    The Stargate Project was a real, classified American military and intelligence programme that investigated whether people could use psychic abilities to gather information about distant locations, secret installations…
+
+-   [**Sudden Savant Syndrome**](Sudden%20Savant%20Syndrome.md)
+
+    Imagine someone who has never been particularly interested in mathematics suddenly being able to perform extremely complicated calculations mentally, or someone with no artistic background suddenly producing remarkably…
+
+-   [**Superconducting Magnetic Energy Storage (Smes)**](Superconducting%20Magnetic%20Energy%20Storage%20%28SMES%29.md)
+
+    What makes it remarkable is that it can release enormous amounts of electrical power almost instantaneously, with very little energy lost in the superconducting
+
+-   [**Terror Management Theory (Tmt)**](Terror%20Management%20Theory%20%28TMT%29.md)
+
+    This connects directly to our discussions about consciousness, religion, the afterlife, nonlocal consciousness and the human desire to believe that existence continues beyond physical
+
+-   [**Tesla My Brain Is Only A Receiver**](Tesla%20My%20brain%20is%20only%20a%20receiver.md)
+
+    Nikola Tesla's famous statement that "My brain is only a receiver" expresses a fascinating idea: he believed that the human brain might not actually generate thoughts, but instead receive them from a source beyond the…
+
+-   [**The Brain Wakes Up, But The Body Remains Asleep**](the%20brain%20wakes%20up%2C%20but%20the%20body%20remains%20asleep.md)
+
+    What you describe is particularly interesting because it sounds like it may be more than ordinary lucid dreaming. There is a recognised sleep phenomenon that comes quite close to your description: sleep paralysis…
+
+-   [**The Cask Of Amontillado**](The%20Cask%20of%20Amontillado.md)
+
+    It is particularly interesting because Poe never tells us exactly what the victim did to deserve his
+
+-   [**The Golem Of Prague**](The%20Golem%20of%20Prague.md)
+
+    The most famous Golem legend comes from Prague, which makes it particularly relevant to Dan Brown's The Secret of
+
+-   [**The Metamorphosis – Franz Kafka (1915)**](The%20Metamorphosis%20%E2%80%93%20Franz%20Kafka%20%281915%29.md)
+
+    The Metamorphosis – Franz Kafka
+
+-   [**Triadic Dimensional Vortical Paradigm (Tdvp)**](Triadic%20Dimensional%20Vortical%20Paradigm%20%28TDVP%29.md)
+
+    The Triadic Dimensional Vortical Paradigm (TDVP) is a speculative theory of reality developed by Vernon Neppe and Edward Close, beginning around
+
+-   [**Twin Paradox**](Twin%20Paradox.md)
+
+    The Twin Paradox is one of the most fascinating thought experiments in physics. It demonstrates that time is not absolute: two people can experience different amounts of elapsed time, even though they started together…
+
+-   [**Vagus Nerve Stimulation (Vns)**](Vagus%20Nerve%20Stimulation%20%28VNS%29.md)
+
+    It is particularly interesting because it connects three areas: - The nervous system and brain. - The body's stress and relaxation responses. - Brain plasticity, learning and emotional
+
+-   [**Vel**](Vel.md)
+
+    A Vel is a sacred spear associated with Lord Murugan (also known as Kartikeya or Skanda) in Hindu
+
+-   [**Where Consciousness Exists**](where%20consciousness%20exists.md)
+
+    There are several theories about where consciousness exists, where it is stored, and how an individual mind connects to a potentially larger
+
+-   [**Why Do We Forget Our Dreams At The Moment We Wake Up**](why%20do%20we%20forget%20our%20dreams%20at%20the%20moment%20we%20wake%20up.md)
+
+    This is one of the most fascinating aspects of dreaming. You can experience an incredibly vivid dream, involving people, places, conversations and emotions, and yet within seconds of waking up, much of it can disappear…
+
+</div>

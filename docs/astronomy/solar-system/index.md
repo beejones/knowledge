@@ -16,4 +16,10 @@ The Solar System includes the Sun, eight planets, dwarf planets, moons, comets, 
 
 ## Topics
 
-- [The Oort Cloud](oort-cloud/index.md)
+<div class="grid cards" markdown>
+
+-   [**The Oort Cloud**](oort-cloud/index.md)
+
+    The Oort Cloud is a hypothesised, roughly spherical reservoir of icy bodies surrounding the Solar System at enormous distances from the Sun. It is thought to be the source of many long-period comets. Unlike the planets…
+
+</div>
