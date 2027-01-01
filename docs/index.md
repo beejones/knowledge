@@ -41,7 +41,7 @@ Browse by subject, or use search to find a specific idea.
 
     Stars, planets, the universe, and the possibility of life beyond Earth.
 
-    [Explore astronomy](Astronomy/index.md)
+    [Explore astronomy](astronomy/index.md)
 
 -   <span class="topic-icon" aria-hidden="true">✳</span>
 
@@ -117,11 +117,11 @@ This library is always evolving. Follow a subject that interests you, or search 
 
     This section collects open-source assistants and agent platforms that go beyond a single chat interface. They can connect to models, tools, messaging channels, desktop environments and persistent memory to help
 
--   [**Astronomy**](Astronomy/index.md)
+-   [**Astronomy**](astronomy/index.md)
 
     Astronomy explores objects and phenomena beyond Earth, including stars, planets, galaxies, and the possibility of life
 
--   [**Astronomy**](Astronomy/index.md)
+-   [**Astronomy**](astronomy/index.md)
 
     Astronomy explores the Solar System, stars, galaxies, and the wider
 
@@ -141,7 +141,7 @@ This library is always evolving. Follow a subject that interests you, or search 
 
     The Law of Accelerating Returns (LOAR) is a theory developed and popularised by futurist and inventor
 
--   [**Electronics**](Electronics/index.md)
+-   [**Electronics**](electronics/index.md)
 
     This section covers electronic components and systems, from semiconductor devices and circuits to optical and photonic
 

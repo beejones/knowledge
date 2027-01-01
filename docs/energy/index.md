@@ -12,7 +12,7 @@ tags:
 
 <div class="grid cards" markdown>
 
--   [**Zero-point energy**](../Energy/zero-point-energy/index.md)
+-   [**Zero-point energy**](zero-point-energy/index.md)
 
     Quantum vacuum fluctuations, ground-state energy and measurable vacuum effects.
 
