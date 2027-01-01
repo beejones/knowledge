@@ -12,12 +12,16 @@ tags:
 
 <div class="grid cards" markdown>
 
+-   [**Zero-point energy**](../Energy/zero-point-energy/index.md)
+
+    Quantum vacuum fluctuations, ground-state energy and measurable vacuum effects.
+
 -   [**Battery**](battery/index.md)
 
-    ⚡ Short answer A graphene supercapacitor is a high‑power energy storage device that uses graphene’s enormous surface area and conductivity to store electric charge extremely fast, deliver huge bursts of power,
+    Battery technologies and energy-storage research, including graphene supercapacitors and phase-change batteries.
 
 -   [**Home Battery**](home-battery/index.md)
 
-    E-Cat by Andrea Rossi – Video Summary and
+    Residential energy storage, backup power systems and modular LiFePO4 solutions.
 
 </div>
