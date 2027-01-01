@@ -101,51 +101,19 @@
          <lastmod>2027-01-01</lastmod>
     </url>
     <url>
-         <loc>https://beejones.github.io/knowledge/Astronomy/</loc>
-         <lastmod>2027-01-01</lastmod>
-    </url>
-    <url>
-         <loc>https://beejones.github.io/knowledge/Astronomy/concepts/</loc>
-         <lastmod>2027-01-01</lastmod>
-    </url>
-    <url>
-         <loc>https://beejones.github.io/knowledge/Astronomy/concepts/drake-equation/</loc>
-         <lastmod>2027-01-01</lastmod>
-    </url>
-    <url>
-         <loc>https://beejones.github.io/knowledge/Astronomy/concepts/fermi-paradox/</loc>
-         <lastmod>2027-01-01</lastmod>
-    </url>
-    <url>
-         <loc>https://beejones.github.io/knowledge/Electronics/</loc>
-         <lastmod>2027-01-01</lastmod>
-    </url>
-    <url>
-         <loc>https://beejones.github.io/knowledge/Electronics/photonics/</loc>
-         <lastmod>2027-01-01</lastmod>
-    </url>
-    <url>
-         <loc>https://beejones.github.io/knowledge/Energy/</loc>
-         <lastmod>2027-01-01</lastmod>
-    </url>
-    <url>
-         <loc>https://beejones.github.io/knowledge/Energy/zero-point-energy/</loc>
-         <lastmod>2027-01-01</lastmod>
-    </url>
-    <url>
-         <loc>https://beejones.github.io/knowledge/Math/</loc>
-         <lastmod>2027-01-01</lastmod>
-    </url>
-    <url>
-         <loc>https://beejones.github.io/knowledge/Math/cryptography/</loc>
-         <lastmod>2027-01-01</lastmod>
-    </url>
-    <url>
-         <loc>https://beejones.github.io/knowledge/Math/cryptography/post-quantum-cryptography/</loc>
-         <lastmod>2027-01-01</lastmod>
-    </url>
-    <url>
          <loc>https://beejones.github.io/knowledge/astronomy/</loc>
+         <lastmod>2027-01-01</lastmod>
+    </url>
+    <url>
+         <loc>https://beejones.github.io/knowledge/astronomy/concepts/</loc>
+         <lastmod>2027-01-01</lastmod>
+    </url>
+    <url>
+         <loc>https://beejones.github.io/knowledge/astronomy/concepts/drake-equation/</loc>
+         <lastmod>2027-01-01</lastmod>
+    </url>
+    <url>
+         <loc>https://beejones.github.io/knowledge/astronomy/concepts/fermi-paradox/</loc>
          <lastmod>2027-01-01</lastmod>
     </url>
     <url>
@@ -557,6 +525,14 @@
          <lastmod>2027-01-01</lastmod>
     </url>
     <url>
+         <loc>https://beejones.github.io/knowledge/electronics/</loc>
+         <lastmod>2027-01-01</lastmod>
+    </url>
+    <url>
+         <loc>https://beejones.github.io/knowledge/electronics/photonics/</loc>
+         <lastmod>2027-01-01</lastmod>
+    </url>
+    <url>
          <loc>https://beejones.github.io/knowledge/energy/</loc>
          <lastmod>2027-01-01</lastmod>
     </url>
@@ -582,6 +558,10 @@
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/energy/home-battery/modular-48V-LiFePO4-home-backup-system/</loc>
+         <lastmod>2027-01-01</lastmod>
+    </url>
+    <url>
+         <loc>https://beejones.github.io/knowledge/energy/zero-point-energy/</loc>
          <lastmod>2027-01-01</lastmod>
     </url>
     <url>
@@ -642,6 +622,14 @@
     </url>
     <url>
          <loc>https://beejones.github.io/knowledge/math/Riemann%20Hypothesis/</loc>
+         <lastmod>2027-01-01</lastmod>
+    </url>
+    <url>
+         <loc>https://beejones.github.io/knowledge/math/cryptography/</loc>
+         <lastmod>2027-01-01</lastmod>
+    </url>
+    <url>
+         <loc>https://beejones.github.io/knowledge/math/cryptography/post-quantum-cryptography/</loc>
          <lastmod>2027-01-01</lastmod>
     </url>
     <url>
