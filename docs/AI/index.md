@@ -24,6 +24,10 @@ tags:
 
     This section explores the engineering ideas behind AI-powered software: how models are integrated into applications, how agents use tools, and how the surrounding runtime makes systems useful, reliable and
 
+-   [**AI tools**](tools/index.md)
+
+    Practical tools for making AI-assisted development more efficient, including token compression, coding-agent integrations and developer utilities.
+
 -   [**AI security**](security/index.md)
 
     This section covers threats to AI models and systems that use them, including model supply-chain compromise, hidden backdoors, unsafe tool access and practical defensive
