@@ -14,5 +14,4 @@ This section covers practical and research techniques that change how AI models 
 
 ## Topics
 
-- [Abliteration](abliteration/index.md) — reducing refusal behaviour by editing refusal-related representations or model weights.
-- [FlashAlign](abliteration/flashalign.md) — a runtime alignment intervention associated with refusal-direction projection.
+- [Abliteration: editing refusal behaviour in language models](abliteration/index.md)

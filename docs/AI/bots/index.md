@@ -32,3 +32,9 @@ These are active projects, so supported operating systems, model providers, inte
 ## Important security principle
 
 An agent is only as safe as the tools and permissions it can use. Treat messages, documents and web pages as untrusted input; give agents the least privilege needed; isolate shell and browser execution where possible; protect API keys; and require approval for consequential actions. A local or open-source agent can still send prompts to external model providers or messaging services when configured to do so.
+
+## Topics
+
+- [Hermes Agent by Nous Research](hermes/index.md)
+- [OpenClaw: a personal AI assistant across your devices](openclaw/index.md)
+- [OpenMausBot: a team of AI bots with computer use](openmausbot/index.md)

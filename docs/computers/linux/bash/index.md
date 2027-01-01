@@ -7,3 +7,7 @@ tags:
 ---
 
 # Bash Knowledge Base
+
+## Topics
+
+- [kill-many-processes](kill-many-processes.md)

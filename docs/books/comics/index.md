@@ -17,3 +17,7 @@ This section explores comic-book stories and worlds, their characters, settings,
 - [Gotham City: is Batman's city really in New Jersey?](gotham-city/index.md) — the geography of Gotham, its New York inspiration, and why DC's answer depends on continuity.
 
 More comic-book topics can be added here as the collection grows.
+
+## Topics
+
+- [Gotham City: is Batman's city really in New Jersey?](gotham-city/index.md)

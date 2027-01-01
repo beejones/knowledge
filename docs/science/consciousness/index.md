@@ -37,3 +37,9 @@ The section therefore separates **the experience**, **the explanation**, and **t
 - Prefer peer-reviewed research, preregistered protocols and independent replication.
 - Treat extraordinary claims symmetrically: neither dismiss them automatically nor accept them because an anecdote is compelling.
 - Update conclusions when better evidence becomes available.
+
+## Topics
+
+- [external-consciousness](external-consciousness.md)
+- [science-of-external-consciousness](science-of-external-consciousness.md)
+- [secret-of-secrets-reading-map](secret-of-secrets-reading-map.md)

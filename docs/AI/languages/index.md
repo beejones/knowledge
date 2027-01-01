@@ -15,3 +15,7 @@ This section explores programming languages and development environments that ar
 ## Languages
 
 - [Blood](blood/index.md) — a general-purpose systems language from Anomaly, the team behind OpenCode, with fast incremental checks, explicit effects and built-in verification tools.
+
+## Topics
+
+- [Blood: a programming language for AI-era development](blood/index.md)

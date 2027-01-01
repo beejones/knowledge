@@ -17,6 +17,8 @@ of life beyond Earth.
 | --- | --- |
 | [The Fermi paradox](fermi-paradox.md) | Why, given the scale and age of the universe, have we not found convincing evidence of extraterrestrial civilisations? |
 
+- [drake-equation](drake-equation.md)
+- [fermi-paradox](fermi-paradox.md)
 ## Related subjects
 
 - **Astrobiology** — the study of the origin, evolution, distribution, and future of life in the universe.

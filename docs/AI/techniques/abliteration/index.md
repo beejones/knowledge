@@ -116,3 +116,7 @@ Those questions require separate measurements.
 - Microsoft Research (14 December 2026), [*Small model edits can remove AI refusal behavior, but a training-based defense persists*](https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/) — recent experiments on targeted weight editing and a separate safety defence.
 
 [Back to the AI Knowledge Base](../../index.md)
+
+## Topics
+
+- [flashalign](flashalign.md)

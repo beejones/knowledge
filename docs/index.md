@@ -108,3 +108,25 @@ Browse by subject, or use search to find a specific idea.
 This library is always evolving. Follow a subject that interests you, or search across the collection to uncover something new.
 
 </div>
+
+## Topics
+
+- [AI](AI/index.md)
+- [Astronomy](Astronomy/index.md)
+- [Astronomy](astronomy/index.md)
+- [Books](books/index.md)
+- [Business](business/index.md)
+- [Computers](computers/index.md)
+- [Economics](economics/index.md)
+- [Electronics](Electronics/index.md)
+- [Energy](Energy/index.md)
+- [Energy](energy/index.md)
+- [Governance](governance/index.md)
+- [Health](health/index.md)
+- [Math](Math/index.md)
+- [Math](math/index.md)
+- [Movies](movies/index.md)
+- [Music](music/index.md)
+- [Robots](robots/index.md)
+- [Science](science/index.md)
+- [Tools](tools/index.md)

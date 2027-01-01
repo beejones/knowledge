@@ -14,4 +14,4 @@ This section introduces Git and related tools and concepts, including ways to ma
 
 ## Topics
 
-- [Git Large File Storage (Git LFS)](git-lfs/index.md) — store large binary assets outside the ordinary Git object history while keeping pointer files in the repository.
+- [Git Large File Storage (Git LFS)](git-lfs/index.md)

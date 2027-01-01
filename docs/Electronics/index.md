@@ -15,5 +15,6 @@ This section covers electronic components and systems, from semiconductor device
 ## Topics
 
 <!-- AUTO-GENERATED SECTION LINKS START -->
-- [Photonics](photonics/index.md)
 <!-- AUTO-GENERATED SECTION LINKS END -->
+
+- [Photonics](photonics/index.md)

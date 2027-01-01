@@ -14,3 +14,7 @@ This section covers video-editing applications, workflows and automation. It inc
 ## Projects
 
 - [Concat](concat/index.md) — a local-first, open-source, cross-platform video editor and an independent alternative to CapCut, with local AI features and MCP/JSON-RPC automation.
+
+## Topics
+
+- [Concat: an open-source alternative to CapCut](concat/index.md)

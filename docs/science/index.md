@@ -12,4 +12,4 @@ This section collects scientific topics and research questions. It aims to disti
 
 ## Topics
 
-- [Consciousness](consciousness/index.md) — the brain–mind relationship, altered states, nonlocal claims and how to assess the evidence.
+- [Consciousness: brain, mind and the wider world](consciousness/index.md)

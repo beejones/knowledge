@@ -16,6 +16,7 @@ work, why they are designed that way, and how the concepts fit together.
 | --- | --- |
 | [Tool calling](tool-calling.md) | How an AI model requests external capabilities, how the host application executes them, and how results are returned to the model. Includes the orchestration lifecycle, examples, MCP, and security considerations. |
 
+- [tool-calling](tool-calling.md)
 ## Reading guide
 
 Start with the topic most relevant to your question. These pages are intended

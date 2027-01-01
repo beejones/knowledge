@@ -26,3 +26,7 @@ The goal is to move from **observation to evidence to a tested reconstruction**.
 - Keep the original program and the investigation evidence so that conclusions can be checked.
 - Distinguish observed facts from an agent's interpretation and from unresolved hypotheses.
 - Respect software licences, access controls, privacy and third-party tool terms.
+
+## Topics
+
+- [REA: Reverse Engineer Anything](rea/index.md)

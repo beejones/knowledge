@@ -14,4 +14,4 @@ This section explores the mathematical and computational foundations of artifici
 
 ## Topics
 
-- [AIXI: universal artificial intelligence](aixi/index.md) — a theoretical agent based on universal prediction and sequential decision theory.
+- [AIXI: a mathematical model of universal intelligence](aixi/index.md)

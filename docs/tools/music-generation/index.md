@@ -24,3 +24,7 @@ This section covers software that creates or assists with music using machine-le
 - **Deployment:** cloud service versus local inference, supported operating systems, GPU requirements and disk use.
 - **Rights and licensing:** distinguish the application source-code licence, model-weight licence, third-party components and rights in generated outputs.
 - **Reproducibility:** seeds, saved generation plans, model versions and documented evaluation methods.
+
+## Topics
+
+- [ACE Music v1 Flash: local AI music generation](ace-music-v1-flash/index.md)

@@ -7,3 +7,7 @@ tags:
 ---
 
 # VPN Knowledge Base
+
+## Topics
+
+- [tailscale](tailscale.md)

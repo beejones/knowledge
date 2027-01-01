@@ -14,5 +14,5 @@ This section explores how statistical models help us reason about uncertainty, i
 
 ## Topics
 
-- [Bayesian optimization with TPE](bayesian-tpe/index.md) — Tree-structured Parzen Estimators for hyperparameter optimization and conditional search spaces.
-- [Sobol sequences and quasi-Monte Carlo](sobol/index.md) — low-discrepancy sampling for space-filling designs, optimization and sensitivity analysis.
+- [Bayesian optimization with the Tree-structured Parzen Estimator (TPE)](bayesian-tpe/index.md)
+- [Sobol sequences: quasi-Monte Carlo sampling and optimization](sobol/index.md)

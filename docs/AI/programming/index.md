@@ -14,8 +14,7 @@ This section explores the engineering ideas behind AI-powered software: how mode
 
 ## Topics
 
-- [AI model and agent harnesses](model-harness/index.md) — the runtime, control loop, tools, context, memory, permissions and evaluation infrastructure that turns a model into a working agent.
-
+- [AI model harnesses: the software around the model](model-harness/index.md)
 ## A useful distinction
 
 A model generates predictions or responses. A complete AI application also needs software to provide context, connect capabilities, execute actions, manage state and verify results. Those surrounding systems are the subject of this section.
