@@ -111,82 +111,72 @@ This library is always evolving. Follow a subject that interests you, or search 
 
 ## Topics
 
+Explore every subject in the library. Each topic has its own index with a short introduction and links to its articles.
+
 <div class="grid cards" markdown>
 
 -   [**AI**](AI/index.md)
 
-    This section collects open-source assistants and agent platforms that go beyond a single chat interface. They can connect to models, tools, messaging channels, desktop environments and persistent memory to help
+    Artificial intelligence, machine learning, AI agents, model techniques, research and security.
 
 -   [**Astronomy**](astronomy/index.md)
 
-    Astronomy explores objects and phenomena beyond Earth, including stars, planets, galaxies, and the possibility of life
-
--   [**Astronomy**](astronomy/index.md)
-
-    Astronomy explores the Solar System, stars, galaxies, and the wider
+    The Solar System, stars, galaxies and the wider universe.
 
 -   [**Books**](books/index.md)
 
-    This section explores comic-book stories and worlds, their characters, settings, history and connections to the
+    Reading notes, literature, comics and ideas explored through books.
 
 -   [**Business**](business/index.md)
 
-    Here is a detailed, chapter-by-chapter breakdown of the video featuring Daniel Priestley and Chris Koerner on The Diary Of A
+    Entrepreneurship, business strategy and ideas for building and running companies.
 
 -   [**Computers**](computers/index.md)
 
-    Explore the topics and articles in the Linux
+    Computing, software, Linux, version control and practical technology guides.
 
 -   [**Economics**](economics/index.md)
 
-    The Law of Accelerating Returns (LOAR) is a theory developed and popularised by futurist and inventor
+    Economic ideas, technological change, innovation and the forces shaping markets.
 
 -   [**Electronics**](electronics/index.md)
 
-    This section covers electronic components and systems, from semiconductor devices and circuits to optical and photonic
+    Electronic components, circuits, semiconductor systems and photonics.
 
 -   [**Energy**](energy/index.md)
 
-    The phrase is sometimes used in popular culture to suggest an inexhaustible source of energy. That is not what established physics says. Quantum vacuum effects are real and measurable, but there is no
-
--   [**Energy**](energy/index.md)
-
-    ⚡ Short answer A graphene supercapacitor is a high‑power energy storage device that uses graphene’s enormous surface area and conductivity to store electric charge extremely fast, deliver huge bursts of
+    Energy technologies, batteries, storage systems and questions about energy production.
 
 -   [**Governance**](governance/index.md)
 
-    E6: Six Major EU Economies Cooperating on
+    Public policy, political systems, institutional design and new models of governance.
 
 -   [**Health**](health/index.md)
 
-    Het interessante is dat wetenschappers erin geslaagd zijn om geneesmiddelen te ontwikkelen die het afwijkende KRAS-eiwit rechtstreeks blokkeren. Dat was jarenlang een van de moeilijkste uitdagingen
+    Health research, medicines, peptides and topics in human biology.
 
 -   [**Math**](math/index.md)
 
-    Cryptography studies the mathematical techniques used to protect information, verify identities, and establish trust in
-
--   [**Math**](math/index.md)
-
-    Explore the topics and articles in the Math section.
+    Mathematical ideas, cryptography, statistics and optimization.
 
 -   [**Movies**](movies/index.md)
 
-    Explore the topics and articles in the Movies section.
+    Film notes, science fiction, stories and the ideas explored through cinema.
 
 -   [**Music**](music/index.md)
 
-    This section explores music from several angles: artists and recordings, listening culture, music technology, and the psychology and science of musical
+    Artists, recordings, music technology, listening culture and music research.
 
 -   [**Robots**](robots/index.md)
 
-    Explore the topics and articles in the Robots section.
+    Robotics, mechanical systems, gears and automation.
 
 -   [**Science**](science/index.md)
 
-    This section collects scientific topics and research questions. It aims to distinguish well-supported findings, active areas of investigation and more speculative
+    Scientific concepts, research methods and open questions across disciplines.
 
 -   [**Tools**](tools/index.md)
 
-    A catalogue of useful applications, developer utilities and open-source projects. Pages focus on what a tool does, how it works, where it is useful, and any important privacy, security or licensing
+    Useful applications, developer utilities and open-source software.
 
 </div>
