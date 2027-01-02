@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="480" viewBox="0 0 1100 480" role="img" aria-labelledby="title desc">
+<title id="title">Docker Engine and container runtime architecture</title>
+<desc id="desc">The Docker CLI sends API requests to dockerd. Docker daemon manages Docker objects and delegates container lifecycle work to containerd. containerd invokes an OCI runtime, which starts the isolated process using the host kernel.</desc>
+<defs><style>.h{font:700 22px Arial,sans-serif;fill:#17304a}.p{font:17px Arial,sans-serif;fill:#334c64}.s{font:15px Arial,sans-serif;fill:#536b80}.b{fill:#eef4fb;stroke:#47709a;stroke-width:2}.g{fill:#edf8f1;stroke:#3d875d;stroke-width:2}.a{stroke:#52647a;stroke-width:3;fill:none;marker-end:url(#arr)}</style><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3z" fill="#52647a"/></marker></defs>
+<rect x="12" y="12" width="1076" height="456" rx="24" fill="#fff" stroke="#d5dee8"/><text class="h" x="48" y="58">Docker Engine: from CLI request to running container</text>
+<rect class="b" x="45" y="145" width="210" height="120" rx="16"/><text class="h" x="150" y="185" text-anchor="middle">Docker CLI</text><text class="p" x="150" y="216" text-anchor="middle">docker command</text><text class="s" x="150" y="241" text-anchor="middle">Client</text>
+<path class="a" d="M255 205 H330"/>
+<rect class="b" x="335" y="145" width="210" height="120" rx="16"/><text class="h" x="440" y="185" text-anchor="middle">dockerd</text><text class="p" x="440" y="216" text-anchor="middle">Docker API</text><text class="s" x="440" y="241" text-anchor="middle">Images • networks • volumes</text>
+<path class="a" d="M545 205 H620"/>
+<rect class="g" x="625" y="145" width="210" height="120" rx="16"/><text class="h" x="730" y="185" text-anchor="middle">containerd</text><text class="p" x="730" y="216" text-anchor="middle">Lifecycle manager</text><text class="s" x="730" y="241" text-anchor="middle">Images • snapshots • tasks</text>
+<path class="a" d="M835 205 H910"/>
+<rect class="b" x="915" y="145" width="150" height="120" rx="16"/><text class="h" x="990" y="185" text-anchor="middle">runc</text><text class="p" x="990" y="216" text-anchor="middle">OCI runtime</text><text class="s" x="990" y="241" text-anchor="middle">Starts process</text>
+<path d="M990 265 V330 H550 V365" fill="none" stroke="#52647a" stroke-width="3" marker-end="url(#arr)"/>
+<rect class="g" x="250" y="370" width="600" height="62" rx="15"/><text class="h" x="550" y="408" text-anchor="middle">Host kernel enforces process and resource isolation</text>
+<text class="s" x="550" y="450" text-anchor="middle">Simplified conceptual architecture; implementation details vary by platform and release.</text>
+</svg>

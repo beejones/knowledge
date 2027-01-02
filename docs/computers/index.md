@@ -16,6 +16,10 @@ tags:
 
     Explore the topics and articles in the Linux section.
 
+-   [**Isolation and Virtualization**](isolation/index.md)
+
+    Learn about containers, containerd, Docker, Linux container technologies, and Hyper-V virtual machines.
+
 -   [**Version Control**](version-control/index.md)
 
     Version control records how files change over time, supports collaboration, and makes it possible to compare, restore and combine
