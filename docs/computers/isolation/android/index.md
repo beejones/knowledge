@@ -70,6 +70,34 @@ A pVM is a virtual-machine boundary, not a Docker container. It provides a separ
 
 These models overlap in the broad goal of isolation, but they are designed for different operating environments. Android's app sandbox is the normal mechanism for mobile apps; OCI containers are primarily a deployment and process-isolation model for compatible hosts; VMs provide a separate guest kernel.
 
+## Android's direction: Linux environments and possible container workloads
+
+Android's direction is to make the device more capable of running Linux software locally. The important development is the **Linux development environment**, introduced through Android's virtualization work. On supported devices, the Terminal app uses the **Android Virtualization Framework (AVF)** to start a Debian-based Linux virtual machine. The Linux userspace runs inside that VM; it is not installed directly into the Android app sandbox.
+
+This is a meaningful step toward using an Android phone or tablet as a development machine. It provides a conventional Linux environment in which developers can use command-line tools, compilers, language runtimes, and Linux development workflows. Google's published AOSP documentation describes the current design as a VM launched by AVF and says future work may expand VM use cases to graphical applications and games.
+
+![Conceptual route from Android through AVF to a Linux guest where container tools could run if the guest kernel supports them.](images/android-linux-vm-containers.svg)
+
+### Does this mean Android will support Docker or OCI containers natively?
+
+Not necessarily. It is important to separate three different things:
+
+1. **Android application sandboxing** is the existing per-app security model described above.
+2. **The Linux development environment** runs a Linux distribution in a virtual machine managed by AVF.
+3. **OCI containers** would run inside a Linux environment that has the required kernel features, runtime binaries, privileges, storage, and networking support.
+
+The first-party Android documentation describes the Linux development environment as a virtual machine. It does **not** currently promise a built-in Android-wide Docker Engine, containerd service, or general OCI container manager. Google's stated future direction in the AOSP use-case documentation is to expand VM use cases, including graphical apps and games; that should not be misrepresented as a confirmed roadmap for native container support.
+
+However, a Linux VM is a natural place where container tooling could be made available. If its guest kernel enables the necessary namespaces, cgroups, filesystem features, networking, and security options—and the guest has sufficient privileges—developers can install and run tools such as Podman or Docker inside that guest. In this arrangement, the containers share the **guest Linux kernel**, while the guest VM itself is isolated from Android by the virtualization layer. Compatibility depends on the VM image and kernel configuration; it is not guaranteed simply because the Terminal app exists.
+
+### What to expect
+
+- **Near term:** the supported Linux Terminal experience provides a Debian-based VM for development tools. Availability and capabilities vary by device and Android release.
+- **Potential extension:** the VM can serve as a host for OCI container tools where the guest kernel and environment support them. This is different from Android itself becoming a container host for ordinary apps.
+- **Longer-term possibilities:** richer Linux application integration, graphics, and additional VM use cases could make Android devices more useful as compact development workstations. These are directions to watch, not a guarantee that every Android device will gain a first-party container engine.
+
+For developers who need containers today, the practical choices are to use a supported Android Linux VM and verify its kernel/runtime capabilities, use a specialist solution that supplies its own Linux VM, or connect to a remote Linux host. See [Containers: the Fundamentals](../containers/index.md) for the OCI runtime stack and [Linux container technologies](../linux-containers/index.md) for Podman and related alternatives.
+
 ## Related topics
 
 - [Containers: the Fundamentals](../containers/index.md) explains OCI images, Linux namespaces, cgroups, and containerd.
@@ -77,6 +105,9 @@ These models overlap in the broad goal of isolation, but they are designed for d
 - [Hyper-V](../hyper-v/index.md) introduces hardware virtualization on Windows.
 
 ## Sources and further reading
+
+- [Android Open Source Project: Linux development environment and virtualization use cases](https://source.android.com/docs/core/virtualization/usecases)
+- [Android 16 release notes: Virtualization and Linux terminal support](https://source.android.com/docs/whatsnew/android-16-release)
 
 - [Android Open Source Project: Application Sandbox](https://source.android.com/docs/security/app-sandbox)
 - [Android Open Source Project: SELinux in Android](https://source.android.com/docs/security/features/selinux)

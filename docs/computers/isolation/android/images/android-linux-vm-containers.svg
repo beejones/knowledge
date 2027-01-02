@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="570" viewBox="0 0 1200 570" role="img" aria-labelledby="title desc">
+  <title id="title">Android Linux virtual machine and container layers</title>
+  <desc id="desc">Android runs on the device kernel and launches a Debian Linux virtual machine through the Android Virtualization Framework. If the guest kernel and configuration support container features, containerd or Podman can run OCI containers inside that guest. This is not a built-in Android container engine.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#526579"/></marker>
+    <style>
+      .h{font:700 25px Arial,sans-serif;fill:#203044}.t{font:600 19px Arial,sans-serif;fill:#203044}.s{font:16px Arial,sans-serif;fill:#405166}.note{font:15px Arial,sans-serif;fill:#536273}.box{stroke-width:2.5;rx:18;ry:18}
+    </style>
+  </defs>
+  <rect x="12" y="12" width="1176" height="546" rx="24" fill="#fff" stroke="#d7dee7" stroke-width="2"/>
+  <text x="48" y="58" class="h">A possible container workflow inside Android's Linux VM</text>
+  <rect x="55" y="112" width="1090" height="105" class="box" fill="#eef5fb" stroke="#55728d"/>
+  <text x="600" y="151" text-anchor="middle" class="t">Android host</text>
+  <text x="600" y="183" text-anchor="middle" class="s">Android kernel • app sandbox • device services</text>
+  <path d="M600 217 V254" stroke="#526579" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="55" y="264" width="1090" height="250" class="box" fill="#f1f8f3" stroke="#4b8a69"/>
+  <text x="600" y="302" text-anchor="middle" class="t">AVF-managed Linux virtual machine</text>
+  <text x="600" y="329" text-anchor="middle" class="s">Debian-based guest • its own Linux kernel</text>
+  <rect x="100" y="362" width="290" height="105" class="box" fill="#fff" stroke="#67839a"/>
+  <text x="245" y="400" text-anchor="middle" class="t">Linux guest tools</text>
+  <text x="245" y="430" text-anchor="middle" class="s">shell • compiler • packages</text>
+  <rect x="455" y="362" width="290" height="105" class="box" fill="#fff" stroke="#67839a"/>
+  <text x="600" y="400" text-anchor="middle" class="t">Container engine</text>
+  <text x="600" y="430" text-anchor="middle" class="s">Podman / Docker + OCI runtime</text>
+  <rect x="810" y="362" width="290" height="105" class="box" fill="#fff" stroke="#67839a"/>
+  <text x="955" y="400" text-anchor="middle" class="t">OCI containers</text>
+  <text x="955" y="430" text-anchor="middle" class="s">isolated guest processes</text>
+  <path d="M390 414 H448" stroke="#526579" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M745 414 H803" stroke="#526579" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="600" y="493" text-anchor="middle" class="note">Conditional: requires guest-kernel features, privileges, and a compatible runtime.</text>
+  <text x="600" y="540" text-anchor="middle" class="note">Illustrative architecture — not a claim that Android ships a native Docker/containerd service.</text>
+</svg>
