@@ -22,7 +22,7 @@ In November 2026, Microsoft researchers described a technique they call **Lazaru
 
 This is a research proof of concept, not evidence that Lazarus has been observed in a real-world deployed attack. Its significance is that **model-weight integrity becomes part of the security boundary**, especially when agents can use tools.
 
-![Conceptual flow of a trigger-activated model backdoor and the tool permissions that determine its impact.](images/lazarus-agent-flow.svg)
+![Conceptual flow of a trigger-activated model backdoor and the tool permissions that determine its impact.](images/lazarus-agent-flow-v2.svg)
 
 ## What is Lazarus?
 
