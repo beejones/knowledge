@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" role="img" aria-labelledby="title desc">
+  <title id="title">From informal mathematics to formal verification</title>
+  <desc id="desc">An informal mathematical argument is clarified into definitions and assumptions, translated into a formal theorem, and checked by a proof assistant. Mathematical review checks that the formal version captures the intended claim.</desc>
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#526579"/></marker>
+    <style>
+      .box{fill:#f3f6fa;stroke:#526579;stroke-width:2;rx:14}
+      .head{font: bold 21px sans-serif;fill:#172b4d;text-anchor:middle}
+      .sub{font: 16px sans-serif;fill:#344563;text-anchor:middle}
+      .arrow{stroke:#526579;stroke-width:3;fill:none;marker-end:url(#arr)}
+    </style>
+  </defs>
+  <rect x="25" y="55" width="210" height="150" class="box"/>
+  <text x="130" y="105" class="head">Informal proof</text><text x="130" y="140" class="sub">Human mathematical</text><text x="130" y="165" class="sub">reasoning</text>
+  <path d="M240 130 H285" class="arrow"/>
+  <rect x="295" y="55" width="210" height="150" class="box"/>
+  <text x="400" y="105" class="head">Clarify</text><text x="400" y="140" class="sub">Definitions, hypotheses</text><text x="400" y="165" class="sub">and exact claim</text>
+  <path d="M510 130 H555" class="arrow"/>
+  <rect x="565" y="55" width="190" height="150" class="box"/>
+  <text x="660" y="105" class="head">Formal theorem</text><text x="660" y="140" class="sub">Lean statement</text><text x="660" y="165" class="sub">and proof</text>
+  <path d="M760 130 H805" class="arrow"/>
+  <rect x="815" y="55" width="160" height="150" class="box"/>
+  <text x="895" y="105" class="head">Check</text><text x="895" y="140" class="sub">Kernel verifies</text><text x="895" y="165" class="sub">the proof term</text>
+  <path d="M895 215 V260 H400 V215" class="arrow"/>
+  <text x="650" y="295" class="sub">Mathematical review confirms the formalization expresses the intended result.</text>
+</svg>

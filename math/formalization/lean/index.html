@@ -9,31 +9,31 @@
         <meta name="author" content="Beejones">
       
       
-        <link rel="canonical" href="https://beejones.github.io/knowledge/math/Riemann%20Hypothesis/">
+        <link rel="canonical" href="https://beejones.github.io/knowledge/math/formalization/lean/">
       
       
-        <link rel="prev" href="../Riemann%20Hypothesis%20%28RH%29%20for%20RSA/">
+        <link rel="prev" href="../">
       
       
-        <link rel="next" href="../cryptography/">
+        <link rel="next" href="../../millennium-prize-problems/">
       
       
         
       
       
-      <link rel="icon" href="../../assets/images/favicon.png">
+      <link rel="icon" href="../../../assets/images/favicon.png">
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
     
     
       
-        <title>Riemann Hypothesis - Beejones Knowledge Base</title>
+        <title>Lean - Beejones Knowledge Base</title>
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.ec1eaa64.min.css">
       
         
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
       
       
 
@@ -52,15 +52,15 @@
       
     
     
-      <link rel="stylesheet" href="../../stylesheets/extra.css">
+      <link rel="stylesheet" href="../../../stylesheets/extra.css">
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
     
     
-  <link href="../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+  <link href="../../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
             html.glightbox-open { overflow: initial; height: 100%; }
             .gslide-title { margin-top: 0px; user-select: text; }
             .gslide-desc { color: #666; user-select: text; }
@@ -89,7 +89,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#1-what-are-prime-numbers" class="md-skip">
+        <a href="#lean-formalizing-mathematics" class="md-skip">
           Skip to content
         </a>
       
@@ -103,7 +103,7 @@
 
 <header class="md-header" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href="../.." title="Beejones Knowledge Base" class="md-header__button md-logo" aria-label="Beejones Knowledge Base" data-md-component="logo">
+    <a href="../../.." title="Beejones Knowledge Base" class="md-header__button md-logo" aria-label="Beejones Knowledge Base" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"></path></svg>
@@ -123,7 +123,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Riemann Hypothesis
+              Lean
             
           </span>
         </div>
@@ -229,7 +229,7 @@
   
   
     <li class="md-tabs__item">
-      <a href="../.." class="md-tabs__link">
+      <a href="../../.." class="md-tabs__link">
         
   
   
@@ -248,7 +248,7 @@
   
   
     <li class="md-tabs__item">
-      <a href="../../AI/" class="md-tabs__link">
+      <a href="../../../AI/" class="md-tabs__link">
         
   
   
@@ -267,7 +267,7 @@
   
   
     <li class="md-tabs__item">
-      <a href="../../astronomy/" class="md-tabs__link">
+      <a href="../../../astronomy/" class="md-tabs__link">
         
   
   
@@ -286,7 +286,7 @@
   
   
     <li class="md-tabs__item">
-      <a href="../../books/" class="md-tabs__link">
+      <a href="../../../books/" class="md-tabs__link">
         
   
   
@@ -305,7 +305,7 @@
   
   
     <li class="md-tabs__item">
-      <a href="../../business/" class="md-tabs__link">
+      <a href="../../../business/" class="md-tabs__link">
         
   
   
@@ -324,7 +324,7 @@
   
   
     <li class="md-tabs__item">
-      <a href="../../computers/" class="md-tabs__link">
+      <a href="../../../computers/" class="md-tabs__link">
         
   
   
@@ -343,7 +343,7 @@
   
   
     <li class="md-tabs__item">
-      <a href="../../economics/" class="md-tabs__link">
+      <a href="../../../economics/" class="md-tabs__link">
         
   
   
@@ -362,7 +362,7 @@
   
   
     <li class="md-tabs__item">
-      <a href="../../electronics/" class="md-tabs__link">
+      <a href="../../../electronics/" class="md-tabs__link">
         
   
   
@@ -381,7 +381,7 @@
   
   
     <li class="md-tabs__item">
-      <a href="../../energy/" class="md-tabs__link">
+      <a href="../../../energy/" class="md-tabs__link">
         
   
   
@@ -400,7 +400,7 @@
   
   
     <li class="md-tabs__item">
-      <a href="../../governance/" class="md-tabs__link">
+      <a href="../../../governance/" class="md-tabs__link">
         
   
   
@@ -419,7 +419,7 @@
   
   
     <li class="md-tabs__item">
-      <a href="../../health/" class="md-tabs__link">
+      <a href="../../../health/" class="md-tabs__link">
         
   
   
@@ -440,7 +440,7 @@
   
   
     <li class="md-tabs__item md-tabs__item--active">
-      <a href="../" class="md-tabs__link">
+      <a href="../../" class="md-tabs__link">
         
   
   
@@ -459,7 +459,7 @@
   
   
     <li class="md-tabs__item">
-      <a href="../../movies/" class="md-tabs__link">
+      <a href="../../../movies/" class="md-tabs__link">
         
   
   
@@ -478,7 +478,7 @@
   
   
     <li class="md-tabs__item">
-      <a href="../../music/" class="md-tabs__link">
+      <a href="../../../music/" class="md-tabs__link">
         
   
   
@@ -497,7 +497,7 @@
   
   
     <li class="md-tabs__item">
-      <a href="../../robots/" class="md-tabs__link">
+      <a href="../../../robots/" class="md-tabs__link">
         
   
   
@@ -516,7 +516,7 @@
   
   
     <li class="md-tabs__item">
-      <a href="../../science/" class="md-tabs__link">
+      <a href="../../../science/" class="md-tabs__link">
         
   
   
@@ -535,7 +535,7 @@
   
   
     <li class="md-tabs__item">
-      <a href="../../tools/" class="md-tabs__link">
+      <a href="../../../tools/" class="md-tabs__link">
         
   
   
@@ -570,7 +570,7 @@
 
 <nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href="../.." title="Beejones Knowledge Base" class="md-nav__button md-logo" aria-label="Beejones Knowledge Base" data-md-component="logo">
+    <a href="../../.." title="Beejones Knowledge Base" class="md-nav__button md-logo" aria-label="Beejones Knowledge Base" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"></path></svg>
@@ -588,7 +588,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../.." class="md-nav__link">
+      <a href="../../.." class="md-nav__link">
         
   
   
@@ -639,6 +639,8 @@
       
         
       
+        
+      
     
     
     
@@ -656,7 +658,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../AI/" class="md-nav__link ">
+            <a href="../../../AI/" class="md-nav__link ">
               
   
   
@@ -719,7 +721,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../AI/anthropic/" class="md-nav__link ">
+            <a href="../../../AI/anthropic/" class="md-nav__link ">
               
   
   
@@ -761,7 +763,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../AI/anthropic/umber-finch-incident/" class="md-nav__link">
+      <a href="../../../AI/anthropic/umber-finch-incident/" class="md-nav__link">
         
   
   
@@ -822,7 +824,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../AI/bots/" class="md-nav__link ">
+            <a href="../../../AI/bots/" class="md-nav__link ">
               
   
   
@@ -864,7 +866,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../AI/bots/hermes/" class="md-nav__link">
+      <a href="../../../AI/bots/hermes/" class="md-nav__link">
         
   
   
@@ -892,7 +894,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../AI/bots/openclaw/" class="md-nav__link">
+      <a href="../../../AI/bots/openclaw/" class="md-nav__link">
         
   
   
@@ -920,7 +922,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../AI/bots/openmausbot/" class="md-nav__link">
+      <a href="../../../AI/bots/openmausbot/" class="md-nav__link">
         
   
   
@@ -977,7 +979,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../AI/concepts/" class="md-nav__link ">
+            <a href="../../../AI/concepts/" class="md-nav__link ">
               
   
   
@@ -1019,7 +1021,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../AI/concepts/tool-calling/" class="md-nav__link">
+      <a href="../../../AI/concepts/tool-calling/" class="md-nav__link">
         
   
   
@@ -1076,14 +1078,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../AI/languages/" class="md-nav__link ">
+            <a href="../../../AI/datacenter/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    Languages
+    Datacenter
   
 
     
@@ -1105,7 +1107,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Languages
+    Datacenter
   
 
           </label>
@@ -1118,14 +1120,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../AI/languages/blood/" class="md-nav__link">
+      <a href="../../../AI/datacenter/space-based/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Blood
+    Space based
   
 
     
@@ -1175,14 +1177,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../AI/programming/" class="md-nav__link ">
+            <a href="../../../AI/languages/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    Programming
+    Languages
   
 
     
@@ -1204,6 +1206,109 @@
             <span class="md-nav__icon md-icon"></span>
             
   
+    Languages
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../AI/languages/blood/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Blood
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_6">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../AI/programming/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Programming
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_6" id="__nav_2_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
     Programming
   
 
@@ -1217,7 +1322,35 @@
   
   
     <li class="md-nav__item">
-      <a href="../../AI/programming/model-harness/" class="md-nav__link">
+      <a href="../../../AI/programming/loops/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Loops
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../AI/programming/model-harness/" class="md-nav__link">
         
   
   
@@ -1225,6 +1358,34 @@
     
   
     Model harness
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../AI/programming/rsi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rsi
   
 
     
@@ -1270,11 +1431,11 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_6">
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_7">
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../AI/reverse-engineering/" class="md-nav__link ">
+            <a href="../../../AI/reverse-engineering/" class="md-nav__link ">
               
   
   
@@ -1292,14 +1453,14 @@
             </a>
             
               
-              <label class="md-nav__link " for="__nav_2_6" id="__nav_2_6_label" tabindex="0">
+              <label class="md-nav__link " for="__nav_2_7" id="__nav_2_7_label" tabindex="0">
                 <span class="md-nav__icon md-icon"></span>
               </label>
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_6">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_7">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1316,7 +1477,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../AI/reverse-engineering/rea/" class="md-nav__link">
+      <a href="../../../AI/reverse-engineering/rea/" class="md-nav__link">
         
   
   
@@ -1369,11 +1530,11 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_7">
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_8">
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../AI/security/" class="md-nav__link ">
+            <a href="../../../AI/security/" class="md-nav__link ">
               
   
   
@@ -1391,14 +1552,14 @@
             </a>
             
               
-              <label class="md-nav__link " for="__nav_2_7" id="__nav_2_7_label" tabindex="0">
+              <label class="md-nav__link " for="__nav_2_8" id="__nav_2_8_label" tabindex="0">
                 <span class="md-nav__icon md-icon"></span>
               </label>
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_7_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_7">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_8">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1415,7 +1576,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../AI/security/lazarus-backdoor/" class="md-nav__link">
+      <a href="../../../AI/security/lazarus-backdoor/" class="md-nav__link">
         
   
   
@@ -1455,6 +1616,8 @@
       
         
       
+        
+      
     
     
     
@@ -1468,11 +1631,11 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_8">
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_9">
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../AI/techniques/" class="md-nav__link ">
+            <a href="../../../AI/techniques/" class="md-nav__link ">
               
   
   
@@ -1490,14 +1653,14 @@
             </a>
             
               
-              <label class="md-nav__link " for="__nav_2_8" id="__nav_2_8_label" tabindex="0">
+              <label class="md-nav__link " for="__nav_2_9" id="__nav_2_9_label" tabindex="0">
                 <span class="md-nav__icon md-icon"></span>
               </label>
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_8_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_8">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_9">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1531,11 +1694,11 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_8_1">
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_9_1">
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../AI/techniques/abliteration/" class="md-nav__link ">
+            <a href="../../../AI/techniques/abliteration/" class="md-nav__link ">
               
   
   
@@ -1553,14 +1716,14 @@
             </a>
             
               
-              <label class="md-nav__link " for="__nav_2_8_1" id="__nav_2_8_1_label" tabindex="0">
+              <label class="md-nav__link " for="__nav_2_9_1" id="__nav_2_9_1_label" tabindex="0">
                 <span class="md-nav__icon md-icon"></span>
               </label>
             
           </div>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_8_1_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_8_1">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_9_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_9_1">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1577,7 +1740,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../AI/techniques/abliteration/flashalign/" class="md-nav__link">
+      <a href="../../../AI/techniques/abliteration/flashalign/" class="md-nav__link">
         
   
   
@@ -1606,77 +1769,6 @@
 
               
             
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-      
-        
-      
-    
-    
-    
-      
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_9">
-        
-          
-          <div class="md-nav__link md-nav__container">
-            <a href="../../AI/theory/" class="md-nav__link ">
-              
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Theory
-  
-
-    
-  </span>
-  
-  
-
-            </a>
-            
-              
-              <label class="md-nav__link " for="__nav_2_9" id="__nav_2_9_label" tabindex="0">
-                <span class="md-nav__icon md-icon"></span>
-              </label>
-            
-          </div>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_9_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_9">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Theory
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
               
                 
   
@@ -1684,14 +1776,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../AI/theory/aixi/" class="md-nav__link">
+      <a href="../../../AI/techniques/distillation/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Aixi
+    Distillation
   
 
     
@@ -1741,14 +1833,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../AI/tools/" class="md-nav__link ">
+            <a href="../../../AI/theory/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    Tools
+    Theory
   
 
     
@@ -1770,7 +1862,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Tools
+    Theory
   
 
           </label>
@@ -1783,7 +1875,207 @@
   
   
     <li class="md-nav__item">
-      <a href="../../AI/tools/token-compression/" class="md-nav__link">
+      <a href="../../../AI/theory/aixi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Aixi
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_11">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../AI/tools/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tools
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_11" id="__nav_2_11_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_11_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_11">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Tools
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_11_1">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../AI/tools/compilers/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Compilers
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_11_1" id="__nav_2_11_1_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_11_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_11_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Compilers
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../AI/tools/compilers/ignition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ignition
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../AI/tools/token-compression/" class="md-nav__link">
         
   
   
@@ -1836,11 +2128,11 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_11">
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_12">
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../AI/training/" class="md-nav__link ">
+            <a href="../../../AI/training/" class="md-nav__link ">
               
   
   
@@ -1858,14 +2150,14 @@
             </a>
             
               
-              <label class="md-nav__link " for="__nav_2_11" id="__nav_2_11_label" tabindex="0">
+              <label class="md-nav__link " for="__nav_2_12" id="__nav_2_12_label" tabindex="0">
                 <span class="md-nav__icon md-icon"></span>
               </label>
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_11_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_11">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_12_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_12">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1882,7 +2174,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../AI/training/Google%20JAX/" class="md-nav__link">
+      <a href="../../../AI/training/Google%20JAX/" class="md-nav__link">
         
   
   
@@ -1931,6 +2223,8 @@
       
         
       
+        
+      
     
     
     
@@ -1948,7 +2242,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../astronomy/" class="md-nav__link ">
+            <a href="../../../astronomy/" class="md-nav__link ">
               
   
   
@@ -2013,7 +2307,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../astronomy/concepts/" class="md-nav__link ">
+            <a href="../../../astronomy/concepts/" class="md-nav__link ">
               
   
   
@@ -2055,7 +2349,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../astronomy/concepts/drake-equation/" class="md-nav__link">
+      <a href="../../../astronomy/concepts/drake-equation/" class="md-nav__link">
         
   
   
@@ -2083,7 +2377,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../astronomy/concepts/fermi-paradox/" class="md-nav__link">
+      <a href="../../../astronomy/concepts/fermi-paradox/" class="md-nav__link">
         
   
   
@@ -2118,6 +2412,34 @@
   
   
   
+    <li class="md-nav__item">
+      <a href="../../../astronomy/dyson-swarm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dyson swarm
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
     
     
       
@@ -2136,11 +2458,11 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_2">
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_3">
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../astronomy/solar-system/" class="md-nav__link ">
+            <a href="../../../astronomy/solar-system/" class="md-nav__link ">
               
   
   
@@ -2158,14 +2480,14 @@
             </a>
             
               
-              <label class="md-nav__link " for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+              <label class="md-nav__link " for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
                 <span class="md-nav__icon md-icon"></span>
               </label>
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_2">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2182,7 +2504,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../astronomy/solar-system/oort-cloud/" class="md-nav__link">
+      <a href="../../../astronomy/solar-system/oort-cloud/" class="md-nav__link">
         
   
   
@@ -2252,7 +2574,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../books/" class="md-nav__link ">
+            <a href="../../../books/" class="md-nav__link ">
               
   
   
@@ -2294,7 +2616,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/Dante%27s%20Inferno/" class="md-nav__link">
+      <a href="../../../books/Dante%27s%20Inferno/" class="md-nav__link">
         
   
   
@@ -2489,7 +2811,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/" class="md-nav__link ">
+            <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/" class="md-nav__link ">
               
   
   
@@ -2531,7 +2853,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Acquired%20Savant%20Syndrome%20%E2%80%93%20documented/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Acquired%20Savant%20Syndrome%20%E2%80%93%20documented/" class="md-nav__link">
         
   
   
@@ -2559,7 +2881,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Anthropology%20of%20consciousness/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Anthropology%20of%20consciousness/" class="md-nav__link">
         
   
   
@@ -2587,7 +2909,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Artificial%20neurons/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Artificial%20neurons/" class="md-nav__link">
         
   
   
@@ -2615,7 +2937,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Astral%20projection%20is%20generally%20considered%20a%20type%20of%20out-of-body%20experience%20%28OOBE%29/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Astral%20projection%20is%20generally%20considered%20a%20type%20of%20out-of-body%20experience%20%28OOBE%29/" class="md-nav__link">
         
   
   
@@ -2643,7 +2965,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Bardo%20Body/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Bardo%20Body/" class="md-nav__link">
         
   
   
@@ -2671,7 +2993,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Biomatrica%20%E2%80%93%20Anhydrobiosis%3A%20preserving%20life%20and%20biological%20information%20without%20water/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Biomatrica%20%E2%80%93%20Anhydrobiosis%3A%20preserving%20life%20and%20biological%20information%20without%20water/" class="md-nav__link">
         
   
   
@@ -2699,7 +3021,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Caltech%20implant/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Caltech%20implant/" class="md-nav__link">
         
   
   
@@ -2727,7 +3049,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Center%20for%20Consciousness%20Science%20%28CCS%29/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Center%20for%20Consciousness%20Science%20%28CCS%29/" class="md-nav__link">
         
   
   
@@ -2755,7 +3077,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Cistercian%20monks%20of%20Sedlec/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Cistercian%20monks%20of%20Sedlec/" class="md-nav__link">
         
   
   
@@ -2783,7 +3105,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Clairvoyants/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Clairvoyants/" class="md-nav__link">
         
   
   
@@ -2811,7 +3133,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Codex%20Gigas%20-%20Devil%27s%20Bible/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Codex%20Gigas%20-%20Devil%27s%20Bible/" class="md-nav__link">
         
   
   
@@ -2839,7 +3161,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Cognitive%20dissonance/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Cognitive%20dissonance/" class="md-nav__link">
         
   
   
@@ -2867,7 +3189,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/ECHELON/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/ECHELON/" class="md-nav__link">
         
   
   
@@ -2895,7 +3217,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Egyptian%20Book%20of%20the%20Dead/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Egyptian%20Book%20of%20the%20Dead/" class="md-nav__link">
         
   
   
@@ -2923,7 +3245,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Eidetic%20memory/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Eidetic%20memory/" class="md-nav__link">
         
   
   
@@ -2951,7 +3273,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Emergency%20Preservation%20and%20Resuscitation%20%28EPR%29/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Emergency%20Preservation%20and%20Resuscitation%20%28EPR%29/" class="md-nav__link">
         
   
   
@@ -2979,7 +3301,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Enochian/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Enochian/" class="md-nav__link">
         
   
   
@@ -3007,7 +3329,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Folimanka%20Shelter/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Folimanka%20Shelter/" class="md-nav__link">
         
   
   
@@ -3035,7 +3357,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Gamma-aminobutyric%20acid%20%28GABA%29/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Gamma-aminobutyric%20acid%20%28GABA%29/" class="md-nav__link">
         
   
   
@@ -3063,7 +3385,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Ganzfeld%20experiment/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Ganzfeld%20experiment/" class="md-nav__link">
         
   
   
@@ -3091,7 +3413,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Global%20Consciousness%20Project%20%28GCP%29/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Global%20Consciousness%20Project%20%28GCP%29/" class="md-nav__link">
         
   
   
@@ -3119,7 +3441,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Hebbian%20learning/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Hebbian%20learning/" class="md-nav__link">
         
   
   
@@ -3147,7 +3469,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Holographic%20Brain%20Theory/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Holographic%20Brain%20Theory/" class="md-nav__link">
         
   
   
@@ -3175,7 +3497,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Immersive%20Computing/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Immersive%20Computing/" class="md-nav__link">
         
   
   
@@ -3203,7 +3525,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/In-Q-Tel%20%28IQT%29/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/In-Q-Tel%20%28IQT%29/" class="md-nav__link">
         
   
   
@@ -3231,7 +3553,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Katherine%20Solomon%27s%20previous%20appearance/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Katherine%20Solomon%27s%20previous%20appearance/" class="md-nav__link">
         
   
   
@@ -3259,7 +3581,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Koch%20snowflake/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Koch%20snowflake/" class="md-nav__link">
         
   
   
@@ -3287,7 +3609,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/LLM%20neural%20network%20proving%20that%20the%20brain%20stored%20information/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/LLM%20neural%20network%20proving%20that%20the%20brain%20stored%20information/" class="md-nav__link">
         
   
   
@@ -3315,7 +3637,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Library%20Genesis%20%28LibGen%29/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Library%20Genesis%20%28LibGen%29/" class="md-nav__link">
         
   
   
@@ -3343,7 +3665,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Lucid%20dreaming/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Lucid%20dreaming/" class="md-nav__link">
         
   
   
@@ -3371,7 +3693,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/MKULTRA%3A%20The%20CIA%27s%20secret%20mind-control%20programme/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/MKULTRA%3A%20The%20CIA%27s%20secret%20mind-control%20programme/" class="md-nav__link">
         
   
   
@@ -3399,7 +3721,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Markus%20Raetz/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Markus%20Raetz/" class="md-nav__link">
         
   
   
@@ -3427,7 +3749,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Maxwell%27s%20demon/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Maxwell%27s%20demon/" class="md-nav__link">
         
   
   
@@ -3455,7 +3777,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Menger%20sponge/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Menger%20sponge/" class="md-nav__link">
         
   
   
@@ -3483,7 +3805,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Multidisciplinary%20Association%20for%20Psychedelic%20Studies/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Multidisciplinary%20Association%20for%20Psychedelic%20Studies/" class="md-nav__link">
         
   
   
@@ -3511,7 +3833,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Near-infrared%20spectroscopy%20%28NIRS%29/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Near-infrared%20spectroscopy%20%28NIRS%29/" class="md-nav__link">
         
   
   
@@ -3539,7 +3861,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Neural%20plasticity/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Neural%20plasticity/" class="md-nav__link">
         
   
   
@@ -3567,7 +3889,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Nonlocal%20consciousness/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Nonlocal%20consciousness/" class="md-nav__link">
         
   
   
@@ -3595,7 +3917,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Pet%C5%99%C3%ADn%20Tower/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Pet%C5%99%C3%ADn%20Tower/" class="md-nav__link">
         
   
   
@@ -3623,7 +3945,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Photoactivated%20Localization%20Microscopy%20%28PALM%29/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Photoactivated%20Localization%20Microscopy%20%28PALM%29/" class="md-nav__link">
         
   
   
@@ -3651,7 +3973,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Psilocybin%20project/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Psilocybin%20project/" class="md-nav__link">
         
   
   
@@ -3679,7 +4001,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Psychotronics/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Psychotronics/" class="md-nav__link">
         
   
   
@@ -3707,7 +4029,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Raymond%20Moody%27s%20Life%20After%20Life%20%281975%29/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Raymond%20Moody%27s%20Life%20After%20Life%20%281975%29/" class="md-nav__link">
         
   
   
@@ -3735,7 +4057,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Remote%20viewing/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Remote%20viewing/" class="md-nav__link">
         
   
   
@@ -3763,7 +4085,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Scientists%20read%20dreams%20using%20brain%20scans/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Scientists%20read%20dreams%20using%20brain%20scans/" class="md-nav__link">
         
   
   
@@ -3791,7 +4113,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Stargate%20Project/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Stargate%20Project/" class="md-nav__link">
         
   
   
@@ -3819,7 +4141,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Sudden%20Savant%20Syndrome/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Sudden%20Savant%20Syndrome/" class="md-nav__link">
         
   
   
@@ -3847,7 +4169,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Superconducting%20Magnetic%20Energy%20Storage%20%28SMES%29/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Superconducting%20Magnetic%20Energy%20Storage%20%28SMES%29/" class="md-nav__link">
         
   
   
@@ -3875,7 +4197,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Terror%20Management%20Theory%20%28TMT%29/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Terror%20Management%20Theory%20%28TMT%29/" class="md-nav__link">
         
   
   
@@ -3903,7 +4225,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Tesla%20My%20brain%20is%20only%20a%20receiver/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Tesla%20My%20brain%20is%20only%20a%20receiver/" class="md-nav__link">
         
   
   
@@ -3931,7 +4253,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/The%20Cask%20of%20Amontillado/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/The%20Cask%20of%20Amontillado/" class="md-nav__link">
         
   
   
@@ -3959,7 +4281,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/The%20Golem%20of%20Prague/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/The%20Golem%20of%20Prague/" class="md-nav__link">
         
   
   
@@ -3987,7 +4309,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/The%20Metamorphosis%20%E2%80%93%20Franz%20Kafka%20%281915%29/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/The%20Metamorphosis%20%E2%80%93%20Franz%20Kafka%20%281915%29/" class="md-nav__link">
         
   
   
@@ -4015,7 +4337,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Triadic%20Dimensional%20Vortical%20Paradigm%20%28TDVP%29/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Triadic%20Dimensional%20Vortical%20Paradigm%20%28TDVP%29/" class="md-nav__link">
         
   
   
@@ -4043,7 +4365,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Twin%20Paradox/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Twin%20Paradox/" class="md-nav__link">
         
   
   
@@ -4071,7 +4393,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Vagus%20Nerve%20Stimulation%20%28VNS%29/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Vagus%20Nerve%20Stimulation%20%28VNS%29/" class="md-nav__link">
         
   
   
@@ -4099,7 +4421,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Vel/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/Vel/" class="md-nav__link">
         
   
   
@@ -4127,7 +4449,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/astral%20projection%20and%20the%20Egyptian%20pyramids/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/astral%20projection%20and%20the%20Egyptian%20pyramids/" class="md-nav__link">
         
   
   
@@ -4155,7 +4477,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/book%20phychic%20warrior%20david%20morehouse/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/book%20phychic%20warrior%20david%20morehouse/" class="md-nav__link">
         
   
   
@@ -4183,7 +4505,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/caduceus%20and%20hermes/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/caduceus%20and%20hermes/" class="md-nav__link">
         
   
   
@@ -4211,7 +4533,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/epileptic%20seizure%20and%20OOBE/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/epileptic%20seizure%20and%20OOBE/" class="md-nav__link">
         
   
   
@@ -4239,7 +4561,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/holographic%20universe/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/holographic%20universe/" class="md-nav__link">
         
   
   
@@ -4267,7 +4589,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/mind%27s%20eye/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/mind%27s%20eye/" class="md-nav__link">
         
   
   
@@ -4295,7 +4617,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/nanoelectric%20biofilament/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/nanoelectric%20biofilament/" class="md-nav__link">
         
   
   
@@ -4323,7 +4645,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/nonlinear%20mathematics/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/nonlinear%20mathematics/" class="md-nav__link">
         
   
   
@@ -4351,7 +4673,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/out-of-body%20experience%20%28OOBE%29/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/out-of-body%20experience%20%28OOBE%29/" class="md-nav__link">
         
   
   
@@ -4379,7 +4701,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/parapsychology/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/parapsychology/" class="md-nav__link">
         
   
   
@@ -4407,7 +4729,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/prague/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/prague/" class="md-nav__link">
         
   
   
@@ -4435,7 +4757,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/relation%20between%20consciousness%20and%20fractals/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/relation%20between%20consciousness%20and%20fractals/" class="md-nav__link">
         
   
   
@@ -4463,7 +4785,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/replication%20crisis/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/replication%20crisis/" class="md-nav__link">
         
   
   
@@ -4491,7 +4813,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/retrocausality/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/retrocausality/" class="md-nav__link">
         
   
   
@@ -4519,7 +4841,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/the%20brain%20wakes%20up%2C%20but%20the%20body%20remains%20asleep/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/the%20brain%20wakes%20up%2C%20but%20the%20body%20remains%20asleep/" class="md-nav__link">
         
   
   
@@ -4547,7 +4869,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/where%20consciousness%20exists/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/where%20consciousness%20exists/" class="md-nav__link">
         
   
   
@@ -4575,7 +4897,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/why%20do%20we%20forget%20our%20dreams%20at%20the%20moment%20we%20wake%20up/" class="md-nav__link">
+      <a href="../../../books/The%20secret%20of%20the%20secrets%20-%20Dan%20Brown/why%20do%20we%20forget%20our%20dreams%20at%20the%20moment%20we%20wake%20up/" class="md-nav__link">
         
   
   
@@ -4646,7 +4968,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../books/The%20singularity%20is%20nearer%20when%20we%20merge%20with%20ai%20-%20Ray%20Kurzweil/" class="md-nav__link ">
+            <a href="../../../books/The%20singularity%20is%20nearer%20when%20we%20merge%20with%20ai%20-%20Ray%20Kurzweil/" class="md-nav__link ">
               
   
   
@@ -4688,7 +5010,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20singularity%20is%20nearer%20when%20we%20merge%20with%20ai%20-%20Ray%20Kurzweil/Summary/" class="md-nav__link">
+      <a href="../../../books/The%20singularity%20is%20nearer%20when%20we%20merge%20with%20ai%20-%20Ray%20Kurzweil/Summary/" class="md-nav__link">
         
   
   
@@ -4716,7 +5038,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20singularity%20is%20nearer%20when%20we%20merge%20with%20ai%20-%20Ray%20Kurzweil/Training%20changes%20your%20brain%2C%20not%20your%20inherited%20DNA/" class="md-nav__link">
+      <a href="../../../books/The%20singularity%20is%20nearer%20when%20we%20merge%20with%20ai%20-%20Ray%20Kurzweil/Training%20changes%20your%20brain%2C%20not%20your%20inherited%20DNA/" class="md-nav__link">
         
   
   
@@ -4744,7 +5066,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20singularity%20is%20nearer%20when%20we%20merge%20with%20ai%20-%20Ray%20Kurzweil/cerebellum%20is%20partly%20prewired%20when%20we%20are%20born/" class="md-nav__link">
+      <a href="../../../books/The%20singularity%20is%20nearer%20when%20we%20merge%20with%20ai%20-%20Ray%20Kurzweil/cerebellum%20is%20partly%20prewired%20when%20we%20are%20born/" class="md-nav__link">
         
   
   
@@ -4772,7 +5094,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20singularity%20is%20nearer%20when%20we%20merge%20with%20ai%20-%20Ray%20Kurzweil/cerebellum/" class="md-nav__link">
+      <a href="../../../books/The%20singularity%20is%20nearer%20when%20we%20merge%20with%20ai%20-%20Ray%20Kurzweil/cerebellum/" class="md-nav__link">
         
   
   
@@ -4800,7 +5122,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20singularity%20is%20nearer%20when%20we%20merge%20with%20ai%20-%20Ray%20Kurzweil/computronium/" class="md-nav__link">
+      <a href="../../../books/The%20singularity%20is%20nearer%20when%20we%20merge%20with%20ai%20-%20Ray%20Kurzweil/computronium/" class="md-nav__link">
         
   
   
@@ -4828,7 +5150,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20singularity%20is%20nearer%20when%20we%20merge%20with%20ai%20-%20Ray%20Kurzweil/fine-tuning%20of%20the%20universe/" class="md-nav__link">
+      <a href="../../../books/The%20singularity%20is%20nearer%20when%20we%20merge%20with%20ai%20-%20Ray%20Kurzweil/fine-tuning%20of%20the%20universe/" class="md-nav__link">
         
   
   
@@ -4856,7 +5178,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20singularity%20is%20nearer%20when%20we%20merge%20with%20ai%20-%20Ray%20Kurzweil/hippocampus/" class="md-nav__link">
+      <a href="../../../books/The%20singularity%20is%20nearer%20when%20we%20merge%20with%20ai%20-%20Ray%20Kurzweil/hippocampus/" class="md-nav__link">
         
   
   
@@ -4884,7 +5206,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/The%20singularity%20is%20nearer%20when%20we%20merge%20with%20ai%20-%20Ray%20Kurzweil/neocortex/" class="md-nav__link">
+      <a href="../../../books/The%20singularity%20is%20nearer%20when%20we%20merge%20with%20ai%20-%20Ray%20Kurzweil/neocortex/" class="md-nav__link">
         
   
   
@@ -4941,7 +5263,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../books/comics/" class="md-nav__link ">
+            <a href="../../../books/comics/" class="md-nav__link ">
               
   
   
@@ -4983,7 +5305,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../books/comics/gotham-city/" class="md-nav__link">
+      <a href="../../../books/comics/gotham-city/" class="md-nav__link">
         
   
   
@@ -5047,7 +5369,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../business/" class="md-nav__link ">
+            <a href="../../../business/" class="md-nav__link ">
               
   
   
@@ -5089,7 +5411,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../business/The%20Entrepreneurial%20Playbook%20for%20the%20AI%20Era/" class="md-nav__link">
+      <a href="../../../business/The%20Entrepreneurial%20Playbook%20for%20the%20AI%20Era/" class="md-nav__link">
         
   
   
@@ -5149,7 +5471,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../computers/" class="md-nav__link ">
+            <a href="../../../computers/" class="md-nav__link ">
               
   
   
@@ -5212,7 +5534,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../computers/linux/" class="md-nav__link ">
+            <a href="../../../computers/linux/" class="md-nav__link ">
               
   
   
@@ -5275,7 +5597,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../computers/linux/bash/" class="md-nav__link ">
+            <a href="../../../computers/linux/bash/" class="md-nav__link ">
               
   
   
@@ -5317,7 +5639,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../computers/linux/bash/kill-many-processes/" class="md-nav__link">
+      <a href="../../../computers/linux/bash/kill-many-processes/" class="md-nav__link">
         
   
   
@@ -5382,7 +5704,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../computers/version-control/" class="md-nav__link ">
+            <a href="../../../computers/version-control/" class="md-nav__link ">
               
   
   
@@ -5424,7 +5746,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../computers/version-control/git-lfs/" class="md-nav__link">
+      <a href="../../../computers/version-control/git-lfs/" class="md-nav__link">
         
   
   
@@ -5481,7 +5803,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../computers/vpn/" class="md-nav__link ">
+            <a href="../../../computers/vpn/" class="md-nav__link ">
               
   
   
@@ -5523,7 +5845,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../computers/vpn/tailscale/" class="md-nav__link">
+      <a href="../../../computers/vpn/tailscale/" class="md-nav__link">
         
   
   
@@ -5587,7 +5909,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../economics/" class="md-nav__link ">
+            <a href="../../../economics/" class="md-nav__link ">
               
   
   
@@ -5629,7 +5951,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../economics/Law%20of%20Accelerating%20Returns%20%28LOAR%29/" class="md-nav__link">
+      <a href="../../../economics/Law%20of%20Accelerating%20Returns%20%28LOAR%29/" class="md-nav__link">
         
   
   
@@ -5685,7 +6007,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../electronics/" class="md-nav__link ">
+            <a href="../../../electronics/" class="md-nav__link ">
               
   
   
@@ -5727,7 +6049,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../electronics/photonics/" class="md-nav__link">
+      <a href="../../../electronics/photonics/" class="md-nav__link">
         
   
   
@@ -5787,7 +6109,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../energy/" class="md-nav__link ">
+            <a href="../../../energy/" class="md-nav__link ">
               
   
   
@@ -5852,7 +6174,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../energy/battery/" class="md-nav__link ">
+            <a href="../../../energy/battery/" class="md-nav__link ">
               
   
   
@@ -5894,7 +6216,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../energy/battery/Graphene-Supercapacitors/" class="md-nav__link">
+      <a href="../../../energy/battery/Graphene-Supercapacitors/" class="md-nav__link">
         
   
   
@@ -5922,7 +6244,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../energy/battery/Phase-Change-Battery%20/" class="md-nav__link">
+      <a href="../../../energy/battery/Phase-Change-Battery%20/" class="md-nav__link">
         
   
   
@@ -5981,7 +6303,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../energy/home-battery/" class="md-nav__link ">
+            <a href="../../../energy/home-battery/" class="md-nav__link ">
               
   
   
@@ -6023,7 +6345,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../energy/home-battery/e-cat/" class="md-nav__link">
+      <a href="../../../energy/home-battery/e-cat/" class="md-nav__link">
         
   
   
@@ -6051,7 +6373,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../energy/home-battery/modular-48V-LiFePO4-home-backup-system/" class="md-nav__link">
+      <a href="../../../energy/home-battery/modular-48V-LiFePO4-home-backup-system/" class="md-nav__link">
         
   
   
@@ -6087,7 +6409,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../energy/zero-point-energy/" class="md-nav__link">
+      <a href="../../../energy/zero-point-energy/" class="md-nav__link">
         
   
   
@@ -6145,7 +6467,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../governance/" class="md-nav__link ">
+            <a href="../../../governance/" class="md-nav__link ">
               
   
   
@@ -6187,7 +6509,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../governance/E6%20-%20European%20Cooperation/" class="md-nav__link">
+      <a href="../../../governance/E6%20-%20European%20Cooperation/" class="md-nav__link">
         
   
   
@@ -6215,7 +6537,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../governance/Network%20State/" class="md-nav__link">
+      <a href="../../../governance/Network%20State/" class="md-nav__link">
         
   
   
@@ -6273,7 +6595,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../health/" class="md-nav__link ">
+            <a href="../../../health/" class="md-nav__link ">
               
   
   
@@ -6336,7 +6658,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../health/drugs/" class="md-nav__link ">
+            <a href="../../../health/drugs/" class="md-nav__link ">
               
   
   
@@ -6378,7 +6700,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../health/drugs/kras/" class="md-nav__link">
+      <a href="../../../health/drugs/kras/" class="md-nav__link">
         
   
   
@@ -6443,7 +6765,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../health/peptides/" class="md-nav__link ">
+            <a href="../../../health/peptides/" class="md-nav__link ">
               
   
   
@@ -6485,7 +6807,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../health/peptides/BPC-157/" class="md-nav__link">
+      <a href="../../../health/peptides/BPC-157/" class="md-nav__link">
         
   
   
@@ -6513,7 +6835,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../health/peptides/GHK-Cu/" class="md-nav__link">
+      <a href="../../../health/peptides/GHK-Cu/" class="md-nav__link">
         
   
   
@@ -6541,7 +6863,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../health/peptides/SS-31/" class="md-nav__link">
+      <a href="../../../health/peptides/SS-31/" class="md-nav__link">
         
   
   
@@ -6569,7 +6891,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../health/peptides/TB-500/" class="md-nav__link">
+      <a href="../../../health/peptides/TB-500/" class="md-nav__link">
         
   
   
@@ -6597,7 +6919,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../health/peptides/wat%20zijn%20peptides/" class="md-nav__link">
+      <a href="../../../health/peptides/wat%20zijn%20peptides/" class="md-nav__link">
         
   
   
@@ -6670,7 +6992,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../" class="md-nav__link ">
+            <a href="../../" class="md-nav__link ">
               
   
   
@@ -6711,15 +7033,78 @@
   
   
   
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_12_1">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../cryptography/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cryptography
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_12_1" id="__nav_12_1_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_12_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_12_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Cryptography
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
     <li class="md-nav__item">
-      <a href="../Riemann%20Hypothesis%20%28RH%29%20for%20RSA/" class="md-nav__link">
+      <a href="../../cryptography/post-quantum-cryptography/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Riemann Hypothesis (RH) for RSA
+    Post-quantum cryptography: state of the art and the impact of AI
   
 
     
@@ -6732,6 +7117,77 @@
   
 
               
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_12_2" checked="">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Formalization
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_12_2" id="__nav_12_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_12_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_12_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Formalization
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -6746,6 +7202,8 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
       
         <label class="md-nav__link md-nav__link--active" for="__toc">
           
@@ -6754,7 +7212,7 @@
   <span class="md-ellipsis">
     
   
-    Riemann Hypothesis
+    Lean
   
 
     
@@ -6772,7 +7230,7 @@
   <span class="md-ellipsis">
     
   
-    Riemann Hypothesis
+    Lean
   
 
     
@@ -6788,6 +7246,8 @@
   
   
   
+    
+  
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
@@ -6796,10 +7256,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
-  <a href="#1-what-are-prime-numbers" class="md-nav__link">
+  <a href="#1-from-an-informal-theorem-to-a-formal-proof" class="md-nav__link">
     <span class="md-ellipsis">
       
-        1. What are prime numbers?
+        1. From an informal theorem to a formal proof
       
     </span>
   </a>
@@ -6807,10 +7267,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#2-what-did-riemann-discover" class="md-nav__link">
+  <a href="#2-what-does-lean-code-look-like" class="md-nav__link">
     <span class="md-ellipsis">
       
-        2. What did Riemann discover?
+        2. What does Lean code look like?
       
     </span>
   </a>
@@ -6818,10 +7278,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#3-why-is-proving-this-so-important" class="md-nav__link">
+  <a href="#3-tactics-terms-and-mathlib" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3. Why is proving this so important?
+        3. Tactics, terms, and Mathlib
       
     </span>
   </a>
@@ -6829,10 +7289,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#4-what-has-just-happened-with-ai" class="md-nav__link">
+  <a href="#4-why-formalize-mathematics" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4. What has just happened with AI?
+        4. Why formalize mathematics?
       
     </span>
   </a>
@@ -6840,10 +7300,32 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#5-why-i-find-this-particularly-exciting" class="md-nav__link">
+  <a href="#5-what-formal-verification-does-not-guarantee" class="md-nav__link">
     <span class="md-ellipsis">
       
-        5. Why I find this particularly exciting
+        5. What formal verification does not guarantee
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-lean-in-current-mathematical-research" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Lean in current mathematical research
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#further-resources" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Further resources
       
     </span>
   </a>
@@ -6854,6 +7336,107 @@
   
 </nav>
       
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_12_3">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../millennium-prize-problems/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Millennium prize problems
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_12_3" id="__nav_12_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_12_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_12_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Millennium prize problems
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../millennium-prize-problems/navier-stokes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Navier stokes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -6883,18 +7466,18 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_12_3">
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_12_3_2">
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../cryptography/" class="md-nav__link ">
+            <a href="../../millennium-prize-problems/riemann-hypothesis/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    Cryptography
+    Riemann hypothesis
   
 
     
@@ -6905,18 +7488,18 @@
             </a>
             
               
-              <label class="md-nav__link " for="__nav_12_3" id="__nav_12_3_label" tabindex="0">
+              <label class="md-nav__link " for="__nav_12_3_2" id="__nav_12_3_2_label" tabindex="0">
                 <span class="md-nav__icon md-icon"></span>
               </label>
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_12_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_12_3">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_12_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_12_3_2">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Cryptography
+    Riemann hypothesis
   
 
           </label>
@@ -6929,14 +7512,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../cryptography/post-quantum-cryptography/" class="md-nav__link">
+      <a href="../../millennium-prize-problems/riemann-hypothesis/rsa-implications/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Post-quantum cryptography: state of the art and the impact of AI
+    Rsa implications
   
 
     
@@ -6945,6 +7528,14 @@
   
 
       </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
     </li>
   
 
@@ -6988,7 +7579,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../statistics/" class="md-nav__link ">
+            <a href="../../statistics/" class="md-nav__link ">
               
   
   
@@ -7030,7 +7621,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../statistics/bayesian-tpe/" class="md-nav__link">
+      <a href="../../statistics/bayesian-tpe/" class="md-nav__link">
         
   
   
@@ -7058,7 +7649,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../statistics/sobol/" class="md-nav__link">
+      <a href="../../statistics/sobol/" class="md-nav__link">
         
   
   
@@ -7122,7 +7713,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../movies/" class="md-nav__link ">
+            <a href="../../../movies/" class="md-nav__link ">
               
   
   
@@ -7187,7 +7778,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../movies/Blade%20Runner/" class="md-nav__link ">
+            <a href="../../../movies/Blade%20Runner/" class="md-nav__link ">
               
   
   
@@ -7254,7 +7845,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../movies/Blade%20Runner/2019/" class="md-nav__link ">
+            <a href="../../../movies/Blade%20Runner/2019/" class="md-nav__link ">
               
   
   
@@ -7296,7 +7887,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../movies/Blade%20Runner/2019/2019%20-%20Why%20not%20enhance%20humanity%20instead%3F/" class="md-nav__link">
+      <a href="../../../movies/Blade%20Runner/2019/2019%20-%20Why%20not%20enhance%20humanity%20instead%3F/" class="md-nav__link">
         
   
   
@@ -7324,7 +7915,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../movies/Blade%20Runner/2019/2019%20-%20wrong%20technology/" class="md-nav__link">
+      <a href="../../../movies/Blade%20Runner/2019/2019%20-%20wrong%20technology/" class="md-nav__link">
         
   
   
@@ -7352,7 +7943,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../movies/Blade%20Runner/2019/Blade%20Runner%202019%20overview/" class="md-nav__link">
+      <a href="../../../movies/Blade%20Runner/2019/Blade%20Runner%202019%20overview/" class="md-nav__link">
         
   
   
@@ -7421,7 +8012,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../movies/Blade%20Runner/2049/" class="md-nav__link ">
+            <a href="../../../movies/Blade%20Runner/2049/" class="md-nav__link ">
               
   
   
@@ -7463,7 +8054,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../movies/Blade%20Runner/2049/2049%20-%20Joi%20hologram/" class="md-nav__link">
+      <a href="../../../movies/Blade%20Runner/2049/2049%20-%20Joi%20hologram/" class="md-nav__link">
         
   
   
@@ -7491,7 +8082,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../movies/Blade%20Runner/2049/2049%20-%20holograms%20and%20humanoid%20robots/" class="md-nav__link">
+      <a href="../../../movies/Blade%20Runner/2049/2049%20-%20holograms%20and%20humanoid%20robots/" class="md-nav__link">
         
   
   
@@ -7519,7 +8110,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../movies/Blade%20Runner/2049/2049%20-%20holograms%20and%20the%20physical%20world/" class="md-nav__link">
+      <a href="../../../movies/Blade%20Runner/2049/2049%20-%20holograms%20and%20the%20physical%20world/" class="md-nav__link">
         
   
   
@@ -7547,7 +8138,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../movies/Blade%20Runner/2049/2049%20-%20intelligent%20environments/" class="md-nav__link">
+      <a href="../../../movies/Blade%20Runner/2049/2049%20-%20intelligent%20environments/" class="md-nav__link">
         
   
   
@@ -7575,7 +8166,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../movies/Blade%20Runner/2049/Blade%20Runner%202049%20overview/" class="md-nav__link">
+      <a href="../../../movies/Blade%20Runner/2049/Blade%20Runner%202049%20overview/" class="md-nav__link">
         
   
   
@@ -7603,7 +8194,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../movies/Blade%20Runner/2049/Blade%20runner%202049%20questions/" class="md-nav__link">
+      <a href="../../../movies/Blade%20Runner/2049/Blade%20runner%202049%20questions/" class="md-nav__link">
         
   
   
@@ -7631,7 +8222,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../movies/Blade%20Runner/2049/the%20importance%20of%20color/" class="md-nav__link">
+      <a href="../../../movies/Blade%20Runner/2049/the%20importance%20of%20color/" class="md-nav__link">
         
   
   
@@ -7703,7 +8294,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../music/" class="md-nav__link ">
+            <a href="../../../music/" class="md-nav__link ">
               
   
   
@@ -7745,7 +8336,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../music/queen-and-meat-loaf-chart-longevity/" class="md-nav__link">
+      <a href="../../../music/queen-and-meat-loaf-chart-longevity/" class="md-nav__link">
         
   
   
@@ -7801,7 +8392,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../robots/" class="md-nav__link ">
+            <a href="../../../robots/" class="md-nav__link ">
               
   
   
@@ -7864,7 +8455,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../robots/gears/" class="md-nav__link ">
+            <a href="../../../robots/gears/" class="md-nav__link ">
               
   
   
@@ -7906,7 +8497,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../robots/gears/Harmonic%20drive/" class="md-nav__link">
+      <a href="../../../robots/gears/Harmonic%20drive/" class="md-nav__link">
         
   
   
@@ -7970,7 +8561,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../science/" class="md-nav__link ">
+            <a href="../../../science/" class="md-nav__link ">
               
   
   
@@ -8037,7 +8628,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../science/consciousness/" class="md-nav__link ">
+            <a href="../../../science/consciousness/" class="md-nav__link ">
               
   
   
@@ -8079,7 +8670,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../science/consciousness/external-consciousness/" class="md-nav__link">
+      <a href="../../../science/consciousness/external-consciousness/" class="md-nav__link">
         
   
   
@@ -8107,7 +8698,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../science/consciousness/science-of-external-consciousness/" class="md-nav__link">
+      <a href="../../../science/consciousness/science-of-external-consciousness/" class="md-nav__link">
         
   
   
@@ -8135,7 +8726,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../science/consciousness/secret-of-secrets-reading-map/" class="md-nav__link">
+      <a href="../../../science/consciousness/secret-of-secrets-reading-map/" class="md-nav__link">
         
   
   
@@ -8201,7 +8792,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../tools/" class="md-nav__link ">
+            <a href="../../../tools/" class="md-nav__link ">
               
   
   
@@ -8264,7 +8855,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../tools/music-generation/" class="md-nav__link ">
+            <a href="../../../tools/music-generation/" class="md-nav__link ">
               
   
   
@@ -8306,7 +8897,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../tools/music-generation/ace-music-v1-flash/" class="md-nav__link">
+      <a href="../../../tools/music-generation/ace-music-v1-flash/" class="md-nav__link">
         
   
   
@@ -8363,7 +8954,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../tools/video-editing/" class="md-nav__link ">
+            <a href="../../../tools/video-editing/" class="md-nav__link ">
               
   
   
@@ -8405,7 +8996,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../tools/video-editing/concat/" class="md-nav__link">
+      <a href="../../../tools/video-editing/concat/" class="md-nav__link">
         
   
   
@@ -8458,6 +9049,8 @@
   
   
   
+    
+  
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
@@ -8466,10 +9059,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
-  <a href="#1-what-are-prime-numbers" class="md-nav__link">
+  <a href="#1-from-an-informal-theorem-to-a-formal-proof" class="md-nav__link">
     <span class="md-ellipsis">
       
-        1. What are prime numbers?
+        1. From an informal theorem to a formal proof
       
     </span>
   </a>
@@ -8477,10 +9070,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#2-what-did-riemann-discover" class="md-nav__link">
+  <a href="#2-what-does-lean-code-look-like" class="md-nav__link">
     <span class="md-ellipsis">
       
-        2. What did Riemann discover?
+        2. What does Lean code look like?
       
     </span>
   </a>
@@ -8488,10 +9081,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#3-why-is-proving-this-so-important" class="md-nav__link">
+  <a href="#3-tactics-terms-and-mathlib" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3. Why is proving this so important?
+        3. Tactics, terms, and Mathlib
       
     </span>
   </a>
@@ -8499,10 +9092,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#4-what-has-just-happened-with-ai" class="md-nav__link">
+  <a href="#4-why-formalize-mathematics" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4. What has just happened with AI?
+        4. Why formalize mathematics?
       
     </span>
   </a>
@@ -8510,10 +9103,32 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#5-why-i-find-this-particularly-exciting" class="md-nav__link">
+  <a href="#5-what-formal-verification-does-not-guarantee" class="md-nav__link">
     <span class="md-ellipsis">
       
-        5. Why I find this particularly exciting
+        5. What formal verification does not guarantee
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-lean-in-current-mathematical-research" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Lean in current mathematical research
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#further-resources" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Further resources
       
     </span>
   </a>
@@ -8545,7 +9160,7 @@
   
   
     <li class="md-path__item">
-      <a href="../.." class="md-path__link">
+      <a href="../../.." class="md-path__link">
         
   <span class="md-ellipsis">
     Home
@@ -8562,11 +9177,37 @@
   
     
     
+      
+  
+  
+    
+    
       <li class="md-path__item">
-        <a href="../Riemann%20Hypothesis%20%28RH%29%20for%20RSA/" class="md-path__link">
+        <a href="../../cryptography/post-quantum-cryptography/" class="md-path__link">
           
   <span class="md-ellipsis">
     Math
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="./" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Formalization
   </span>
 
         </a>
@@ -8585,61 +9226,70 @@
 
 
 
-  <h1>Riemann Hypothesis</h1>
-
-<p>The <strong>Riemann Hypothesis</strong> is one of the most famous mathematical problems ever posed. It dates back to 1859, and it concerns something that sounds quite simple: <strong>the hidden pattern behind prime numbers</strong>.</p>
-<p>And yes, there has been a remarkable development in November 2026: mathematician <strong>Levent Alpöge</strong>, working with Anthropic's AI model Claude, announced a proof. The proof has passed extensive computer verification, although the mathematical community is still working to understand and evaluate it fully. <a href="https://apnews.com/article/4fe8b69a891f160f9e7f0c85af8c55c8?utm_source=chatgpt.com">AP News</a></p>
-<p>Let me explain the problem without complicated mathematics.</p>
-<h2 id="1-what-are-prime-numbers">1. What are prime numbers?<a class="headerlink" href="#1-what-are-prime-numbers" title="Permanent link">¶</a></h2>
-<p>Prime numbers are numbers that can only be divided by 1 and themselves.</p>
-<p>For example:</p>
-<p>2, 3, 5, 7, 11, 13, 17, 19, 23, 29 ...</p>
-<p>They are the building blocks of all whole numbers.</p>
-<p>The strange thing is that they appear almost randomly.</p>
-<p>Sometimes they are close together:
-- 11 and 13
-- 17 and 19</p>
-<p>Sometimes there are large gaps:
-- 23 and 29
-- 89 and 97</p>
-<p>Mathematicians have spent centuries trying to understand their distribution.</p>
-<h2 id="2-what-did-riemann-discover">2. What did Riemann discover?<a class="headerlink" href="#2-what-did-riemann-discover" title="Permanent link">¶</a></h2>
-<p>In 1859, Bernhard Riemann discovered a mathematical function called the <strong>Riemann Zeta Function</strong>.</p>
-<p>This function is surprisingly connected to the distribution of prime numbers.</p>
-<p>He noticed that certain special values, called <em>zeros</em>, appear to follow a very precise pattern.</p>
-<p>His hypothesis says:</p>
-<p><strong>All the important zeros of this function lie exactly on one particular vertical line in the complex number plane.</strong></p>
-<p>Imagine a graph with a vertical line running through the middle. Riemann believed all these special points would sit on that line.</p>
-<p>Nobody had managed to prove this.</p>
-<h2 id="3-why-is-proving-this-so-important">3. Why is proving this so important?<a class="headerlink" href="#3-why-is-proving-this-so-important" title="Permanent link">¶</a></h2>
-<p>Because it would reveal that prime numbers, despite appearing random, follow a much more precise mathematical structure than we previously knew.</p>
-<p>It has implications for:
-- Number theory.
-- Cryptography.
-- Algorithms.
-- The mathematical foundations of computing.</p>
-<p>It is one of the seven Millennium Prize Problems, each carrying a $1 million prize.</p>
-<h2 id="4-what-has-just-happened-with-ai">4. What has just happened with AI?<a class="headerlink" href="#4-what-has-just-happened-with-ai" title="Permanent link">¶</a></h2>
-<p>This is perhaps the most fascinating part.</p>
-<p>Levent Alpöge worked with Claude to develop a proof.</p>
-<p>The proof was written in a special programming language called <strong>Lean</strong>.</p>
-<p>Think of Lean as a mathematical proof checker:</p>
+<h1 id="lean-formalizing-mathematics">Lean: Formalizing Mathematics<a class="headerlink" href="#lean-formalizing-mathematics" title="Permanent link">¶</a></h1>
+<p><strong>Lean</strong> is a programming language and interactive theorem prover. Mathematicians use it to encode definitions and theorems, construct proofs, and have those proofs checked by Lean's kernel. Lean 4 is the current generation of the language, and <strong>Mathlib</strong> is its large, community-maintained library of formalized mathematics.</p>
+<p>Lean does not discover the truth of a theorem automatically. A person or an automated tool must construct a proof. Lean checks that the proof is valid from the definitions, axioms, and imported results used by the development.</p>
+<h2 id="1-from-an-informal-theorem-to-a-formal-proof">1. From an informal theorem to a formal proof<a class="headerlink" href="#1-from-an-informal-theorem-to-a-formal-proof" title="Permanent link">¶</a></h2>
+<p>A typical formalization workflow looks like this:</p>
 <ol>
-<li>The mathematician and AI develop a mathematical argument.</li>
-<li>They translate it into Lean.</li>
-<li>Lean checks every logical step.</li>
-<li>If the proof passes, the computer confirms that the formal argument follows logically from its foundations.</li>
+<li><strong>State the mathematics precisely.</strong> Identify the objects, definitions, hypotheses, and conclusion.</li>
+<li><strong>Choose formal definitions.</strong> Represent the mathematical concepts using Lean's type system and existing Mathlib definitions where appropriate.</li>
+<li><strong>Build the proof.</strong> Write proof terms directly or use tactics that help construct them.</li>
+<li><strong>Check the result.</strong> Lean's kernel verifies that the resulting term has the required theorem type.</li>
+<li><strong>Review the correspondence.</strong> Check that the formal statement and assumptions faithfully express the intended mathematical claim.</li>
 </ol>
-<p>The proof has passed extensive machine checks. However, mathematicians still need to understand the reasoning and establish broader acceptance. <a href="https://math.observer/breakthroughs/alpoge-riemann-hypothesis-proof-announcement/?utm_source=chatgpt.com">math.observer</a></p>
-<h2 id="5-why-i-find-this-particularly-exciting">5. Why I find this particularly exciting<a class="headerlink" href="#5-why-i-find-this-particularly-exciting" title="Permanent link">¶</a></h2>
-<p>Consider the implications:</p>
-<p>Until recently, AI was primarily regarded as a tool that helped mathematicians with calculations and research.</p>
-<p>Now we are seeing AI contribute to solving problems that resisted human mathematicians for more than 160 years.</p>
-<p>The really interesting question is:</p>
-<p><strong>Could AI start making mathematical discoveries that humans would never have found on their own?</strong></p>
-<p>That would be a major turning point in science.</p>
-<p>And it connects directly to Ray Kurzweil's <em>Law of Accelerating Returns</em>: AI could accelerate scientific discovery, and those discoveries could help build even more capable AI.</p>
-<p><strong>One important distinction:</strong> The computer has verified the formal proof, but human mathematical understanding and acceptance are still catching up. The Clay Mathematics Institute has not yet formally declared the problem solved. <a href="https://www.claymath.org/news/millennium-prize-problems-update/?trk=public_post_comment-text\&amp;utm_source=chatgpt.com">Clay Mathematics Institute</a></p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="images/proof-assistant-workflow.svg" data-desc-position="bottom"><img alt="Workflow from a mathematical statement to a kernel-checked Lean proof" src="images/proof-assistant-workflow.svg"></a></p>
+<h2 id="2-what-does-lean-code-look-like">2. What does Lean code look like?<a class="headerlink" href="#2-what-does-lean-code-look-like" title="Permanent link">¶</a></h2>
+<p>A small example is the theorem that adding zero to a natural number leaves it unchanged:</p>
+<div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="n">Mathlib</span>
+
+<span class="kd">theorem</span><span class="w"> </span><span class="n">add_zero_example</span><span class="w"> </span><span class="o">(</span><span class="n">n</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">Nat</span><span class="o">)</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">n</span><span class="w"> </span><span class="bp">+</span><span class="w"> </span><span class="mi">0</span><span class="w"> </span><span class="bp">=</span><span class="w"> </span><span class="n">n</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="kd">by</span>
+<span class="w">  </span><span class="n">rfl</span>
+</code></pre></div>
+<p>The theorem declaration states the claim. The proof uses <code>rfl</code>, which closes this particular goal by reflexivity after Lean reduces the relevant definition. More substantial theorems require lemmas, structured reasoning, and often results imported from Mathlib.</p>
+<p>Lean's type system is based on dependent type theory. In the propositions-as-types perspective, a proposition is represented as a type and a proof is a term inhabiting that type. This provides the logical foundation for kernel checking.</p>
+<h2 id="3-tactics-terms-and-mathlib">3. Tactics, terms, and Mathlib<a class="headerlink" href="#3-tactics-terms-and-mathlib" title="Permanent link">¶</a></h2>
+<ul>
+<li><strong>Proof terms</strong> are the underlying objects that Lean checks.</li>
+<li><strong>Tactics</strong> are commands that help construct proof terms by transforming goals and applying rules or lemmas.</li>
+<li><strong>Mathlib</strong> supplies reusable definitions and theorems across areas such as algebra, analysis, topology, number theory, and probability.</li>
+<li><strong>Build tools</strong> such as Lake manage Lean projects, dependencies, and compilation.</li>
+</ul>
+<p>Tactics make interactive proof development more convenient, but the final proof still has to pass kernel checking. A tactic is not trusted merely because it reports success; the proof term it produces is what matters.</p>
+<h2 id="4-why-formalize-mathematics">4. Why formalize mathematics?<a class="headerlink" href="#4-why-formalize-mathematics" title="Permanent link">¶</a></h2>
+<p>Formalization can help with:</p>
+<ul>
+<li><strong>Proof verification:</strong> checking each inference against a formal foundation.</li>
+<li><strong>Reusable mathematics:</strong> building libraries of definitions and theorems that later work can import.</li>
+<li><strong>Finding gaps:</strong> forcing implicit assumptions and omitted steps to become explicit.</li>
+<li><strong>Collaboration:</strong> sharing precise, executable proof developments.</li>
+<li><strong>AI-assisted mathematics:</strong> allowing automated systems to propose proof steps that can then be checked independently by Lean.</li>
+</ul>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="images/theorem-formalization.svg" data-desc-position="bottom"><img alt="How informal mathematics is translated into a formal statement and checked proof" src="images/theorem-formalization.svg"></a></p>
+<h2 id="5-what-formal-verification-does-not-guarantee">5. What formal verification does not guarantee<a class="headerlink" href="#5-what-formal-verification-does-not-guarantee" title="Permanent link">¶</a></h2>
+<p>A kernel-checked proof establishes a result relative to the formal statement, imported axioms, and definitions in the environment. It does not automatically guarantee that:</p>
+<ul>
+<li>the formal statement is the theorem the author intended;</li>
+<li>the definitions model the intended mathematical concepts correctly;</li>
+<li>all relevant assumptions have been included;</li>
+<li>the result resolves a broader conjecture than the one actually formalized.</li>
+</ul>
+<p>For important results, experts therefore examine both the formal development and the mathematical choices used to encode the problem.</p>
+<h2 id="6-lean-in-current-mathematical-research">6. Lean in current mathematical research<a class="headerlink" href="#6-lean-in-current-mathematical-research" title="Permanent link">¶</a></h2>
+<p>Lean has become increasingly visible in large collaborative formalization projects and in AI-assisted theorem proving. Recent discussions around major results, including the Riemann Hypothesis and the Navier–Stokes existence and smoothness problem, illustrate why formal proof checking attracts attention. In each case, it is important to distinguish a verified formal proof of a precisely stated theorem from the separate question of whether that theorem fully resolves the original mathematical problem.</p>
+<p>See the related pages:</p>
+<ul>
+<li><a href="../../millennium-prize-problems/riemann-hypothesis/">Riemann Hypothesis</a></li>
+<li><a href="../../millennium-prize-problems/navier-stokes/">Navier–Stokes existence and smoothness</a></li>
+</ul>
+<h2 id="further-resources">Further resources<a class="headerlink" href="#further-resources" title="Permanent link">¶</a></h2>
+<ul>
+<li><a href="https://lean-lang.org/documentation/">Lean documentation</a></li>
+<li><a href="https://lean-lang.org/theorem_proving_in_lean4/">Theorem Proving in Lean 4</a></li>
+<li><a href="https://leanprover-community.github.io/mathlib4_docs/">Mathlib documentation</a></li>
+<li><a href="https://github.com/leanprover/lean4">Lean on GitHub</a></li>
+<li><a href="https://github.com/leanprover-community/mathlib4">Mathlib on GitHub</a></li>
+</ul>
 
 
 
@@ -8661,13 +9311,13 @@
   <div class="page-qr-copy">
     <h2>Open this page on another device</h2>
     <p>Scan this page's unique QR code to open this exact page.</p>
-    <a class="page-qr-url" href="https://beejones.github.io/knowledge/math/Riemann%20Hypothesis/">https://beejones.github.io/knowledge/math/Riemann%20Hypothesis/</a>
+    <a class="page-qr-url" href="https://beejones.github.io/knowledge/math/formalization/lean/">https://beejones.github.io/knowledge/math/formalization/lean/</a>
   </div>
   <div class="page-qr-aside">
-    <div class="page-qr-tags" aria-label="Page tags"><span class="page-qr-tags-label">Tags</span><ul class="page-qr-tags-list"><li><span class="page-qr-tag">riemann-hypothesis</span></li><li><span class="page-qr-tag">analytic-number-theory</span></li><li><span class="page-qr-tag">prime-numbers</span></li><li><span class="page-qr-tag">mathematics</span></li></ul></div>
+    <div class="page-qr-tags" aria-label="Page tags"><span class="page-qr-tags-label">Tags</span><ul class="page-qr-tags-list"><li><span class="page-qr-tag">lean</span></li><li><span class="page-qr-tag">lean4</span></li><li><span class="page-qr-tag">theorem-proving</span></li><li><span class="page-qr-tag">formal-mathematics</span></li><li><span class="page-qr-tag">proof-assistants</span></li></ul></div>
     <div class="page-qr-code">
-      <img src="../../assets/page-qr/ae327679fd14a8121591.png" width="144" height="144"
-           alt="QR code linking to https://beejones.github.io/knowledge/math/Riemann%20Hypothesis/">
+      <img src="../../../assets/page-qr/6e53cc345572d490f359.png" width="144" height="144"
+           alt="QR code linking to https://beejones.github.io/knowledge/math/formalization/lean/">
     </div>
   </div>
 </section></article>
@@ -8694,7 +9344,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer">
         
           
-          <a href="../Riemann%20Hypothesis%20%28RH%29%20for%20RSA/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Riemann Hypothesis (RH) for RSA">
+          <a href="../" class="md-footer__link md-footer__link--prev" aria-label="Previous: Formalization">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
@@ -8704,20 +9354,20 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                Riemann Hypothesis (RH) for RSA
+                Formalization
               </div>
             </div>
           </a>
         
         
           
-          <a href="../cryptography/" class="md-footer__link md-footer__link--next" aria-label="Next: Cryptography">
+          <a href="../../millennium-prize-problems/" class="md-footer__link md-footer__link--next" aria-label="Next: Millennium prize problems">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Cryptography
+                Millennium prize problems
               </div>
             </div>
             <div class="md-footer__button md-icon">
@@ -8754,10 +9404,10 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tabs", "navigation.path", "navigation.expand", "navigation.indexes", "navigation.top", "navigation.footer", "toc.follow", "content.code.copy", "content.tabs.link", "search.highlight", "search.suggest", "search.share"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.instant", "navigation.tabs", "navigation.path", "navigation.expand", "navigation.indexes", "navigation.top", "navigation.footer", "toc.follow", "content.code.copy", "content.tabs.link", "search.highlight", "search.suggest", "search.share"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
       
     
   

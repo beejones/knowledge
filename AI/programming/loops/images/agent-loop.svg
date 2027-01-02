@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650" role="img" aria-labelledby="title desc">
+  <title id="title">The feedback loop of an AI agent</title>
+  <desc id="desc">The agent receives a goal, calls a model, checks whether a tool action is needed, executes an allowed tool, observes the result and loops back to the model until completion.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#526579"/></marker>
+    <style>
+      .box{fill:#eaf2fb;stroke:#315b85;stroke-width:3}.decision{fill:#fff3d8;stroke:#9b6b16;stroke-width:3}.end{fill:#e4f4e9;stroke:#39734b;stroke-width:3}.t{font:bold 23px sans-serif;fill:#17324d;text-anchor:middle}.line{fill:none;stroke:#526579;stroke-width:3;marker-end:url(#arrow)}.label{font:20px sans-serif;fill:#34495e}
+    </style>
+  </defs>
+  <rect x="390" y="25" width="320" height="70" rx="16" class="box"/><text x="550" y="68" class="t">Receive task goal</text>
+  <path d="M550 95 V145" class="line"/>
+  <rect x="390" y="145" width="320" height="75" rx="16" class="box"/><text x="550" y="190" class="t">Call model with context</text>
+  <path d="M550 220 V275" class="line"/>
+  <path d="M550 275 L720 350 L550 425 L380 350 Z" class="decision"/><text x="550" y="358" class="t">Tool action needed?</text>
+  <path d="M550 425 V475" class="line"/><text x="570" y="457" class="label">No</text>
+  <rect x="390" y="475" width="320" height="70" rx="16" class="end"/><text x="550" y="518" class="t">Complete and report</text>
+  <path d="M720 350 H900 V405" class="line"/><text x="770" y="330" class="label">Yes</text>
+  <rect x="785" y="405" width="250" height="75" rx="16" class="box"/><text x="910" y="450" class="t">Check policy and execute</text>
+  <path d="M910 480 V535" class="line"/>
+  <rect x="785" y="535" width="250" height="70" rx="16" class="box"/><text x="910" y="578" class="t">Observe tool result</text>
+  <path d="M785 570 H90 V182 H390" class="line"/><text x="115" y="550" class="label" transform="rotate(-90 115 550)">Add observation to context and continue</text>
+</svg>
