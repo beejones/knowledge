@@ -3,6 +3,7 @@
   <desc id="desc">A conceptual sequence from model checkpoint, through a hidden trigger, to a backdoored model emitting output that a tool-using agent may execute. A control boundary highlights that permissions determine impact.</desc>
   <defs>
     <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#52647a"/></marker>
+    <marker id="guardArrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#2e8053"/></marker>
     <style>.box{fill:#f4f7fb;stroke:#46617d;stroke-width:2;rx:16}.risk{fill:#fff0ee;stroke:#ba5146;stroke-width:2;rx:16}.guard{fill:#edf8f1;stroke:#2e8053;stroke-width:2;rx:16}.h{font:700 22px Arial,sans-serif;fill:#172b43}.p{font:17px Arial,sans-serif;fill:#334b63}.small{font:15px Arial,sans-serif;fill:#52647a}.arrow{stroke:#52647a;stroke-width:3;fill:none;marker-end:url(#arrow)}</style>
   </defs>
   <rect x="12" y="12" width="1176" height="446" rx="24" fill="#fff" stroke="#d5dee8"/>
@@ -14,7 +15,7 @@
   <rect class="risk" x="650" y="105" width="220" height="138"/><text class="h" x="760" y="145" text-anchor="middle">Model emits</text><text class="p" x="760" y="180" text-anchor="middle">unexpected, preselected</text><text class="p" x="760" y="205" text-anchor="middle">output sequence</text>
   <path class="arrow" d="M872 174 H940"/>
   <rect class="box" x="945" y="105" width="210" height="138"/><text class="h" x="1050" y="145" text-anchor="middle">Agent tool</text><text class="p" x="1050" y="180" text-anchor="middle">May interpret output</text><text class="p" x="1050" y="205" text-anchor="middle">as an action request</text>
-  <path d="M945 260 V300 H650" stroke="#2e8053" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M1050 243 V280 H820 V300" stroke="#2e8053" stroke-width="3" fill="none" marker-end="url(#guardArrow)"/>
   <rect class="guard" x="355" y="300" width="520" height="112"/><text class="h" x="615" y="339" text-anchor="middle">Security boundary: permissions and approval</text><text class="p" x="615" y="370" text-anchor="middle">Sandbox • least privilege • network limits • human review</text><text class="small" x="615" y="392" text-anchor="middle">Controls can block or contain the action even if the model is compromised.</text>
   <text class="small" x="48" y="432">Illustrative only — no real exploit commands or operational payloads are shown.</text>
 </svg>

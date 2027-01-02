@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="500" viewBox="0 0 1100 500" role="img" aria-labelledby="title desc">
+<title id="title">Landscape of Linux container tools</title>
+<desc id="desc">Linux kernel isolation primitives form the foundation. LXC, LXD and Incus typically manage system containers; Podman and Docker focus on application containers and pods; systemd-nspawn runs lightweight isolated system trees.</desc>
+<defs><style>.h{font:700 23px Arial,sans-serif;fill:#17304a}.p{font:17px Arial,sans-serif;fill:#334c64}.s{font:15px Arial,sans-serif;fill:#536b80}.b{fill:#eef4fb;stroke:#47709a;stroke-width:2}.g{fill:#edf8f1;stroke:#3d875d;stroke-width:2}</style></defs>
+<rect x="12" y="12" width="1076" height="476" rx="24" fill="#fff" stroke="#d5dee8"/><text class="h" x="48" y="58">Different tools, shared Linux kernel primitives</text>
+<rect class="g" x="85" y="95" width="930" height="75" rx="15"/><text class="h" x="550" y="126" text-anchor="middle">Linux kernel isolation primitives</text><text class="s" x="550" y="150" text-anchor="middle">Namespaces • cgroups • capabilities • seccomp • AppArmor / SELinux</text>
+<path d="M550 170 V205 M235 205 H865 M235 205 V230 M550 205 V230 M865 205 V230" fill="none" stroke="#52647a" stroke-width="2.5"/>
+<rect class="b" x="55" y="230" width="360" height="170" rx="16"/><text class="h" x="235" y="267" text-anchor="middle">System containers</text><text class="p" x="235" y="305" text-anchor="middle">LXC</text><text class="p" x="235" y="335" text-anchor="middle">LXD • Incus</text><text class="s" x="235" y="370" text-anchor="middle">Machine-like Linux environments</text>
+<rect class="b" x="440" y="230" width="220" height="170" rx="16"/><text class="h" x="550" y="267" text-anchor="middle">Application</text><text class="p" x="550" y="305" text-anchor="middle">Podman</text><text class="p" x="550" y="335" text-anchor="middle">Docker Engine</text><text class="s" x="550" y="370" text-anchor="middle">Apps, services, pods</text>
+<rect class="b" x="685" y="230" width="360" height="170" rx="16"/><text class="h" x="865" y="267" text-anchor="middle">System tree isolation</text><text class="p" x="865" y="315" text-anchor="middle">systemd-nspawn</text><text class="s" x="865" y="355" text-anchor="middle">Commands or Linux OS trees</text>
+<text class="s" x="550" y="448" text-anchor="middle">These are typical roles, not strict limits; capabilities overlap and vary by configuration.</text>
+</svg>
