@@ -37,23 +37,9 @@ capabilities.
 
 The typical flow looks like this:
 
-```mermaid
-sequenceDiagram
-    participant U as User
-    participant A as Application / orchestrator
-    participant M as AI model
-    participant T as Tool
+![Tool-calling sequence diagram showing the request, model-generated tool call, application validation, tool execution, returned result, and final answer.](images/tool-calling-sequence.svg)
 
-    U->>A: Ask a question
-    A->>M: Conversation + available tool definitions
-    M-->>A: Tool call (name + structured arguments)
-    Note over A: Validate arguments and check permissions
-    A->>T: Execute tool
-    T-->>A: Tool result (or error)
-    A->>M: Original context + tool result
-    M-->>A: Final answer (or another tool call)
-    A-->>U: Answer
-```
+*The model requests an operation; the application validates and executes it, then returns the result to the model.*
 
 In more detail:
 
