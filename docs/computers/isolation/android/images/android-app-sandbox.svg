@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+  <title id="title">Android application sandbox layers</title>
+  <desc id="desc">Two Android applications run under different Linux user IDs. Kernel permissions, SELinux, and seccomp constrain their access, while Android framework permissions mediate protected services.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#53677c"/></marker>
+    <style>
+      text{font-family:Arial,Helvetica,sans-serif;fill:#203247}.heading{font-size:25px;font-weight:700}.label{font-size:19px;font-weight:700}.body{font-size:16px}.small{font-size:14px}.app{fill:#eef6fc;stroke:#52718b;stroke-width:2}.security{fill:#fff4ed;stroke:#bd7659;stroke-width:2}.framework{fill:#edf8f1;stroke:#39815e;stroke-width:2}.kernel{fill:#f1effb;stroke:#7165a6;stroke-width:2}
+    </style>
+  </defs>
+  <rect width="1200" height="650" rx="24" fill="#f7f9fc"/>
+  <text x="48" y="52" class="heading">Android application sandbox (conceptual view)</text>
+  <rect x="48" y="92" width="500" height="170" rx="18" class="app"/>
+  <text x="298" y="128" text-anchor="middle" class="label">Application A</text>
+  <text x="298" y="162" text-anchor="middle" class="body">Process runs as its own Linux UID</text>
+  <text x="298" y="194" text-anchor="middle" class="body">Private app data belongs to that UID</text>
+  <text x="298" y="228" text-anchor="middle" class="small">Access to other apps' data is denied by default</text>
+  <rect x="652" y="92" width="500" height="170" rx="18" class="app"/>
+  <text x="902" y="128" text-anchor="middle" class="label">Application B</text>
+  <text x="902" y="162" text-anchor="middle" class="body">Process runs as a different Linux UID</text>
+  <text x="902" y="194" text-anchor="middle" class="body">Separate private app data</text>
+  <text x="902" y="228" text-anchor="middle" class="small">Cannot normally read Application A's files</text>
+  <path d="M298 262 V310 H902 V262" fill="none" stroke="#53677c" stroke-width="2" stroke-dasharray="7 7"/>
+  <path d="M600 310 V340" stroke="#53677c" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="100" y="354" width="1000" height="112" rx="18" class="security"/>
+  <text x="600" y="390" text-anchor="middle" class="label">Kernel-enforced controls</text>
+  <text x="600" y="424" text-anchor="middle" class="body">UID/GID permissions  •  SELinux mandatory access control  •  seccomp system-call filters</text>
+  <text x="600" y="448" text-anchor="middle" class="small">Capabilities and process credentials further constrain privileged operations</text>
+  <path d="M600 466 V494" stroke="#53677c" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="100" y="506" width="1000" height="100" rx="18" class="framework"/>
+  <text x="600" y="542" text-anchor="middle" class="label">Android framework and services</text>
+  <text x="600" y="574" text-anchor="middle" class="body">Runtime permissions  •  Package Manager  •  Binder IPC  •  controlled access to system services</text>
+  <text x="600" y="630" text-anchor="middle" class="small">Simplified illustration: controls are layered and enforced at different points in the system.</text>
+</svg>

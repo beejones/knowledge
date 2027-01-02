@@ -59,7 +59,7 @@ The word *runtime* is used for more than one layer. A simplified Linux stack loo
 
 Containers are not simply “lightweight VMs”. Sharing a kernel changes both the performance model and the security boundary. A kernel vulnerability or overly broad container configuration can affect the host. For higher-risk workloads, combine containers with additional isolation, such as a VM, a hardened runtime, or a dedicated host.
 
-On Windows and macOS, many tools run Linux containers inside a managed Linux virtual machine because those containers require a Linux kernel. Windows also supports Windows containers, which use Windows-specific isolation and compatibility rules.
+On Windows and macOS, many tools run Linux containers inside a managed Linux virtual machine because those containers require a Linux kernel. Android also uses Linux kernel security mechanisms, but its app sandbox is not an OCI container runtime; see [Android application isolation](../android/index.md) for the distinction. Windows also supports Windows containers, which use Windows-specific isolation and compatibility rules.
 
 ## Security and operational practices
 

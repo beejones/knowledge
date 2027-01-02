@@ -16,6 +16,10 @@ Isolation separates workloads so that one application, process, or operating sys
 
 <div class="grid cards" markdown>
 
+-   [**Android isolation**](android/index.md)
+
+    Understand Android's per-app sandbox, why it differs from OCI containers, and how AVF provides protected virtual machines.
+
 -   [**Containers**](containers/index.md)
 
     Understand container images, isolated processes, runtimes, and the role of containerd.
